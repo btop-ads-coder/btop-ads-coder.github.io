@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://btop-ads-coder.github.io/</loc>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://btop-ads-coder.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://btop-ads-coder.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://btop-ads-coder.github.io/"/>
+  </url>
+  <url>
+    <loc>https://btop-ads-coder.github.io/services/</loc>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://btop-ads-coder.github.io/services/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://btop-ads-coder.github.io/ar/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://btop-ads-coder.github.io/services/"/>
+  </url>
+  <url>
+    <loc>https://btop-ads-coder.github.io/about/</loc>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://btop-ads-coder.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://btop-ads-coder.github.io/ar/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://btop-ads-coder.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://btop-ads-coder.github.io/contact/</loc>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://btop-ads-coder.github.io/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://btop-ads-coder.github.io/ar/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://btop-ads-coder.github.io/contact/"/>
+  </url>
+  <url>
+    <loc>https://btop-ads-coder.github.io/ar/</loc>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://btop-ads-coder.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://btop-ads-coder.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://btop-ads-coder.github.io/"/>
+  </url>
+  <url>
+    <loc>https://btop-ads-coder.github.io/ar/services/</loc>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://btop-ads-coder.github.io/services/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://btop-ads-coder.github.io/ar/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://btop-ads-coder.github.io/services/"/>
+  </url>
+  <url>
+    <loc>https://btop-ads-coder.github.io/ar/about/</loc>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://btop-ads-coder.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://btop-ads-coder.github.io/ar/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://btop-ads-coder.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://btop-ads-coder.github.io/ar/contact/</loc>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://btop-ads-coder.github.io/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://btop-ads-coder.github.io/ar/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://btop-ads-coder.github.io/contact/"/>
+  </url>
+</urlset>
