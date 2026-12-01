@@ -188,7 +188,11 @@ html:not(.js) .w-hello { display: none; }
 .p-values li { padding: 14px 16px; border-radius: 14px; background: var(--bg); border-top: 3px solid var(--gold); }
 .p-values strong { display: block; color: var(--navy); margin-bottom: 2px; }
 .p-values p { margin: 0; font-size: 14.5px; line-height: 1.6; }
-.w-top { justify-content: flex-end; }
+.w-top { justify-content: flex-end; gap: 10px; }
+.w-home { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--navy); font-weight: 700; font-size: 14px; text-decoration: none; background: var(--bg); transition: border-color .15s, color .15s; }
+.w-home:hover, .w-home:focus-visible { border-color: var(--blue-mid); color: var(--blue-deep); }
+.w-home svg { width: 17px; height: 17px; }
+html[lang="en"] .w-home { font-family: var(--font-lat); }
 @media (max-width: 520px) { .p-values { grid-template-columns: 1fr; } }
 
 /* English page */
