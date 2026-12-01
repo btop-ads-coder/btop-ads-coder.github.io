@@ -8,7 +8,9 @@
   border: 2px solid rgba(30, 79, 168, .10); box-shadow: 0 0 0 60px rgba(234, 241, 251, .55); }
 .w-arc::after { content: ""; position: absolute; left: 50%; top: 0; width: 160px; height: 3px; transform: translateX(-50%); border-radius: 3px; background: var(--gold); }
 .w-stage { position: relative; z-index: 2; text-align: center; display: flex; flex-direction: column; align-items: center; }
-.w-mark { width: 84px; height: 84px; margin-bottom: 10px; }
+.w-logo { display: block; margin-bottom: 6px; border-radius: 12px; }
+.wm { width: clamp(220px, 26vw, 340px); height: auto; overflow: visible; }
+.wm-b, .wm-top { transform-box: fill-box; }
 
 /* Greeting: «أهلاً» fades in, then out; «كيف نساعدك؟» fades in; then the buttons. */
 .w-greet { position: relative; display: grid; place-items: center; min-height: 1.5em; font-size: clamp(44px, 7vw, 84px); font-weight: 900; color: var(--navy); line-height: 1.3; margin: 0; }
@@ -17,33 +19,37 @@
 .w-ask { background: linear-gradient(to left, var(--blue-deep), var(--blue-mid) 55%, var(--blue-light)); -webkit-background-clip: text; background-clip: text; color: transparent; padding-inline: .08em; }
 .w-lead { margin: 6px 0 34px; color: var(--muted); font-size: 18px; }
 .js .w-ask, .js .w-lead, .js .w-item { opacity: 0; }
-.js .w-hello { animation: wHello 2.1s ease both; }
-.js .w-ask { animation: wIn .9s ease 2s both; }
-.js .w-lead { animation: wIn .7s ease 2.6s both; }
+.js .w-hello { animation: wHello 1.8s ease 1.5s both; }
+.js .w-ask { animation: wIn .9s ease 3.2s both; }
+.js .w-lead { animation: wIn .7s ease 3.7s both; }
 .js .w-item { animation: wFade .6s ease both; }
 .js .w-item > .w-btn { animation: wUp .6s ease both; animation-delay: inherit; }
-.js .w-item:nth-child(1) { animation-delay: 2.8s; } .js .w-item:nth-child(2) { animation-delay: 2.92s; }
-.js .w-item:nth-child(3) { animation-delay: 3.04s; } .js .w-item:nth-child(4) { animation-delay: 3.16s; }
-.js .w-mark { animation: wIn .8s ease both; }
+.js .w-item:nth-child(1) { animation-delay: 3.9s; } .js .w-item:nth-child(2) { animation-delay: 4s; } .js .w-item:nth-child(3) { animation-delay: 4.1s; }
+.js .w-item:nth-child(4) { animation-delay: 4.2s; } .js .w-item:nth-child(5) { animation-delay: 4.3s; }
+/* Wordmark intro: @ is there from the start, B comes in, then TOP is revealed. */
+.js .wm-b { animation: wmB .6s cubic-bezier(.2,.7,.2,1) .25s both; }
+.js .wm-top { animation: wmTop .75s cubic-bezier(.4,0,.2,1) .85s both; }
+@keyframes wmB { from { opacity: 0; transform: translateX(-700px); } to { opacity: 1; transform: none; } }
+@keyframes wmTop { from { clip-path: inset(0 100% 0 0); opacity: .2; } to { clip-path: inset(0 0 0 0); opacity: 1; } }
 @keyframes wHello { 0% { opacity: 0; transform: scale(.94); } 30% { opacity: 1; transform: none; } 70% { opacity: 1; } 100% { opacity: 0; transform: scale(1.04); filter: blur(4px); } }
 @keyframes wIn { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: none; } }
 @keyframes wFade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes wUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
 html:not(.js) .w-hello { display: none; }
 .w-skip-anim .w-hello { display: none; }
-.w-skip-anim .w-ask, .w-skip-anim .w-lead, .w-skip-anim .w-item, .w-skip-anim .w-item > .w-btn, .w-skip-anim .w-mark { animation: none !important; opacity: 1 !important; }
+.w-skip-anim .w-ask, .w-skip-anim .w-lead, .w-skip-anim .w-item, .w-skip-anim .w-item > .w-btn, .w-skip-anim .wm-b, .w-skip-anim .wm-top { animation: none !important; opacity: 1 !important; }
 @media (prefers-reduced-motion: reduce) {
   .w-hello { display: none; }
-  .js .w-ask, .js .w-lead, .js .w-item, .js .w-item > .w-btn, .js .w-mark { animation: none; opacity: 1; }
+  .js .w-ask, .js .w-lead, .js .w-item, .js .w-item > .w-btn, .js .wm-b, .js .wm-top { animation: none; opacity: 1; clip-path: none; }
   .w-panel, .w-btn, .w-btn .chev { transition: none !important; }
 }
 
 /* Buttons row */
 .w-choices { width: 100%; }
-.w-row { position: relative; display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+.w-row { position: relative; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
 .w-item { position: static; }
-.w-btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 24px; min-height: 60px; border-radius: 999px; border: 1.5px solid var(--line-strong); background: #fff; color: var(--navy);
-  font: 800 18px/1.2 var(--font-ar); cursor: pointer; box-shadow: var(--shadow); transition: border-color .2s, color .2s, background .2s, transform .15s; }
+.w-btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; min-height: 58px; border-radius: 999px; border: 1.5px solid var(--line-strong); background: #fff; color: var(--navy);
+  font: 800 17.5px/1.2 var(--font-ar); white-space: nowrap; cursor: pointer; box-shadow: var(--shadow); transition: border-color .2s, color .2s, background .2s, transform .15s; }
 .w-btn > svg:first-child { width: 22px; height: 22px; color: var(--blue); }
 .w-btn .chev { width: 16px; height: 16px; opacity: .6; transition: transform .2s; }
 .w-btn:hover, .w-btn[aria-expanded="true"] { border-color: var(--blue); color: var(--blue); transform: translateY(-1px); }
@@ -168,7 +174,7 @@ html:not(.js) .w-hello { display: none; }
   .pk-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) {
-  .w-mark { width: 64px; height: 64px; }
+  .wm { width: 210px; }
   .w-lead { font-size: 16px; margin-bottom: 24px; }
   .svc-list, .opts { grid-template-columns: 1fr; }
   .w-dialog { padding: 20px 18px; border-radius: 20px; }
@@ -177,3 +183,10 @@ html:not(.js) .w-hello { display: none; }
 
 .lead-touch { display: none; }
 @media (hover: none), (max-width: 900px) { .lead-hover { display: none; } .lead-touch { display: inline; } }
+
+.p-values { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.p-values li { padding: 14px 16px; border-radius: 14px; background: var(--bg); border-top: 3px solid var(--gold); }
+.p-values strong { display: block; color: var(--navy); margin-bottom: 2px; }
+.p-values p { margin: 0; font-size: 14.5px; line-height: 1.6; }
+.w-top { justify-content: flex-end; }
+@media (max-width: 520px) { .p-values { grid-template-columns: 1fr; } }
