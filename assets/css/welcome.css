@@ -221,3 +221,10 @@ html[lang="en"] .w-panel p, html[lang="en"] .svc-list span { line-height: 1.6; }
 .empty-work { padding: 16px 18px; margin: 8px 0 16px; border: 1.5px dashed var(--line-strong); border-radius: 14px; background: var(--bg); }
 .empty-work p { margin: 0; }
 @media (max-width: 900px) { .p-work { grid-template-columns: 1fr; } }
+
+/* Growth: minimum-price note; Scratch: optional follow-up add-on */
+.price-note { display: block; font-size: 12.5px; font-weight: 600; color: var(--muted); margin-top: 1px; line-height: 1.5; }
+.pk-price .price-note { font-size: 13px; margin-top: 2px; }
+.pk-addon { margin: 8px 0 0 !important; padding: 10px 12px; border-radius: 12px; background: #fff; border: 1px solid var(--line); font-size: 13.5px !important; line-height: 1.65 !important; color: var(--muted); }
+.pk-addon strong { display: block; color: var(--navy); font-size: 14px; }
+.pk-terms + .pk-addon { margin-top: 8px !important; }
