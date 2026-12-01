@@ -232,3 +232,13 @@ html[lang="en"] .w-panel p, html[lang="en"] .svc-list span { line-height: 1.6; }
 .pk-addon { margin: 8px 0 0 !important; padding: 10px 12px; border-radius: 12px; background: #fff; border: 1px solid var(--line); font-size: 13.5px !important; line-height: 1.65 !important; color: var(--muted); }
 .pk-addon strong { display: block; color: var(--navy); font-size: 14px; }
 .pk-terms + .pk-addon { margin-top: 8px !important; }
+
+/* Contact: two choices */
+.c-choice { align-self: stretch; box-sizing: border-box; width: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg-soft, #f6f3ec); display: flex; flex-direction: column; gap: 8px; }
+.c-choice .c-row:not(.c-wa) { background: var(--bg); }
+.c-choice + .c-choice { border-top: 3px solid var(--gold); }
+.c-opt { display: flex; align-items: center; gap: 8px; color: var(--navy); font-size: 16px; }
+.c-num { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--blue-deep); color: #fff; font-size: 13px; font-family: var(--font-lat); }
+.c-choice > p { margin: 0; font-size: 14.5px; line-height: 1.7; color: var(--muted); white-space: pre-line; }
+.c-idea { width: 100%; justify-content: center; }
+html[lang="en"] .c-choice > p { white-space: pre-line; }
