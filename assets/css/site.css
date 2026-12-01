@@ -159,6 +159,7 @@ html[dir="rtl"] .more svg { transform: scaleX(-1); }
 
 /* Steps */
 .steps { display: grid; gap: 20px; grid-template-columns: repeat(4, minmax(0, 1fr)); counter-reset: s; }
+.steps-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .step { position: relative; padding: 26px 24px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
 .step-num { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; margin-bottom: 16px; font-size: 14px; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--blue-light), var(--blue-deep)); }
 .step h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; }
