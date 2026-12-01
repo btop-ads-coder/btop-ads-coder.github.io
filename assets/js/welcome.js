@@ -1,7 +1,21 @@
 /* B.Top welcome page: hover/tap menus, questionnaire -> WhatsApp message. No dependencies. */
 (function () {
   'use strict';
+  /* ===== Config =====
+     VIDEO_ID: the YouTube video ID of the B.Top ad video (the part after v= or youtu.be/).
+     Leave it empty to show the "coming soon" poster. One value, used by both /ar/welcome/ and /en/welcome/. */
+  var VIDEO_ID = '';
   var WA = '201096600559';
+  var EN = document.documentElement.lang === 'en';
+  var L = EN ? {
+    hello: 'Hello B.Top 👋', from: 'I found you through the welcome page on your website.', type: 'Business', stage: 'Where I am now',
+    need: 'What I need', budget: 'Budget', when: 'Start', pkg: 'Closest package', book: "I'd like to book the 15-minute call and the free review.",
+    sep: ', ', q: function (a, b) { return 'Question ' + a + ' of ' + b; }, last: 'Last step', err: 'Choose an answer to continue.', play: 'Play the video'
+  } : {
+    hello: 'أهلاً B.Top 👋', from: 'جاي من صفحة الاستقبال على الموقع.', type: 'نوع النشاط', stage: 'الوضع دلوقتي',
+    need: 'محتاج', budget: 'الميزانية', when: 'البداية', pkg: 'الباقة الأقرب', book: 'عايز أحجز مكالمة الـ15 دقيقة والمراجعة المجانية.',
+    sep: '، ', q: function (a, b) { return 'سؤال ' + a + ' من ' + b; }, last: 'آخر خطوة', err: 'اختار إجابة علشان نكمّل.', play: 'شغّل الفيديو'
+  };
   var items = Array.prototype.slice.call(document.querySelectorAll('[data-menu]'));
   var canHover = window.matchMedia('(hover: hover) and (min-width: 901px)');
   var timer = null;
@@ -76,17 +90,13 @@
     var pkg = stage ? stage.getAttribute('data-pkg') : '';
     var biz = form.biz.value.trim();
     var lines = [
-      'أهلاً B.Top 👋',
-      'جاي من صفحة الاستقبال على الموقع.',
-      '',
-      '• نوع النشاط: ' + val('type') + (biz ? ' (' + biz + ')' : ''),
-      '• الوضع دلوقتي: ' + val('stage'),
-      '• محتاج: ' + vals('need').join('، '),
-      '• الميزانية: ' + val('budget'),
-      '• البداية: ' + val('when'),
-      '',
-      'الباقة الأقرب: ' + pkg,
-      'عايز أحجز مكالمة الـ15 دقيقة والمراجعة المجانية.'
+      L.hello, L.from, '',
+      '• ' + L.type + ': ' + val('type') + (biz ? ' (' + biz + ')' : ''),
+      '• ' + L.stage + ': ' + val('stage'),
+      '• ' + L.need + ': ' + vals('need').join(L.sep),
+      '• ' + L.budget + ': ' + val('budget'),
+      '• ' + L.when + ': ' + val('when'),
+      '', L.pkg + ': ' + pkg, L.book
     ];
     pkgOut.textContent = pkg;
     msg.value = lines.join('\n');
@@ -102,13 +112,13 @@
     prev.hidden = cur === 0;
     next.hidden = cur === total;
     bar.style.width = ((cur + 1) / (total + 1) * 100) + '%';
-    count.textContent = cur < total ? 'سؤال ' + (cur + 1) + ' من ' + total : 'آخر خطوة';
+    count.textContent = cur < total ? L.q(cur + 1, total) : L.last;
     if (cur === total) build();
     var f = steps[cur].querySelector('input, textarea, a'); if (f) f.focus({ preventScroll: true });
   }
   next.addEventListener('click', function () {
     if (!valid(cur)) {
-      if (!err) { err = document.createElement('p'); err.className = 'q-err'; err.setAttribute('role', 'alert'); err.textContent = 'اختار إجابة علشان نكمّل.'; steps[cur].appendChild(err); }
+      if (!err) { err = document.createElement('p'); err.className = 'q-err'; err.setAttribute('role', 'alert'); err.textContent = L.err; steps[cur].appendChild(err); }
       return;
     }
     go(cur + 1);
@@ -120,4 +130,24 @@
   });
   form.addEventListener('submit', function (e) { e.preventDefault(); });
   var quiz = { go: go };
+
+  /* Video slot: poster until VIDEO_ID is set; then a play button that loads the YouTube embed on click. */
+  var slot = document.querySelector('[data-video]');
+  if (slot && /^[A-Za-z0-9_-]{6,20}$/.test(VIDEO_ID)) {
+    slot.classList.add('has-video');
+    var play = document.createElement('button');
+    play.type = 'button'; play.className = 'video-play';
+    play.setAttribute('aria-label', L.play);
+    play.style.backgroundImage = 'url(https://i.ytimg.com/vi/' + VIDEO_ID + '/hqdefault.jpg)';
+    play.innerHTML = '<span aria-hidden="true"></span>';
+    slot.innerHTML = ''; slot.appendChild(play);
+    play.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + VIDEO_ID + '?autoplay=1&rel=0';
+      f.title = slot.getAttribute('data-title') || 'B.Top';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.allowFullscreen = true; f.loading = 'lazy';
+      slot.innerHTML = ''; slot.appendChild(f);
+    });
+  }
 })();
