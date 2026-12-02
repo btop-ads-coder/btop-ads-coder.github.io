@@ -50,7 +50,7 @@ h1, h2, h3, .k, b, strong { font-family: var(--font-head); }
 .hero-act { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .hero-act .dbtn { flex: 1 1 100%; }
 
-.sec { padding: 52px 0; }
+.sec { padding: 52px 0; scroll-margin-top: 80px; }
 .sec-tint { background: rgba(247,163,157,.2); }
 .sec-red { background: var(--rd); color: #fff; }
 .sec-red.end { background: var(--r); }
@@ -124,7 +124,7 @@ h1, h2, h3, .k, b, strong { font-family: var(--font-head); }
   .hero-logo { order: 0; }
   .hero-act .dbtn { flex: 0 1 auto; }
   .cats { grid-template-columns: repeat(4, 1fr); }
-  .wa-in, .store-in { grid-template-columns: 1fr 1fr; gap: 48px; }
+  .wa-in { grid-template-columns: 1fr 1fr; gap: 48px; }
   .swatches { grid-template-columns: repeat(4, 1fr); max-width: none; }
   .end-act .dbtn { flex: 0 1 auto; }
   .sec { padding: 72px 0; }
@@ -207,11 +207,23 @@ body.cart-open { overflow: hidden; }
 
 .store { padding: 0; overflow: hidden; }
 .store img { width: 100%; height: auto; display: block; }
-.store figcaption { display: none; }
 
 @media (min-width: 700px) {
   .prods { grid-template-columns: repeat(4, 1fr); gap: 18px; }
 }
 @media (max-width: 420px) {
   .dhead-act .dlang { padding-inline: 10px; }
+}
+
+/* Visit + delivery photo grids */
+.visit-grid, .del-grid { display: grid; gap: 14px; margin-top: 26px; }
+.shot { margin: 0; background: #fff; border: 2px solid var(--rl); border-radius: 22px; overflow: hidden; box-shadow: 0 14px 34px rgba(158,31,39,.12); }
+.shot img { width: 100%; height: auto; display: block; }
+.shot figcaption { text-align: center; font-size: 13.5px; font-weight: 700; padding: 8px 12px 10px; color: var(--rd); line-height: 1.5; }
+.shot-illu figcaption { opacity: .8; font-weight: 700; }
+@media (min-width: 700px) {
+  .visit-grid { grid-template-columns: 1.15fr .85fr; align-items: start; }
+  .visit-grid .shot-front { grid-column: 1 / -1; max-width: 420px; }
+  .del-grid { grid-template-columns: 1fr 1fr; gap: 18px; }
+  .visit-grid .shot-illu img, .del-grid img { width: 100%; height: auto; }
 }
