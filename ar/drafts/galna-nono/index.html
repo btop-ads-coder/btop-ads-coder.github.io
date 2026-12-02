@@ -20,10 +20,11 @@
   <header class="dhead">
     <div class="wrap dhead-in">
       <a class="dbrand" href="#top" aria-label="شعار جالنا نونو"><img src="../../../assets/drafts/galna-nono/icon.svg" alt="" width="40" height="40"><span>جالنا نونو</span></a>
-      <nav class="dnav" aria-label="الأقسام"><a href="#categories">الأقسام</a><a href="#whatsapp">واتساب</a><a href="#instagram">إنستجرام</a><a href="#store">المحل</a></nav>
+      <nav class="dnav" aria-label="الأقسام"><a href="#categories">الأقسام</a><a href="#products">المنتجات</a><a href="#whatsapp">واتساب</a><a href="#instagram">إنستجرام</a><a href="#store">المحل</a></nav>
       <div class="dhead-act">
         <a class="dlink" href="../">كل المسودات</a>
         <a class="dlang" href="../../../drafts/galna-nono/" lang="en" hreflang="en" title="English">EN</a>
+        <button type="button" class="dcart" aria-controls="cart-drawer" aria-expanded="false" aria-label="السلة (0)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.3 11H6.3L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="dcart-badge" hidden>0</span></button>
       </div>
     </div>
   </header>
@@ -34,7 +35,7 @@
         <p class="hero-sub">أول ما تشوفه تبتسم.</p>
         <div class="hero-act">
           <a class="dbtn dbtn-red" href="#categories">شوف الأقسام</a>
-          <span class="dbtn dbtn-demo" role="button" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.5 2 2 6.486 2 12.014c0 1.77.463 3.494 1.342 5.012L2 22l5.094-1.316A10.04 10.04 0 0 0 12.04 22C17.58 22 22.08 17.514 22.08 11.986 22.08 6.486 17.58 2 12.04 2zm0 18.154c-1.63 0-3.223-.437-4.61-1.263l-.33-.196-3.023.781.808-2.95-.215-.34A8.12 8.12 0 0 1 3.88 12.014c0-4.49 3.667-8.146 8.16-8.146 4.495 0 8.16 3.656 8.16 8.146 0 4.49-3.665 8.14-8.16 8.14z" fill-rule="evenodd"/></svg><span>كلمنا على واتساب</span><em>تجريبي</em></span>
+          <button type="button" class="dbtn dbtn-wa js-wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.5 2 2 6.486 2 12.014c0 1.77.463 3.494 1.342 5.012L2 22l5.094-1.316A10.04 10.04 0 0 0 12.04 22C17.58 22 22.08 17.514 22.08 11.986 22.08 6.486 17.58 2 12.04 2zm0 18.154c-1.63 0-3.223-.437-4.61-1.263l-.33-.196-3.023.781.808-2.95-.215-.34A8.12 8.12 0 0 1 3.88 12.014c0-4.49 3.667-8.146 8.16-8.146 4.495 0 8.16 3.656 8.16 8.146 0 4.49-3.665 8.14-8.16 8.14z" fill-rule="evenodd"/></svg><span>كلمنا على واتساب</span></button>
         </div>
       </div>
       <div class="hero-logo"><img src="../../../assets/drafts/galna-nono/logo.svg" alt="شعار جالنا نونو" width="900" height="305"></div>
@@ -42,17 +43,23 @@
 
     <section class="sec" id="categories"><div class="wrap">
       <p class="k">الأقسام</p><h2>كل اللي محتاجه البيبي .. في مكان واحد.</h2>
-      <ul class="cats"><li class="cat"><span class="cat-ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 7 7 13l3.5 7L16 18v22h16V18l5.500 2L41 13 31 7c-1.500 3.500-4 5-7 5s-5.500-1.500-7-5Z"/></svg></span><span class="cat-name">هدوم</span></li><li class="cat"><span class="cat-ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="17" width="30" height="23" rx="5"/><path d="M17 17v-3a7 7 0 0 1 14 0v3"/><path d="M9 26h30"/></svg></span><span class="cat-name">شنط</span></li><li class="cat"><span class="cat-ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 25h38v4a9 9 0 0 1-9 9H14a9 9 0 0 1-9-9z"/><path d="M12 25V13a4.500 4.500 0 0 1 9 0"/><circle cx="31" cy="14" r="2.200"/><circle cx="37" cy="9" r="1.600"/><circle cx="26" cy="9" r="1.400"/></svg></span><span class="cat-name">حمام</span></li><li class="cat"><span class="cat-ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="19" width="34" height="21" rx="3"/><rect x="5" y="13" width="38" height="7" rx="2.500"/><path d="M24 13v27"/><path d="M24 13c-3-8-12-8-9-2.500 1 1.500 5 2.500 9 2.500Zm0 0c3-8 12-8 9-2.500-1 1.500-5 2.500-9 2.500Z"/></svg></span><span class="cat-name">هدايا</span></li></ul>
+      <ul class="cats"><li><button type="button" class="cat js-add" data-add="dog-onesie" data-open="1"><span class="cat-ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 7 7 13l3.5 7L16 18v22h16V18l5.500 2L41 13 31 7c-1.500 3.500-4 5-7 5s-5.500-1.500-7-5Z"/></svg></span><span class="cat-name">هدوم</span><span class="cat-add">ضيفي للسلة</span></button></li><li><button type="button" class="cat js-add" data-add="flamingo-bag" data-open="1"><span class="cat-ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="17" width="30" height="23" rx="5"/><path d="M17 17v-3a7 7 0 0 1 14 0v3"/><path d="M9 26h30"/></svg></span><span class="cat-name">شنط</span><span class="cat-add">ضيفي للسلة</span></button></li><li><button type="button" class="cat js-add" data-add="folding-tub" data-open="1"><span class="cat-ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 25h38v4a9 9 0 0 1-9 9H14a9 9 0 0 1-9-9z"/><path d="M12 25V13a4.500 4.500 0 0 1 9 0"/><circle cx="31" cy="14" r="2.200"/><circle cx="37" cy="9" r="1.600"/><circle cx="26" cy="9" r="1.400"/></svg></span><span class="cat-name">حمام</span><span class="cat-add">ضيفي للسلة</span></button></li><li><button type="button" class="cat js-add" data-add="giraffe-onesie" data-open="1"><span class="cat-ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="19" width="34" height="21" rx="3"/><rect x="5" y="13" width="38" height="7" rx="2.500"/><path d="M24 13v27"/><path d="M24 13c-3-8-12-8-9-2.500 1 1.500 5 2.500 9 2.500Zm0 0c3-8 12-8 9-2.500-1 1.500-5 2.500-9 2.500Z"/></svg></span><span class="cat-name">هدايا</span><span class="cat-add">ضيفي للسلة</span></button></li></ul>
+    </div></section>
+
+    <section class="sec sec-tint" id="products"><div class="wrap">
+      <p class="k">المنتجات</p><h2>جرّبي السلة.</h2>
+      <div class="prods">
+        <article class="prod"><div class="prod-img"><img src="../../../assets/drafts/galna-nono/products/dog.jpg" alt="أفرول فرو كلب" width="600" height="600" loading="lazy"></div><div class="prod-body"><h3>أفرول فرو كلب</h3><p class=prod-var>المقاس: 3-6 شهور<br>الموديل: كلب بني</p><span class="ph">٠٠٠ ج.م</span><button type="button" class="dbtn dbtn-red js-add" data-add="dog-onesie" data-open="1">ضيفي للسلة</button></div></article><article class="prod"><div class="prod-img"><img src="../../../assets/drafts/galna-nono/products/flamingo.jpg" alt="شنطة الأم فلامنجو" width="600" height="600" loading="lazy"></div><div class="prod-body"><h3>شنطة الأم فلامنجو</h3><p class=prod-var>اللون: فلامنجو</p><span class="ph">٠٠٠ ج.م</span><button type="button" class="dbtn dbtn-red js-add" data-add="flamingo-bag" data-open="1">ضيفي للسلة</button></div></article><article class="prod"><div class="prod-img"><img src="../../../assets/drafts/galna-nono/products/tub.jpg" alt="بانيو بيتطبق" width="600" height="600" loading="lazy"></div><div class="prod-body"><h3>بانيو بيتطبق</h3><span class="ph">٠٠٠ ج.م</span><button type="button" class="dbtn dbtn-red js-add" data-add="folding-tub" data-open="1">ضيفي للسلة</button></div></article><article class="prod"><div class="prod-img"><img src="../../../assets/drafts/galna-nono/products/giraffe.jpg" alt="أفرول فرو زرافة" width="600" height="600" loading="lazy"></div><div class="prod-body"><h3>أفرول فرو زرافة</h3><p class=prod-var>الموديل: زرافة</p><span class="ph">٠٠٠ ج.م</span><button type="button" class="dbtn dbtn-red js-add" data-add="giraffe-onesie" data-open="1">ضيفي للسلة</button></div></article>
+      </div>
     </div></section>
 
     <section class="sec sec-red" id="whatsapp"><div class="wrap wa-in">
       <div>
-        <p class="k">واتساب</p><h2>زرار واتساب للمحل</h2>
-        <p class="lead">هنا هيبقى زرار بيفتح محادثة مع المحل.<br>الرقم لسه مش متحط.<br>ده شكل تجريبي بس.</p>
+        <p class="k">واتساب</p><h2>اطلب على واتساب</h2>
+        <p class="lead">الزرار بيبعت الطلب على واتساب للمحل.<br>بالمنتجات اللي في السلة.</p>
       </div>
       <div class="wa-box">
-        <span class="dbtn dbtn-white dbtn-lg" role="button" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.5 2 2 6.486 2 12.014c0 1.77.463 3.494 1.342 5.012L2 22l5.094-1.316A10.04 10.04 0 0 0 12.04 22C17.58 22 22.08 17.514 22.08 11.986 22.08 6.486 17.58 2 12.04 2zm0 18.154c-1.63 0-3.223-.437-4.61-1.263l-.33-.196-3.023.781.808-2.95-.215-.34A8.12 8.12 0 0 1 3.88 12.014c0-4.49 3.667-8.146 8.16-8.146 4.495 0 8.16 3.656 8.16 8.146 0 4.49-3.665 8.14-8.16 8.14z" fill-rule="evenodd"/></svg><span>ابعت رسالة على واتساب</span></span>
-        <p class="wa-tag"><span class="tag">تجريبي</span> تجريبي .. من غير رقم</p>
+        <button type="button" class="dbtn dbtn-wa dbtn-lg js-wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.5 2 2 6.486 2 12.014c0 1.77.463 3.494 1.342 5.012L2 22l5.094-1.316A10.04 10.04 0 0 0 12.04 22C17.58 22 22.08 17.514 22.08 11.986 22.08 6.486 17.58 2 12.04 2zm0 18.154c-1.63 0-3.223-.437-4.61-1.263l-.33-.196-3.023.781.808-2.95-.215-.34A8.12 8.12 0 0 1 3.88 12.014c0-4.49 3.667-8.146 8.16-8.146 4.495 0 8.16 3.656 8.16 8.146 0 4.49-3.665 8.14-8.16 8.14z" fill-rule="evenodd"/></svg><span>ابعت الطلب على واتساب</span></button>
       </div>
     </div></section>
 
@@ -76,25 +83,10 @@
 
     <section class="sec sec-tint" id="store"><div class="wrap store-in">
       <div>
-        <p class="k">فكرة المحل</p><h2>نفس الوش .. على لافتة المحل.</h2>
-        <p class="lead dark">الأحمر بتاع المحل زي ما هو .. بس أنعم.<br>واللوجو نفسه على اللافتة.</p>
+        <p class="k">المحل</p><h2>صورة المحل.</h2>
+        <p class="lead dark">من بره .. زي ما هو.</p>
       </div>
-      <figure class="store"><svg class="store-svg" viewBox="0 0 400 270" role="img" aria-label="تصور توضيحي لواجهة محل جالنا نونو بلافتة الشعار">
-  <rect x="0" y="0" width="400" height="270" rx="18" fill="#FFFFFF"/>
-  <rect x="20" y="30" width="360" height="224" fill="#F7A39D" fill-opacity=".28"/>
-  <rect x="20" y="62" width="360" height="18" fill="#9E1F27"/>
-  <path d="M20.0 78h45.0v14a22.5 22.5 0 0 1-45.0 0z" fill="#E5484D" stroke="#9E1F27" stroke-width="2"/><path d="M65.0 78h45.0v14a22.5 22.5 0 0 1-45.0 0z" fill="#FFFFFF" stroke="#9E1F27" stroke-width="2"/><path d="M110.0 78h45.0v14a22.5 22.5 0 0 1-45.0 0z" fill="#E5484D" stroke="#9E1F27" stroke-width="2"/><path d="M155.0 78h45.0v14a22.5 22.5 0 0 1-45.0 0z" fill="#FFFFFF" stroke="#9E1F27" stroke-width="2"/><path d="M200.0 78h45.0v14a22.5 22.5 0 0 1-45.0 0z" fill="#E5484D" stroke="#9E1F27" stroke-width="2"/><path d="M245.0 78h45.0v14a22.5 22.5 0 0 1-45.0 0z" fill="#FFFFFF" stroke="#9E1F27" stroke-width="2"/><path d="M290.0 78h45.0v14a22.5 22.5 0 0 1-45.0 0z" fill="#E5484D" stroke="#9E1F27" stroke-width="2"/><path d="M335.0 78h45.0v14a22.5 22.5 0 0 1-45.0 0z" fill="#FFFFFF" stroke="#9E1F27" stroke-width="2"/>
-  <rect x="96" y="10" width="208" height="58" rx="12" fill="#FFFFFF" stroke="#9E1F27" stroke-width="3"/>
-  <image href="../../../assets/drafts/galna-nono/logo.svg" x="104" y="14" width="192" height="50" preserveAspectRatio="xMidYMid meet"/>
-  <rect x="36" y="124" width="104" height="104" rx="6" fill="#FFFFFF" stroke="#9E1F27" stroke-width="5"/>
-  <path d="M46 214 118 134h14L60 214z M70 214l58-66" fill="#F7A39D" fill-opacity=".55"/>
-  <rect x="260" y="124" width="104" height="104" rx="6" fill="#FFFFFF" stroke="#9E1F27" stroke-width="5"/>
-  <path d="M270 214 342 134h14L284 214z" fill="#F7A39D" fill-opacity=".55"/>
-  <rect x="158" y="118" width="84" height="136" rx="6" fill="#E5484D" stroke="#9E1F27" stroke-width="5"/>
-  <rect x="170" y="130" width="60" height="72" rx="4" fill="#FFFFFF" fill-opacity=".92"/>
-  <circle cx="226" cy="196" r="4" fill="#FFFFFF"/>
-  <rect x="0" y="254" width="400" height="16" fill="#F7A39D"/>
-</svg><figcaption>تصور توضيحي للافتة .. مش صورة حقيقية.</figcaption></figure>
+      <figure class="store"><img src="../../../assets/drafts/galna-nono/storefront.jpg" alt="صورة محل جالنا نونو" width="639" height="825"></figure>
     </div></section>
 
     <section class="sec" id="palette"><div class="wrap">
@@ -109,6 +101,25 @@
     </div></section>
   </main>
   <footer class="dfoot"><div class="wrap"><p>مسودة من B.Top .. معاك لحد القمة.</p></div></footer>
+
+  <div class="cart-ov" id="cart-ov" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="cart-dh">
+      <h2 class="cart-title" id="cart-title">السلة (0)</h2>
+      <button type="button" class="cart-x" aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="cart-ship">الشحن المجاني لو طلبكم عدّى <span class="ph">المبلغ (لو فيه)</span><div class="cart-bar" aria-hidden="true"><i></i></div></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-df">
+      <div class="cart-sub"><span>الإجمالي</span><span class="ph">٠٠٠ ج.م</span></div>
+      <p class="cart-shipnote">الشحن بيتحسب في الخطوة الجاية.</p>
+      <button type="button" class="cart-btn cart-btn-red js-checkout">إتمام الطلب</button>
+      <button type="button" class="cart-btn cart-btn-wa js-wa-cart"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.5 2 2 6.486 2 12.014c0 1.77.463 3.494 1.342 5.012L2 22l5.094-1.316A10.04 10.04 0 0 0 12.04 22C17.58 22 22.08 17.514 22.08 11.986 22.08 6.486 17.58 2 12.04 2zm0 18.154c-1.63 0-3.223-.437-4.61-1.263l-.33-.196-3.023.781.808-2.95-.215-.34A8.12 8.12 0 0 1 3.88 12.014c0-4.49 3.667-8.146 8.16-8.146 4.495 0 8.16 3.656 8.16 8.146 0 4.49-3.665 8.14-8.16 8.14z" fill-rule="evenodd"/></svg>اطلب السلة على واتساب</button>
+    </div>
+  </aside>
+  <div class="toast" id="draft-toast" role="status" aria-live="polite"></div>
+  <script type="application/json" id="draft-catalog">{"storageKey": "btop-draft-cart-galna-nono", "waNumber": "201272252236", "products": [{"id": "dog-onesie", "name": "أفرول فرو كلب", "img": "../../../assets/drafts/galna-nono/products/dog.jpg", "variants": [["المقاس", "3-6 شهور"], ["الموديل", "كلب بني"]]}, {"id": "flamingo-bag", "name": "شنطة الأم فلامنجو", "img": "../../../assets/drafts/galna-nono/products/flamingo.jpg", "variants": [["اللون", "فلامنجو"]]}, {"id": "folding-tub", "name": "بانيو بيتطبق", "img": "../../../assets/drafts/galna-nono/products/tub.jpg", "variants": []}, {"id": "giraffe-onesie", "name": "أفرول فرو زرافة", "img": "../../../assets/drafts/galna-nono/products/giraffe.jpg", "variants": [["الموديل", "زرافة"]]}], "i18n": {"title": "السلة ({n})", "empty": "السلة فاضية.", "price": "٠٠٠ ج.م", "remove": "حذف", "qty": "الكمية", "plus": "زيادة", "minus": "تقليل", "greet": "مرحبا، عايز أسأل عن جالنا نونو.", "orderHead": "طلب من جالنا نونو"}}</script>
   <script src="../../../assets/js/drafts.js" defer></script>
+  <script src="../../../assets/js/draft-cart.js" defer></script>
 </body>
 </html>
