@@ -1,0 +1,5 @@
+/* Galna Nono draft — brand fonts (Baloo Bhaijaan 2 + Tajawal). Palette: 3 reds + white only. */
+@font-face { font-family: "Baloo Bhaijaan 2"; src: url("fonts/BalooBhaijaan2.woff") format("woff"); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: "Tajawal"; src: url("fonts/Tajawal-Medium.woff") format("woff"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Tajawal"; src: url("fonts/Tajawal-Bold.woff") format("woff"); font-weight: 700; font-display: swap; }
+:root { --font-head: "Baloo Bhaijaan 2", "Tajawal", sans-serif; --font-body: "Tajawal", "Baloo Bhaijaan 2", sans-serif; }

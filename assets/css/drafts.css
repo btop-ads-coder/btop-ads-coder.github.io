@@ -1,0 +1,24 @@
+/* Client drafts index. Each card carries its client's own palette via --c-r / --c-rd / --c-rl. */
+.draft-list { display: grid; gap: 18px; }
+.draft-card { position: relative; display: grid; grid-template-columns: auto 1fr; gap: 14px 18px; align-items: center; padding: 20px;
+  background: #fff; border: 2px solid var(--c-rl, var(--line)); border-radius: 22px; box-shadow: 0 10px 28px rgba(158, 31, 39, .10); transition: transform .2s, box-shadow .2s; }
+.draft-card:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(158, 31, 39, .16); }
+.draft-logo { width: 64px; height: 64px; border-radius: 50%; }
+.draft-info h3 { font-size: 21px; font-weight: 800; color: var(--c-rd, var(--navy)); margin: 0; }
+.draft-sub span { unicode-bidi: isolate; }
+.draft-sub { margin: 0; font-size: 14px; font-weight: 700; color: var(--c-rd, var(--muted)); opacity: .85; line-height: 1.4; }
+.draft-label { margin: 8px 0 0; }
+.draft-label span { display: inline-block; padding: 4px 12px; border-radius: 999px; background: var(--c-rl); color: var(--c-rd); font-size: 13.5px; font-weight: 800; line-height: 1.6; }
+.draft-btn { grid-column: 1 / -1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 22px; border-radius: 999px;
+  background: var(--c-r); color: #fff; font-weight: 800; font-size: 18px; }
+.draft-btn svg { width: 18px; height: 18px; }
+.draft-btn::after { content: ""; position: absolute; inset: 0; border-radius: 20px; }   /* whole card is the click target */
+.draft-btn:hover { background: var(--c-rd); }
+.draft-btn:focus-visible { outline: 3px solid var(--c-rd); outline-offset: 3px; }
+.draft-card.expired { opacity: .85; }
+.draft-note { margin: 26px 0 0; color: var(--muted); font-size: 15.5px; }
+.draft-cta { text-align: center; margin: 4px 0 0; }
+@media (min-width: 720px) {
+  .draft-card { grid-template-columns: auto 1fr auto; padding: 22px 26px; }
+  .draft-btn { grid-column: auto; }
+}
