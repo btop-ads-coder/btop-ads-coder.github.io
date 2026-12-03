@@ -1,5 +1,11 @@
-/* Abu Reda draft only. Lifestyle stock photos + visit map. */
+/* Abu Reda draft only. New identity + lifestyle stock photos + visit map. */
 .slug-abu-reda .prod-img img, .slug-abu-reda .post-photo { object-fit: cover; }
+.slug-abu-reda .dbrand img { object-fit: contain; width: auto; height: 48px; background: transparent; border-radius: 0; }
+.slug-abu-reda .ig-avatar { background: #fff; }
+.slug-abu-reda .ig-avatar img { object-fit: contain; background: #fff; }
+.slug-abu-reda .hero-brand { margin: 0 0 14px; }
+.slug-abu-reda .hero-brand img { width: min(220px, 58vw); height: auto; display: block; }
+.slug-abu-reda .trust-line { display: inline-block; margin: 0 0 10px; padding: 6px 14px; border-radius: 999px; background: var(--rl); color: var(--rd); font-weight: 800; font-size: 14.5px; }
 .pros .hero-logo.hero-photo { padding: 0; overflow: hidden; }
 .pros .hero-logo.hero-photo img { width: 100%; height: 100%; object-fit: cover; max-width: none; aspect-ratio: 16 / 10; }
 .pros .photos-note { margin-top: 14px; font-size: 13.5px; font-weight: 700; opacity: .8; }
