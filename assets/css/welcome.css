@@ -247,3 +247,11 @@ html[lang="en"] .w-panel p, html[lang="en"] .svc-list span { line-height: 1.6; }
 .c-choice > p { margin: 0; font-size: 14.5px; line-height: 1.7; color: var(--muted); white-space: pre-line; }
 .c-idea { width: 100%; justify-content: center; }
 html[lang="en"] .c-choice > p { white-space: pre-line; }
+/* pricing fix */
+.price-line { display: block; }
+.price-list { list-style: none; margin: 4px 0 14px; padding: 0; }
+.price-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 7px 0; border-bottom: 1px dashed var(--line); font-size: 14.5px; line-height: 1.55; color: var(--muted); }
+.price-list li:last-child { border-bottom: 0; }
+.price-list li b { color: var(--blue-deep); font-weight: 700; white-space: nowrap; text-align: end; }
+@media (max-width: 560px) { .price-list li { flex-direction: column; align-items: flex-start; gap: 2px; } .price-list li b { white-space: normal; text-align: start; } }
+.empty-work .offer { margin: 0 0 8px; color: var(--navy); }

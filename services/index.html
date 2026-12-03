@@ -222,18 +222,33 @@
         "@type": "Country",
         "name": "Egypt"
       },
-      "offers": {
-        "@type": "Offer",
-        "name": "Branding & Design",
-        "description": "From EGP 7,000.",
-        "url": "https://btop-ads-coder.github.io/services/#branding-design",
-        "priceCurrency": "EGP",
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "minPrice": 7000,
-          "priceCurrency": "EGP"
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Full identity",
+          "description": "From EGP 7,000 (up to EGP 18,000), one-time: a logo system, palette, guidelines and templates.",
+          "url": "https://btop-ads-coder.github.io/services/#branding-design",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 7000,
+            "maxPrice": 18000,
+            "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Basic look",
+          "description": "From EGP 3,500 on its own: simple use of the logo and colours.",
+          "url": "https://btop-ads-coder.github.io/services/#branding-design",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 3500,
+            "priceCurrency": "EGP"
+          }
         }
-      }
+      ]
     },
     {
       "@type": "Service",
@@ -251,9 +266,16 @@
       },
       "offers": {
         "@type": "Offer",
-        "name": "Content Creation",
-        "description": "Priced after review.",
-        "url": "https://btop-ads-coder.github.io/services/#content-creation"
+        "name": "Monthly content",
+        "description": "From EGP 3,500 / month: ideas, design and reels production.",
+        "url": "https://btop-ads-coder.github.io/services/#content-creation",
+        "priceCurrency": "EGP",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": 3500,
+          "priceCurrency": "EGP",
+          "unitText": "MONTH"
+        }
       }
     },
     {
@@ -272,8 +294,8 @@
       },
       "offers": {
         "@type": "Offer",
-        "name": "Social Media Handling",
-        "description": "From EGP 4,500 / month.",
+        "name": "Social media handling",
+        "description": "From EGP 4,500 / month: publishing, replies and follow-up.",
         "url": "https://btop-ads-coder.github.io/services/#social-media-handling",
         "priceCurrency": "EGP",
         "priceSpecification": {
@@ -300,17 +322,26 @@
       },
       "offers": {
         "@type": "Offer",
-        "name": "Media Buying",
-        "description": "From EGP 6,000 / month. Ad spend is not included.",
+        "name": "Ads management",
+        "description": "From EGP 6,000 / month for one platform, EGP 9,000 / month for two. Ad spend is paid from your card and is not part of the fee.",
         "url": "https://btop-ads-coder.github.io/services/#media-buying",
         "priceCurrency": "EGP",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "minPrice": 6000,
-          "priceCurrency": "EGP",
-          "unitText": "MONTH",
-          "description": "Ad spend not included"
-        }
+        "priceSpecification": [
+          {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 6000,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH",
+            "name": "One platform"
+          },
+          {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 9000,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH",
+            "name": "Two platforms"
+          }
+        ]
       }
     },
     {
@@ -331,7 +362,7 @@
         {
           "@type": "Offer",
           "name": "Google Business Profile",
-          "description": "From EGP 2,000.",
+          "description": "From EGP 2,000, one-time.",
           "url": "https://btop-ads-coder.github.io/services/#digital-presence",
           "priceCurrency": "EGP",
           "priceSpecification": {
@@ -342,8 +373,8 @@
         },
         {
           "@type": "Offer",
-          "name": "Website or WhatsApp cart",
-          "description": "From EGP 7,000.",
+          "name": "Simple website or WhatsApp cart",
+          "description": "From EGP 7,000, one-time.",
           "url": "https://btop-ads-coder.github.io/services/#digital-presence",
           "priceCurrency": "EGP",
           "priceSpecification": {
@@ -362,6 +393,19 @@
             "@type": "PriceSpecification",
             "minPrice": 18000,
             "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Site and accounts follow-up",
+          "description": "From EGP 3,000 / month, ads not included.",
+          "url": "https://btop-ads-coder.github.io/services/#digital-presence",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 3000,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH"
           }
         }
       ]
@@ -380,12 +424,33 @@
         "@type": "Country",
         "name": "Egypt"
       },
-      "offers": {
-        "@type": "Offer",
-        "name": "Search & AI Visibility",
-        "description": "Priced after review.",
-        "url": "https://btop-ads-coder.github.io/services/#search-ai-visibility"
-      }
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Review and setup",
+          "description": "From EGP 6,000, one-time: Schema, business data and an FAQ page.",
+          "url": "https://btop-ads-coder.github.io/services/#search-ai-visibility",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 6000,
+            "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Specialised GEO",
+          "description": "From EGP 12,000 / month.",
+          "url": "https://btop-ads-coder.github.io/services/#search-ai-visibility",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 12000,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH"
+          }
+        }
+      ]
     },
     {
       "@type": "Service",
@@ -401,19 +466,33 @@
         "@type": "Country",
         "name": "Egypt"
       },
-      "offers": {
-        "@type": "Offer",
-        "name": "AI Assistant",
-        "description": "From EGP 2,500 / month.",
-        "url": "https://btop-ads-coder.github.io/services/#ai-assistant",
-        "priceCurrency": "EGP",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "minPrice": 2500,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "AI assistant setup",
+          "description": "From EGP 5,000, one-time.",
+          "url": "https://btop-ads-coder.github.io/services/#ai-assistant",
           "priceCurrency": "EGP",
-          "unitText": "MONTH"
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 5000,
+            "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "AI assistant operation",
+          "description": "From EGP 2,500 / month. Official WhatsApp message fees are on you.",
+          "url": "https://btop-ads-coder.github.io/services/#ai-assistant",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 2500,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH"
+          }
         }
-      }
+      ]
     },
     {
       "@type": "OfferCatalog",
@@ -424,92 +503,84 @@
         {
           "@type": "Offer",
           "name": "First Step",
-          "alternateName": "خطوة أولى",
-          "description": "Two weeks: business data, a Google Maps profile, and a basic description.",
+          "description": "Two weeks, one-time: a Google Business Profile, unified business data, a basic description, and listings on 2 to 3 local directories.",
           "url": "https://btop-ads-coder.github.io/services/#packages",
           "priceCurrency": "EGP",
           "priceSpecification": {
             "@type": "PriceSpecification",
-            "minPrice": 5000,
-            "maxPrice": 8000,
+            "minPrice": 3500,
+            "maxPrice": 5000,
             "priceCurrency": "EGP"
           }
         },
         {
           "@type": "Offer",
           "name": "Foundation",
-          "alternateName": "الأساس",
-          "description": "About 10 weeks. From EGP 6,000 per month for two and a half months. The total is EGP 15,000 to 35,000 depending on the size of the business.",
-          "url": "https://btop-ads-coder.github.io/services/#packages",
-          "priceCurrency": "EGP",
-          "priceSpecification": [
-            {
-              "@type": "UnitPriceSpecification",
-              "priceType": "https://schema.org/RegularPrice",
-              "minPrice": 6000,
-              "priceCurrency": "EGP",
-              "unitText": "MONTH",
-              "billingDuration": {
-                "@type": "QuantitativeValue",
-                "value": 2.5,
-                "unitCode": "MON"
-              }
-            },
-            {
-              "@type": "PriceSpecification",
-              "minPrice": 15000,
-              "maxPrice": 35000,
-              "priceCurrency": "EGP",
-              "name": "10-week total"
-            }
-          ]
-        },
-        {
-          "@type": "Offer",
-          "name": "Scratch",
-          "alternateName": "من الصفر",
-          "description": "A one-time build: a basic look, a simple website, accounts, and setup so Google and AI assistants understand the business.",
+          "description": "Local operation for a running shop, with no website build: all of First Step, decision content, a real-reviews request system, and 10 weeks of follow-up. EGP 16,000 to 26,000 over 10 weeks, in 3 instalments. A cart or site is an add-on from EGP 7,000.",
           "url": "https://btop-ads-coder.github.io/services/#packages",
           "priceCurrency": "EGP",
           "priceSpecification": {
             "@type": "PriceSpecification",
-            "minPrice": 15000,
+            "minPrice": 16000,
+            "maxPrice": 26000,
+            "priceCurrency": "EGP",
+            "name": "10-week total, in 3 instalments"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Scratch",
+          "description": "One-time setup for a business with no online presence yet: a basic look, a simple multi-page website, accounts, basic search and AI setup, tracking and launch.",
+          "url": "https://btop-ads-coder.github.io/services/#packages",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 17000,
             "priceCurrency": "EGP"
           }
         },
         {
           "@type": "Offer",
           "name": "Growth",
-          "alternateName": "نمو",
-          "description": "Monthly ads management. From EGP 10,000 per month. Ad spend is not included.",
+          "description": "Ads management, creatives and short video, and a monthly report. From EGP 10,000 / month for one platform, EGP 13,000 for two. Ads alone start at EGP 6,000; Growth adds the creatives and video. Ad spend is not part of the fee.",
           "url": "https://btop-ads-coder.github.io/services/#packages",
           "priceCurrency": "EGP",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "minPrice": 10000,
-            "priceCurrency": "EGP",
-            "unitText": "MONTH"
-          }
+          "priceSpecification": [
+            {
+              "@type": "UnitPriceSpecification",
+              "minPrice": 10000,
+              "priceCurrency": "EGP",
+              "unitText": "MONTH",
+              "name": "One platform"
+            },
+            {
+              "@type": "UnitPriceSpecification",
+              "minPrice": 13000,
+              "priceCurrency": "EGP",
+              "unitText": "MONTH",
+              "name": "Two platforms"
+            }
+          ]
         },
         {
           "@type": "Offer",
           "name": "Premium",
-          "alternateName": "بريميوم",
-          "description": "Setup from EGP 20,000, plus monthly management from EGP 18,000, including the AI assistant. Ad spend is not included.",
+          "description": "Setup from EGP 21,000, then EGP 18,000 / month: all of Scratch, assistant setup, Growth on two platforms, assistant operation, and site follow-up. Ad spend and official WhatsApp message fees are on you.",
           "url": "https://btop-ads-coder.github.io/services/#packages",
           "priceCurrency": "EGP",
           "priceSpecification": [
             {
               "@type": "PriceSpecification",
-              "minPrice": 20000,
+              "minPrice": 21000,
               "priceCurrency": "EGP",
               "name": "Setup"
             },
             {
               "@type": "UnitPriceSpecification",
-              "minPrice": 18000,
+              "price": 18000,
               "priceCurrency": "EGP",
-              "unitText": "MONTH"
+              "unitText": "MONTH",
+              "name": "Monthly"
             }
           ]
         }
@@ -523,26 +594,46 @@
       "itemListElement": [
         {
           "@type": "Offer",
-          "name": "Branding & Design",
-          "description": "From EGP 7,000.",
+          "name": "Full identity",
+          "description": "From EGP 7,000 (up to EGP 18,000), one-time: a logo system, palette, guidelines and templates.",
           "url": "https://btop-ads-coder.github.io/services/#branding-design",
           "priceCurrency": "EGP",
           "priceSpecification": {
             "@type": "PriceSpecification",
             "minPrice": 7000,
+            "maxPrice": 18000,
             "priceCurrency": "EGP"
           }
         },
         {
           "@type": "Offer",
-          "name": "Content Creation",
-          "description": "Priced after review.",
-          "url": "https://btop-ads-coder.github.io/services/#content-creation"
+          "name": "Basic look",
+          "description": "From EGP 3,500 on its own: simple use of the logo and colours.",
+          "url": "https://btop-ads-coder.github.io/services/#branding-design",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 3500,
+            "priceCurrency": "EGP"
+          }
         },
         {
           "@type": "Offer",
-          "name": "Social Media Handling",
-          "description": "From EGP 4,500 / month.",
+          "name": "Monthly content",
+          "description": "From EGP 3,500 / month: ideas, design and reels production.",
+          "url": "https://btop-ads-coder.github.io/services/#content-creation",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 3500,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Social media handling",
+          "description": "From EGP 4,500 / month: publishing, replies and follow-up.",
           "url": "https://btop-ads-coder.github.io/services/#social-media-handling",
           "priceCurrency": "EGP",
           "priceSpecification": {
@@ -554,22 +645,31 @@
         },
         {
           "@type": "Offer",
-          "name": "Media Buying",
-          "description": "From EGP 6,000 / month. Ad spend is not included.",
+          "name": "Ads management",
+          "description": "From EGP 6,000 / month for one platform, EGP 9,000 / month for two. Ad spend is paid from your card and is not part of the fee.",
           "url": "https://btop-ads-coder.github.io/services/#media-buying",
           "priceCurrency": "EGP",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "minPrice": 6000,
-            "priceCurrency": "EGP",
-            "unitText": "MONTH",
-            "description": "Ad spend not included"
-          }
+          "priceSpecification": [
+            {
+              "@type": "UnitPriceSpecification",
+              "minPrice": 6000,
+              "priceCurrency": "EGP",
+              "unitText": "MONTH",
+              "name": "One platform"
+            },
+            {
+              "@type": "UnitPriceSpecification",
+              "minPrice": 9000,
+              "priceCurrency": "EGP",
+              "unitText": "MONTH",
+              "name": "Two platforms"
+            }
+          ]
         },
         {
           "@type": "Offer",
           "name": "Google Business Profile",
-          "description": "From EGP 2,000.",
+          "description": "From EGP 2,000, one-time.",
           "url": "https://btop-ads-coder.github.io/services/#digital-presence",
           "priceCurrency": "EGP",
           "priceSpecification": {
@@ -580,8 +680,8 @@
         },
         {
           "@type": "Offer",
-          "name": "Website or WhatsApp cart",
-          "description": "From EGP 7,000.",
+          "name": "Simple website or WhatsApp cart",
+          "description": "From EGP 7,000, one-time.",
           "url": "https://btop-ads-coder.github.io/services/#digital-presence",
           "priceCurrency": "EGP",
           "priceSpecification": {
@@ -604,14 +704,58 @@
         },
         {
           "@type": "Offer",
-          "name": "Search & AI Visibility",
-          "description": "Priced after review.",
-          "url": "https://btop-ads-coder.github.io/services/#search-ai-visibility"
+          "name": "Site and accounts follow-up",
+          "description": "From EGP 3,000 / month, ads not included.",
+          "url": "https://btop-ads-coder.github.io/services/#digital-presence",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 3000,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH"
+          }
         },
         {
           "@type": "Offer",
-          "name": "AI Assistant",
-          "description": "From EGP 2,500 / month.",
+          "name": "Review and setup",
+          "description": "From EGP 6,000, one-time: Schema, business data and an FAQ page.",
+          "url": "https://btop-ads-coder.github.io/services/#search-ai-visibility",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 6000,
+            "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Specialised GEO",
+          "description": "From EGP 12,000 / month.",
+          "url": "https://btop-ads-coder.github.io/services/#search-ai-visibility",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 12000,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "AI assistant setup",
+          "description": "From EGP 5,000, one-time.",
+          "url": "https://btop-ads-coder.github.io/services/#ai-assistant",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 5000,
+            "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "AI assistant operation",
+          "description": "From EGP 2,500 / month. Official WhatsApp message fees are on you.",
           "url": "https://btop-ads-coder.github.io/services/#ai-assistant",
           "priceCurrency": "EGP",
           "priceSpecification": {
@@ -638,7 +782,15 @@
           "name": "What decides the price?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The size of your business, the number of branches, and the scope we agree on. The final price comes after a 15-minute call, and a free review."
+            "text": "The size of your business, the number of branches, the number of platforms, and the current state of your accounts. You get it after a 15-minute call and a free review, in writing before any work starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is ad spend included in the price?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You pay it from your card, on accounts in your name. Our fee is separate."
           }
         },
         {
@@ -646,39 +798,31 @@
           "name": "Can I pay monthly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The Foundation package is offered monthly, for about 10 weeks. Growth, and Premium after setup, are monthly. First Step is a one-time payment over two weeks."
+            "text": "Monthly services are month to month. Foundation is split into 3 instalments. Setup is half at the start and half on delivery."
           }
         },
         {
           "@type": "Question",
-          "name": "Is ad spend included?",
+          "name": "Is there a contract with a minimum term?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Ad spend is charged to your card, on accounts in your name. Our management fee is separate."
+            "text": "No. Management and follow-up are month to month, and you can stop with two weeks' notice."
           }
         },
         {
           "@type": "Question",
-          "name": "What does First Step include?",
+          "name": "If I stop, whose accounts are they?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Your business data, a Google Business Profile, and a basic description. In two weeks. No ads, and no website or store."
+            "text": "Yours. The accounts, pixel and website are in your name from day one."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I take one service on its own?",
+          "name": "A single service or a package?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Each service has a from-price, and you can request it alone. Or you can choose a package that groups more than one item."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long until results?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Setup and data work show from the first two weeks to several weeks, depending on the scope. Visibility and ads are ongoing work, and we will not promise a Google ranking or a fixed number of customers."
+            "text": "If you need one thing, take it on its own. If you need 3 things or more, a package is usually better value, and the first call makes that clear."
           }
         }
       ]
@@ -715,10 +859,10 @@
       <div>
         <p class="svc-num"><span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5c-4.7 0-8.5 3.4-8.5 7.6 0 3.2 2.4 4.4 4.3 4.4h1.6a1.7 1.7 0 0 1 1.2 2.9c-.8.9-.2 2.1 1.1 2.1 4.6 0 8.8-3.1 8.8-8.2 0-5-3.8-8.8-8.5-8.8Z"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.8" r="1"/><circle cx="16" cy="10" r="1"/></svg></span><span class="num">01</span></p>
         <h2>Branding &amp; Design</h2>
-        <p class="svc-price">From EGP <b class="num">7,000</b></p>
+        <p class="svc-price">Full identity: from EGP <b class="num">7,000</b><small class="price-note">Up to EGP 18,000, one-time.<br>The basic look on its own: from EGP 3,500.</small></p>
         
         <p class="lead">A practical brand look you can use right away.<br>Your business looks the same on your site and accounts.</p>
-        <p class="note">This is a brand look you work with right away.<br>Not a full identity system with a long guidelines manual.</p>
+        <p class="note">A full identity: a logo system, palette, guidelines and templates.<br>The basic look inside Scratch is just simple use of the logo and colours.<br>So you never pay for it twice.</p>
       </div>
       <div class="panel"><h3>What's included</h3><ul class="check"><li>A logo and visual identity you can use right away (colours, type)</li><li>Profile and cover images for your business accounts</li><li>The same look on the site and accounts</li></ul></div>
     </div></section>
@@ -726,10 +870,10 @@
       <div>
         <p class="svc-num"><span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="m10 9.2 4.6 2.8-4.6 2.8Z"/></svg></span><span class="num">02</span></p>
         <h2>Content Creation</h2>
-        <p class="svc-price">Priced after review</p>
+        <p class="svc-price">From EGP <b class="num">3,500</b> / month</p>
         
         <p class="lead">Ideas and material for your ads and your accounts.<br>Ad ideas, posts, and short video (reels).</p>
-        <p class="note">We make content for the accounts and platforms we agree on.</p>
+        <p class="note">Content here means ideas, design and reels production.<br>Publishing, replies and follow-up are Social Media Handling .. a separate service.</p>
       </div>
       <div class="panel"><h3>What's included</h3><ul class="check"><li>Ad ideas</li><li>Generated ad creatives (static designs and short generated video)</li><li>Posts for your business accounts</li><li>Short video content (reels)</li></ul></div>
     </div></section>
@@ -740,7 +884,7 @@
         <p class="svc-price">From EGP <b class="num">4,500</b> / month</p>
         
         <p class="lead">We run your business accounts on social media.<br>Publishing, follow-up, promotion.</p>
-        <p class="note">The accounts are in your name .. and if the work ends, they stay yours.<br>We will not promise you a fixed number of followers or customers.</p>
+        <p class="note">Here we publish, reply and follow up.<br>Producing the content itself is Content Creation.<br>The accounts are in your name .. and if the work ends, they stay yours.</p>
       </div>
       <div class="panel"><h3>What's included</h3><ul class="check"><li>Publishing on your business accounts</li><li>Follow-up of the accounts</li><li>Promotion of your content and pages</li></ul></div>
     </div></section>
@@ -748,7 +892,7 @@
       <div>
         <p class="svc-num"><span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5v-7L14 4v16L4 15.5Z"/><path d="M14 9.5c2.2 0 4 2 4 2.5s-1.8 2.5-4 2.5"/><path d="M16.5 7.5c2 .7 3.7 2.4 4.4 4.5-.7 2.1-2.4 3.8-4.4 4.5"/></svg></span><span class="num">04</span></p>
         <h2>Media Buying</h2>
-        <p class="svc-price">From EGP <b class="num">6,000</b> / month<small class="price-note">Ad spend is not included.</small></p>
+        <p class="svc-price">From EGP <b class="num">6,000</b> / month for one platform<small class="price-note">EGP 9,000 / month for two.<br>Ad spend is paid from your card, and is not part of the fee.</small></p>
         
         <p class="lead">Campaigns on Meta and Google.<br>Ad ideas, generated creatives and short video, management and optimisation.<br>And a report every month.</p>
         <p class="note">Ad spend goes from your card straight to the platforms, on accounts in your name.<br>It is not part of the management fee.</p>
@@ -759,7 +903,7 @@
       <div>
         <p class="svc-num"><span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="13" rx="2"/><path d="M3.5 9h17M8 20h8"/></svg></span><span class="num">05</span></p>
         <h2>Digital Presence</h2>
-        <p class="svc-price">Google Business Profile: from EGP <b class="num">2,000</b><small class="price-note">Website or WhatsApp cart: from EGP <b class="num">7,000</b>.<br>Shopify with online payment: from EGP <b class="num">18,000</b>, plus the platform subscription.</small></p>
+        <p class="svc-price">Google Business Profile: from EGP <b class="num">2,000</b><small class="price-note">Simple website or WhatsApp cart: from EGP 7,000.<br>Shopify with online payment: from EGP 18,000, plus the platform subscription.<br>Site and accounts follow-up: from EGP 3,000 / month, ads not included.</small></p>
         
         <p class="lead">A simple website for your business (about, services, contact).<br>Your business accounts, and a launch with basic tracking.<br>The site starts on Google Sites .. and moves to your own domain once you have one.</p>
         <p class="note">The accounts, pixel and website .. in your name.<br>If the work ends, they stay yours.</p>
@@ -770,7 +914,7 @@
       <div>
         <p class="svc-num"><span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16.5 20.5 21M9 11h4M11 9v4"/></svg></span><span class="num">06</span><span class="badge">What makes us different</span></p>
         <h2>Search &amp; AI Visibility</h2>
-        <p class="svc-price">Priced after review<small class="price-note">Specialised visibility (GEO / ASO).</small></p>
+        <p class="svc-price">Review and setup: from EGP <b class="num">6,000</b><small class="price-note">One-time: Schema, business data and an FAQ page.<br>Specialised GEO: from EGP 12,000 / month.</small></p>
         
         <p class="lead">Being found on Google and in AI search.<br>We set up your site so Google and AI tools understand your business more clearly.</p>
         <p class="note">This helps Google and AI tools understand your business.<br>It is not a promise of a particular ranking.</p>
@@ -781,7 +925,7 @@
       <div>
         <p class="svc-num"><span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16.5V8.5A3.5 3.5 0 0 1 8.5 5h7A3.5 3.5 0 0 1 19 8.5v5A3.5 3.5 0 0 1 15.5 17H9l-4 3v-3.5Z"/><path d="M9.5 10.5h5M9.5 13h3"/></svg></span><span class="num">07</span><span class="badge">What makes us different</span></p>
         <h2>AI Assistant</h2>
-        <p class="svc-price">From EGP <b class="num">2,500</b> / month</p>
+        <p class="svc-price">Setup: from EGP <b class="num">5,000</b><small class="price-note">Then operation: from EGP 2,500 / month.<br>Official WhatsApp message fees are on you.</small></p>
         
         <p class="lead">An assistant on the channel we agree on (WhatsApp and/or Messenger) .. answering your customers 24/7.<br>With follow-up after launch.</p>
         <p class="note">If we work on the official WhatsApp or Meta platform.<br>Its message fees are on your account .. by usage.</p>
@@ -792,40 +936,40 @@
 
     <section class="section pkg-section" id="packages"><div class="container">
       <div class="section-head"><p class="kicker">Packages and prices</p><h2>The packages follow where you are.</h2><p>Prices are in Egyptian pounds, shown as from-prices or as a range.<br>The final price comes after a 15-minute call, and a free review.</p></div>
-      <h3 class="pkg-group-head">A shop's first step</h3>
+      <h3 class="pkg-group-head">Have a shop and want people to find you?</h3>
       <div class="card-grid">
         <article class="card">
           <h3>First Step <small>Two weeks</small></h3>
-          <p class="price">EGP <b class="num">5,000</b> to <b class="num">8,000</b></p>
-          <p>Business data, a Google Maps profile, and a basic description.</p>
+          <p class="price">EGP <b class="num">3,500</b> to <b class="num">5,000</b><small class="price-note">One-time.</small></p>
+          <p>A Google Business Profile, unified business data, and a basic description.<br>Plus listings on 2 to 3 local directories.</p>
         </article>
         <article class="card">
-          <h3>Foundation <small>About 10 weeks</small></h3>
-          <p class="price">From EGP <b class="num">6,000</b> / month<small class="price-note">For two and a half months.<br>The 10-week total is EGP 15,000 to 35,000, depending on the size of the business</small></p>
-          <p>A clear local presence: data, Google, content, and real reviews.<br>A WhatsApp cart or improving an existing site starts from EGP 7,000, and sits inside the total range according to the scope.</p>
+          <h3>Foundation <small>10 weeks</small></h3>
+          <p class="price">EGP <b class="num">16,000</b> to <b class="num">26,000</b> over 10 weeks<small class="price-note">In 3 instalments.</small></p>
+          <p>Local operation for a running shop .. with no website build.<br>All of First Step, decision content, a real-reviews request system, and 10 weeks of follow-up.<br>A cart or website: an add-on from EGP 7,000.</p>
         </article>
       </div>
-      <h3 class="pkg-group-head">Agency packages</h3>
+      <h3 class="pkg-group-head">No online presence yet?</h3>
       <div class="card-grid cols-3">
         <article class="card">
           <h3>Scratch <small>One-time</small></h3>
-          <p class="price">From EGP <b class="num">15,000</b></p>
-          <p>A basic brand look, a simple website, and business accounts.<br>And setup so Google and AI assistants understand your business.</p>
+          <p class="price">From EGP <b class="num">17,000</b></p>
+          <p>Setup for a business with no online presence yet.<br>A basic look, a simple multi-page website, and business accounts.<br>Basic search and AI setup, tracking and launch.<br>Already running a shop and need people to find you? Foundation is for you.</p>
         </article>
         <article class="card">
           <h3>Growth <small>Monthly</small></h3>
-          <p class="price">From EGP <b class="num">10,000</b> / month<small class="price-note">Ads management.<br>The minimum; the final price depends on the size of your campaigns</small></p>
-          <p>Ideas, creatives, and Meta and/or Google campaign management.<br>Ad spend is not part of the fee.</p>
+          <p class="price">From EGP <b class="num">10,000</b> / month<small class="price-note">For one platform.<br>EGP 13,000 / month for two.</small></p>
+          <p>Ads management, creatives and short video, and a monthly report.<br>Ads alone start at EGP 6,000; Growth adds the creatives and video.<br>Ad spend is not part of the fee.</p>
         </article>
         <article class="card pkg-top">
           <h3>Premium <small>The fullest package</small></h3>
-          <p class="price">Setup from EGP <b class="num">20,000</b> + from EGP <b class="num">18,000</b> / month</p>
-          <p>The build, Meta and Google ads, creatives, and an assistant that replies to your customers.<br>Ad spend is not part of the fee.</p>
+          <p class="price"><span class="price-line">Setup from EGP <b class="num">21,000</b></span><span class="price-line">then EGP <b class="num">18,000</b> / month</span></p>
+          <p>All of Scratch, plus AI assistant setup.<br>Growth on two platforms, assistant operation, and site follow-up.<br>Ad spend and official WhatsApp message fees are on you.</p>
         </article>
       </div>
       <div class="pkg-extras">
         <h3>Priced separately</h3>
-        <p>Ads management, the AI assistant, specialised visibility (GEO / ASO), and a full identity: each is priced on its own, unless it is already inside a package such as Growth or Premium.<br>A full identity: EGP 7,000 to 18,000.<br>A WhatsApp cart, or improving an existing site: from EGP 7,000.<br>A Shopify store with online payment: from EGP 18,000, plus the platform subscription.<br>Ad spend is charged to your card, and is not part of our fee.</p>
+        <ul class="price-list"><li><span>Full identity</span><b>EGP 7,000 to 18,000</b></li><li><span>Basic look</span><b>from EGP 3,500</b></li><li><span>Monthly content</span><b>from EGP 3,500 / month</b></li><li><span>Social media handling</span><b>from EGP 4,500 / month</b></li><li><span>Ads management</span><b>from EGP 6,000 / month for one platform, 9,000 for two</b></li><li><span>Google Business Profile</span><b>from EGP 2,000</b></li><li><span>Simple website or WhatsApp cart</span><b>from EGP 7,000</b></li><li><span>Shopify store with online payment</span><b>from EGP 18,000 + platform subscription</b></li><li><span>Site and accounts follow-up</span><b>from EGP 3,000 / month</b></li><li><span>Search and AI review and setup</span><b>from EGP 6,000</b></li><li><span>Specialised GEO</span><b>from EGP 12,000 / month</b></li><li><span>AI assistant setup</span><b>from EGP 5,000</b></li><li><span>AI assistant operation</span><b>from EGP 2,500 / month</b></li><li><span>Ad spend</span><b>from your card, not part of our fee</b></li></ul>
         <a class="more" href="../welcome/">Full details, or answer a few quick questions<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div></section>
@@ -838,12 +982,12 @@
     <section class="section section-soft" id="pricing-faq"><div class="container">
       <div class="section-head"><p class="kicker">Questions about prices</p><h2>Questions about prices</h2><p>Prices are shown as from-prices, or as a range.<br>The final price comes after a 15-minute call, and a free review.</p></div>
       <div class="faq">
-        <details><summary><span>What decides the price?</span></summary><p>The size of your business, the number of branches, and the scope we agree on.<br>The final price comes after a 15-minute call, and a free review.</p></details>
-        <details><summary><span>Can I pay monthly?</span></summary><p>Yes.<br>The Foundation package is offered monthly, for about 10 weeks.<br>Growth, and Premium after setup, are monthly.<br>First Step is a one-time payment over two weeks.</p></details>
-        <details><summary><span>Is ad spend included?</span></summary><p>No.<br>Ad spend is charged to your card, on accounts in your name.<br>Our management fee is separate.</p></details>
-        <details><summary><span>What does First Step include?</span></summary><p>Your business data, a Google Business Profile, and a basic description.<br>In two weeks.<br>No ads, and no website or store.</p></details>
-        <details><summary><span>Can I take one service on its own?</span></summary><p>Yes.<br>Each service has a from-price, and you can request it alone.<br>Or you can choose a package that groups more than one item.</p></details>
-        <details><summary><span>How long until results?</span></summary><p>Setup and data work show from the first two weeks to several weeks, depending on the scope.<br>Visibility and ads are ongoing work, and we will not promise a Google ranking or a fixed number of customers.</p></details>
+        <details><summary><span>What decides the price?</span></summary><p>The size of your business, the number of branches, the number of platforms, and the current state of your accounts.<br>You get it after a 15-minute call and a free review, in writing before any work starts.</p></details>
+        <details><summary><span>Is ad spend included in the price?</span></summary><p>No.<br>You pay it from your card, on accounts in your name.<br>Our fee is separate.</p></details>
+        <details><summary><span>Can I pay monthly?</span></summary><p>Monthly services are month to month.<br>Foundation is split into 3 instalments.<br>Setup is half at the start and half on delivery.</p></details>
+        <details><summary><span>Is there a contract with a minimum term?</span></summary><p>No.<br>Management and follow-up are month to month, and you can stop with two weeks' notice.</p></details>
+        <details><summary><span>If I stop, whose accounts are they?</span></summary><p>Yours.<br>The accounts, pixel and website are in your name from day one.</p></details>
+        <details><summary><span>A single service or a package?</span></summary><p>If you need one thing, take it on its own.<br>If you need 3 things or more, a package is usually better value, and the first call makes that clear.</p></details>
       </div>
       <p class="faq-cta"><a class="btn btn-primary btn-lg" href="https://wa.me/201096600559?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20the%20price%20of%20a%20B.Top%20service" rel="nofollow noopener">Ask about your service price</a></p>
     </div></section>

@@ -223,18 +223,33 @@
         "name": "Egypt"
       },
       "alternateName": "الهوية البصرية والشعار",
-      "offers": {
-        "@type": "Offer",
-        "name": "هوية وتصميم",
-        "description": "يبدأ من 7,000 ج.",
-        "url": "https://btop-ads-coder.github.io/ar/services/#branding-design",
-        "priceCurrency": "EGP",
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "minPrice": 7000,
-          "priceCurrency": "EGP"
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "هوية كاملة",
+          "description": "يبدأ من 7,000 ج (لحد 18,000 ج)، مرة واحدة: نظام شعار، وألوان، ودليل استخدام، وقوالب.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#branding-design",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 7000,
+            "maxPrice": 18000,
+            "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "الشكل البصري الأساسي",
+          "description": "يبدأ من 3,500 ج لوحده: استخدام بسيط للشعار والألوان.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#branding-design",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 3500,
+            "priceCurrency": "EGP"
+          }
         }
-      }
+      ]
     },
     {
       "@type": "Service",
@@ -253,9 +268,16 @@
       "alternateName": "أفكار إعلانية وبوستات وريلز",
       "offers": {
         "@type": "Offer",
-        "name": "صناعة محتوى",
-        "description": "يتسعر بعد المراجعة.",
-        "url": "https://btop-ads-coder.github.io/ar/services/#content-creation"
+        "name": "محتوى شهري",
+        "description": "يبدأ من 3,500 ج / شهر: أفكار، وتصميم، وإنتاج ريلز.",
+        "url": "https://btop-ads-coder.github.io/ar/services/#content-creation",
+        "priceCurrency": "EGP",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": 3500,
+          "priceCurrency": "EGP",
+          "unitText": "MONTH"
+        }
       }
     },
     {
@@ -276,7 +298,7 @@
       "offers": {
         "@type": "Offer",
         "name": "إدارة السوشيال ميديا",
-        "description": "يبدأ من 4,500 ج / شهر.",
+        "description": "يبدأ من 4,500 ج / شهر: نشر، وردود، ومتابعة.",
         "url": "https://btop-ads-coder.github.io/ar/services/#social-media-handling",
         "priceCurrency": "EGP",
         "priceSpecification": {
@@ -304,17 +326,26 @@
       "alternateName": "حملات ميتا وجوجل",
       "offers": {
         "@type": "Offer",
-        "name": "إعلانات ممولة",
-        "description": "يبدأ من 6,000 ج / شهر. ميزانية الإعلان مش ضمن الأتعاب.",
+        "name": "إدارة إعلانات",
+        "description": "يبدأ من 6,000 ج / شهر لمنصة واحدة، و9,000 ج / شهر للمنصتين. ميزانية الإعلان من كارتك، ومش ضمن الأتعاب.",
         "url": "https://btop-ads-coder.github.io/ar/services/#media-buying",
         "priceCurrency": "EGP",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "minPrice": 6000,
-          "priceCurrency": "EGP",
-          "unitText": "MONTH",
-          "description": "ميزانية الإعلان مش ضمن الأتعاب"
-        }
+        "priceSpecification": [
+          {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 6000,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH",
+            "name": "منصة واحدة"
+          },
+          {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 9000,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH",
+            "name": "منصتين"
+          }
+        ]
       }
     },
     {
@@ -336,7 +367,7 @@
         {
           "@type": "Offer",
           "name": "ملف جوجل مابس",
-          "description": "يبدأ من 2,000 ج.",
+          "description": "يبدأ من 2,000 ج، مرة واحدة.",
           "url": "https://btop-ads-coder.github.io/ar/services/#digital-presence",
           "priceCurrency": "EGP",
           "priceSpecification": {
@@ -347,8 +378,8 @@
         },
         {
           "@type": "Offer",
-          "name": "موقع أو سلة واتساب",
-          "description": "يبدأ من 7,000 ج.",
+          "name": "موقع بسيط أو سلة واتساب",
+          "description": "يبدأ من 7,000 ج، مرة واحدة.",
           "url": "https://btop-ads-coder.github.io/ar/services/#digital-presence",
           "priceCurrency": "EGP",
           "priceSpecification": {
@@ -367,6 +398,19 @@
             "@type": "PriceSpecification",
             "minPrice": 18000,
             "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "متابعة الموقع والحسابات",
+          "description": "يبدأ من 3,000 ج / شهر، من غير إعلانات.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#digital-presence",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 3000,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH"
           }
         }
       ]
@@ -386,12 +430,33 @@
         "name": "Egypt"
       },
       "alternateName": "الظهور على جوجل والبحث بالذكاء الاصطناعي",
-      "offers": {
-        "@type": "Offer",
-        "name": "الظهور في البحث والذكاء الاصطناعي",
-        "description": "يتسعر بعد المراجعة.",
-        "url": "https://btop-ads-coder.github.io/ar/services/#search-ai-visibility"
-      }
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "مراجعة وتجهيز",
+          "description": "يبدأ من 6,000 ج، مرة واحدة: Schema، وبيانات النشاط، وصفحة أسئلة.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#search-ai-visibility",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 6000,
+            "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "تحسين GEO متخصص",
+          "description": "يبدأ من 12,000 ج / شهر.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#search-ai-visibility",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 12000,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH"
+          }
+        }
+      ]
     },
     {
       "@type": "Service",
@@ -408,19 +473,33 @@
         "name": "Egypt"
       },
       "alternateName": "مساعد ذكي بيرد على العملاء",
-      "offers": {
-        "@type": "Offer",
-        "name": "مساعد ذكي",
-        "description": "يبدأ من 2,500 ج / شهر.",
-        "url": "https://btop-ads-coder.github.io/ar/services/#ai-assistant",
-        "priceCurrency": "EGP",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "minPrice": 2500,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "إعداد المساعد الذكي",
+          "description": "يبدأ من 5,000 ج، مرة واحدة.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#ai-assistant",
           "priceCurrency": "EGP",
-          "unitText": "MONTH"
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 5000,
+            "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "تشغيل ومتابعة المساعد",
+          "description": "يبدأ من 2,500 ج / شهر. رسوم رسايل واتساب الرسمية على حسابك.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#ai-assistant",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 2500,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH"
+          }
         }
-      }
+      ]
     },
     {
       "@type": "OfferCatalog",
@@ -432,13 +511,13 @@
           "@type": "Offer",
           "name": "خطوة أولى",
           "alternateName": "First Step",
-          "description": "أسبوعان: بيانات النشاط، وملف جوجل مابس، ووصف أساسي.",
+          "description": "أسبوعين، مرة واحدة: ملف جوجل مابس، وتوحيد البيانات، ووصف أساسي، وتسجيل على 2 لـ 3 أدلة محلية.",
           "url": "https://btop-ads-coder.github.io/ar/services/#packages",
           "priceCurrency": "EGP",
           "priceSpecification": {
             "@type": "PriceSpecification",
-            "minPrice": 5000,
-            "maxPrice": 8000,
+            "minPrice": 3500,
+            "maxPrice": 5000,
             "priceCurrency": "EGP"
           }
         },
@@ -446,41 +525,27 @@
           "@type": "Offer",
           "name": "الأساس",
           "alternateName": "Foundation",
-          "description": "حوالي 10 أسابيع. يبدأ من 6,000 ج / شهر لمدة شهرين ونص. الإجمالي من 15,000 لـ 35,000 ج حسب حجم النشاط.",
+          "description": "تشغيل محلي لمحل شغال، من غير بناء موقع: كل الخطوة الأولى، ومحتوى قرار، ونظام طلب تقييمات حقيقية، ومتابعة 10 أسابيع. من 16,000 لـ 26,000 ج على 10 أسابيع، على 3 دفعات. السلة أو الموقع إضافة من 7,000 ج.",
           "url": "https://btop-ads-coder.github.io/ar/services/#packages",
           "priceCurrency": "EGP",
-          "priceSpecification": [
-            {
-              "@type": "UnitPriceSpecification",
-              "priceType": "https://schema.org/RegularPrice",
-              "minPrice": 6000,
-              "priceCurrency": "EGP",
-              "unitText": "MONTH",
-              "billingDuration": {
-                "@type": "QuantitativeValue",
-                "value": 2.5,
-                "unitCode": "MON"
-              }
-            },
-            {
-              "@type": "PriceSpecification",
-              "minPrice": 15000,
-              "maxPrice": 35000,
-              "priceCurrency": "EGP",
-              "name": "إجمالي حوالي 10 أسابيع"
-            }
-          ]
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 16000,
+            "maxPrice": 26000,
+            "priceCurrency": "EGP",
+            "name": "إجمالي 10 أسابيع، على 3 دفعات"
+          }
         },
         {
           "@type": "Offer",
           "name": "من الصفر",
           "alternateName": "Scratch",
-          "description": "تأسيس مرة واحدة: شكل بصري أساسي، موقع بسيط، حسابات، وتجهيز الموقع لجوجل ومساعدات الذكاء الاصطناعي.",
+          "description": "تأسيس مرة واحدة لنشاط لسه مالوش وجود أونلاين: شكل بصري أساسي، وموقع بسيط بكذا صفحة، وحسابات، وتجهيز أساسي للبحث والذكاء الاصطناعي، وتتبع وإطلاق.",
           "url": "https://btop-ads-coder.github.io/ar/services/#packages",
           "priceCurrency": "EGP",
           "priceSpecification": {
             "@type": "PriceSpecification",
-            "minPrice": 15000,
+            "minPrice": 17000,
             "priceCurrency": "EGP"
           }
         },
@@ -488,35 +553,46 @@
           "@type": "Offer",
           "name": "نمو",
           "alternateName": "Growth",
-          "description": "إدارة إعلانات شهرية. يبدأ من 10,000 ج / شهر. ميزانية الإعلان مش ضمن الأتعاب.",
+          "description": "إدارة إعلانات، وإبداعات وفيديو قصير، وتقرير شهري. يبدأ من 10,000 ج / شهر لمنصة، و13,000 ج للمنصتين. الإعلانات لوحدها من 6,000، ونمو بيضيف الإبداعات والفيديو. ميزانية الإعلان مش ضمن الأتعاب.",
           "url": "https://btop-ads-coder.github.io/ar/services/#packages",
           "priceCurrency": "EGP",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "minPrice": 10000,
-            "priceCurrency": "EGP",
-            "unitText": "MONTH"
-          }
+          "priceSpecification": [
+            {
+              "@type": "UnitPriceSpecification",
+              "minPrice": 10000,
+              "priceCurrency": "EGP",
+              "unitText": "MONTH",
+              "name": "منصة واحدة"
+            },
+            {
+              "@type": "UnitPriceSpecification",
+              "minPrice": 13000,
+              "priceCurrency": "EGP",
+              "unitText": "MONTH",
+              "name": "منصتين"
+            }
+          ]
         },
         {
           "@type": "Offer",
           "name": "بريميوم",
           "alternateName": "Premium",
-          "description": "تأسيس يبدأ من 20,000 ج، وإدارة شهرية تبدأ من 18,000 ج / شهر، مع المساعد الذكي. ميزانية الإعلان مش ضمن الأتعاب.",
+          "description": "تأسيس من 21,000 ج، ثم 18,000 ج / شهر: كل من الصفر، وإعداد المساعد، ونمو على المنصتين، وتشغيل المساعد، ومتابعة الموقع. ميزانية الإعلان ورسوم رسايل واتساب الرسمية على حسابك.",
           "url": "https://btop-ads-coder.github.io/ar/services/#packages",
           "priceCurrency": "EGP",
           "priceSpecification": [
             {
               "@type": "PriceSpecification",
-              "minPrice": 20000,
+              "minPrice": 21000,
               "priceCurrency": "EGP",
               "name": "تأسيس"
             },
             {
               "@type": "UnitPriceSpecification",
-              "minPrice": 18000,
+              "price": 18000,
               "priceCurrency": "EGP",
-              "unitText": "MONTH"
+              "unitText": "MONTH",
+              "name": "شهري"
             }
           ]
         }
@@ -530,26 +606,46 @@
       "itemListElement": [
         {
           "@type": "Offer",
-          "name": "هوية وتصميم",
-          "description": "يبدأ من 7,000 ج.",
+          "name": "هوية كاملة",
+          "description": "يبدأ من 7,000 ج (لحد 18,000 ج)، مرة واحدة: نظام شعار، وألوان، ودليل استخدام، وقوالب.",
           "url": "https://btop-ads-coder.github.io/ar/services/#branding-design",
           "priceCurrency": "EGP",
           "priceSpecification": {
             "@type": "PriceSpecification",
             "minPrice": 7000,
+            "maxPrice": 18000,
             "priceCurrency": "EGP"
           }
         },
         {
           "@type": "Offer",
-          "name": "صناعة محتوى",
-          "description": "يتسعر بعد المراجعة.",
-          "url": "https://btop-ads-coder.github.io/ar/services/#content-creation"
+          "name": "الشكل البصري الأساسي",
+          "description": "يبدأ من 3,500 ج لوحده: استخدام بسيط للشعار والألوان.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#branding-design",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 3500,
+            "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "محتوى شهري",
+          "description": "يبدأ من 3,500 ج / شهر: أفكار، وتصميم، وإنتاج ريلز.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#content-creation",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 3500,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH"
+          }
         },
         {
           "@type": "Offer",
           "name": "إدارة السوشيال ميديا",
-          "description": "يبدأ من 4,500 ج / شهر.",
+          "description": "يبدأ من 4,500 ج / شهر: نشر، وردود، ومتابعة.",
           "url": "https://btop-ads-coder.github.io/ar/services/#social-media-handling",
           "priceCurrency": "EGP",
           "priceSpecification": {
@@ -561,22 +657,31 @@
         },
         {
           "@type": "Offer",
-          "name": "إعلانات ممولة",
-          "description": "يبدأ من 6,000 ج / شهر. ميزانية الإعلان مش ضمن الأتعاب.",
+          "name": "إدارة إعلانات",
+          "description": "يبدأ من 6,000 ج / شهر لمنصة واحدة، و9,000 ج / شهر للمنصتين. ميزانية الإعلان من كارتك، ومش ضمن الأتعاب.",
           "url": "https://btop-ads-coder.github.io/ar/services/#media-buying",
           "priceCurrency": "EGP",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "minPrice": 6000,
-            "priceCurrency": "EGP",
-            "unitText": "MONTH",
-            "description": "ميزانية الإعلان مش ضمن الأتعاب"
-          }
+          "priceSpecification": [
+            {
+              "@type": "UnitPriceSpecification",
+              "minPrice": 6000,
+              "priceCurrency": "EGP",
+              "unitText": "MONTH",
+              "name": "منصة واحدة"
+            },
+            {
+              "@type": "UnitPriceSpecification",
+              "minPrice": 9000,
+              "priceCurrency": "EGP",
+              "unitText": "MONTH",
+              "name": "منصتين"
+            }
+          ]
         },
         {
           "@type": "Offer",
           "name": "ملف جوجل مابس",
-          "description": "يبدأ من 2,000 ج.",
+          "description": "يبدأ من 2,000 ج، مرة واحدة.",
           "url": "https://btop-ads-coder.github.io/ar/services/#digital-presence",
           "priceCurrency": "EGP",
           "priceSpecification": {
@@ -587,8 +692,8 @@
         },
         {
           "@type": "Offer",
-          "name": "موقع أو سلة واتساب",
-          "description": "يبدأ من 7,000 ج.",
+          "name": "موقع بسيط أو سلة واتساب",
+          "description": "يبدأ من 7,000 ج، مرة واحدة.",
           "url": "https://btop-ads-coder.github.io/ar/services/#digital-presence",
           "priceCurrency": "EGP",
           "priceSpecification": {
@@ -611,14 +716,58 @@
         },
         {
           "@type": "Offer",
-          "name": "الظهور في البحث والذكاء الاصطناعي",
-          "description": "يتسعر بعد المراجعة.",
-          "url": "https://btop-ads-coder.github.io/ar/services/#search-ai-visibility"
+          "name": "متابعة الموقع والحسابات",
+          "description": "يبدأ من 3,000 ج / شهر، من غير إعلانات.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#digital-presence",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 3000,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH"
+          }
         },
         {
           "@type": "Offer",
-          "name": "مساعد ذكي",
-          "description": "يبدأ من 2,500 ج / شهر.",
+          "name": "مراجعة وتجهيز",
+          "description": "يبدأ من 6,000 ج، مرة واحدة: Schema، وبيانات النشاط، وصفحة أسئلة.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#search-ai-visibility",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 6000,
+            "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "تحسين GEO متخصص",
+          "description": "يبدأ من 12,000 ج / شهر.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#search-ai-visibility",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 12000,
+            "priceCurrency": "EGP",
+            "unitText": "MONTH"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "إعداد المساعد الذكي",
+          "description": "يبدأ من 5,000 ج، مرة واحدة.",
+          "url": "https://btop-ads-coder.github.io/ar/services/#ai-assistant",
+          "priceCurrency": "EGP",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 5000,
+            "priceCurrency": "EGP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "تشغيل ومتابعة المساعد",
+          "description": "يبدأ من 2,500 ج / شهر. رسوم رسايل واتساب الرسمية على حسابك.",
           "url": "https://btop-ads-coder.github.io/ar/services/#ai-assistant",
           "priceCurrency": "EGP",
           "priceSpecification": {
@@ -645,7 +794,15 @@
           "name": "السعر بيتحدد بإيه؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "حسب حجم نشاطك، وعدد الفروع، ونطاق الشغل اللي نتفق عليه. السعر النهائي بعد مكالمة ربع ساعة، ومراجعة مجانية."
+            "text": "بحجم النشاط، وعدد الفروع، وعدد المنصات، وحالة حساباتك دلوقتي. بتعرفه بعد مكالمة 15 دقيقة ومراجعة مجانية، ومكتوب قبل أي تنفيذ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ميزانية الإعلان داخلة في السعر؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لأ. بتدفعها من كارتك على حسابات باسمك. أتعابنا منفصلة عنها."
           }
         },
         {
@@ -653,39 +810,31 @@
           "name": "ينفع أدفع بالشهر؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "أيوه. باقة الأساس بتتعرض بالشهر، لمدة حوالي 10 أسابيع. و«نمو» و«بريميوم» شهريين بعد التأسيس. و«خطوة أولى» دفعها مرة واحدة على أسبوعين."
+            "text": "الخدمات الشهرية شهر بشهر. «الأساس» بيتقسم على 3 دفعات. والتأسيس نص مع البداية ونص عند التسليم."
           }
         },
         {
           "@type": "Question",
-          "name": "ميزانية الإعلانات داخلة في السعر؟",
+          "name": "فيه عقد بمدة إلزامية؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "لا. ميزانية الإعلان من كارتك، للحسابات اللي باسمك. وأتعاب الإدارة منفصلة عنها."
+            "text": "لأ. الإدارة والمتابعة شهر بشهر، وتقدر توقف بإشعار قبلها بأسبوعين."
           }
         },
         {
           "@type": "Question",
-          "name": "خطوة أولى تشمل إيه؟",
+          "name": "لو وقفت الشغل، الحسابات بتاعة مين؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "بيانات النشاط، وملف جوجل مابس، ووصف أساسي. في أسبوعين. من غير إعلانات، ومن غير موقع أو ستور."
+            "text": "بتاعتك. الحسابات والبكسل والموقع باسمك من أول يوم."
           }
         },
         {
           "@type": "Question",
-          "name": "ينفع آخد خدمة واحدة لوحدها؟",
+          "name": "آخد خدمة لوحدها ولا باقة؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "أيوه. كل خدمة ليها سعر يبدأ من، وتقدر تطلبها لوحدها. أو تختار باقة تجمع أكتر من بند."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "النتائج بتبان امتى؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "التأسيس والبيانات يبانوا من أول أسبوعين لعدة أسابيع، حسب حجم الشغل. الظهور والإعلانات شغل مستمر، ومش هنوعدك بترتيب على جوجل ولا بعدد عملاء ثابت."
+            "text": "لو محتاج حاجة واحدة، خدها لوحدها. لو محتاج 3 حاجات أو أكتر، الباقة غالباً أوفر، والمكالمة الأولى بتوضح ده."
           }
         }
       ]
@@ -723,9 +872,9 @@
         <p class="svc-num"><span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5c-4.7 0-8.5 3.4-8.5 7.6 0 3.2 2.4 4.4 4.3 4.4h1.6a1.7 1.7 0 0 1 1.2 2.9c-.8.9-.2 2.1 1.1 2.1 4.6 0 8.8-3.1 8.8-8.2 0-5-3.8-8.8-8.5-8.8Z"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.8" r="1"/><circle cx="16" cy="10" r="1"/></svg></span><span class="num">01</span></p>
         <h2>هوية وتصميم <span class="en-term" lang="en" dir="ltr">(Branding &amp; Design)</span></h2>
         <p class="svc-sub">الهوية البصرية والشعار <span class="en-term" lang="en" dir="ltr">(Visual Identity &amp; Logo)</span></p>
-        <p class="svc-price">يبدأ من <b class="num">7,000</b> ج</p>
+        <p class="svc-price">هوية كاملة <span class="en-term" lang="en" dir="ltr">(Full Identity)</span>: يبدأ من <b class="num">7,000</b> ج<small class="price-note">لحد 18,000 ج، مرة واحدة.<br>الشكل البصري الأساسي <span class="en-term" lang="en" dir="ltr">(Basic Look)</span> لوحده: يبدأ من 3,500 ج.</small></p>
         <p class="lead">شكل بصري عملي تستخدمه على طول.<br>نشاطك يبان بشكل واحد على الموقع والحسابات.</p>
-        <p class="note">ده شكل بصري تشتغل بيه على طول.<br>مش نظام هوية كامل بدليل استخدام طويل.</p>
+        <p class="note">الهوية الكاملة: نظام شعار، وألوان، ودليل استخدام، وقوالب.<br>الشكل البصري الأساسي اللي جوه «من الصفر» استخدام بسيط للشعار والألوان بس.<br>علشان كده مش هتدفعه مرتين.</p>
       </div>
       <div class="panel"><h3>داخل الخدمة</h3><ul class="check"><li>شعار وهوية بصرية <span class="en-term" lang="en" dir="ltr">(Logo &amp; Visual Identity)</span> تستخدمها على طول (ألوان، خطوط)</li><li>صور الملف والغلاف <span class="en-term" lang="en" dir="ltr">(Profile &amp; Cover Images)</span> لحسابات النشاط <span class="en-term" lang="en" dir="ltr">(Business Accounts)</span></li><li>نفس الشكل على الموقع والحسابات</li></ul></div>
     </div></section>
@@ -734,9 +883,9 @@
         <p class="svc-num"><span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="m10 9.2 4.6 2.8-4.6 2.8Z"/></svg></span><span class="num">02</span></p>
         <h2>صناعة محتوى <span class="en-term" lang="en" dir="ltr">(Content Creation)</span></h2>
         <p class="svc-sub">أفكار إعلانية وبوستات وريلز <span class="en-term" lang="en" dir="ltr">(Ad Ideas, Posts &amp; Reels)</span></p>
-        <p class="svc-price">يتسعر بعد المراجعة</p>
+        <p class="svc-price">يبدأ من <b class="num">3,500</b> ج / شهر</p>
         <p class="lead">أفكار ومواد لإعلاناتك وحساباتك.<br>أفكار إعلانية، بوستات، وفيديو قصير (ريلز).</p>
-        <p class="note">المحتوى بنعمله للحسابات والمنصات اللي نتفق عليها.</p>
+        <p class="note">المحتوى هنا: أفكار، وتصميم، وإنتاج ريلز.<br>أما النشر والردود والمتابعة فدي «إدارة السوشيال ميديا» .. خدمة تانية.</p>
       </div>
       <div class="panel"><h3>داخل الخدمة</h3><ul class="check"><li>أفكار إعلانية <span class="en-term" lang="en" dir="ltr">(Ad Ideas)</span></li><li>توليد إبداعات إعلانية <span class="en-term" lang="en" dir="ltr">(Ad Creatives)</span> (تصميمات ثابتة وفيديو قصير مولَّد)</li><li>بوستات <span class="en-term" lang="en" dir="ltr">(Posts)</span> لحسابات النشاط <span class="en-term" lang="en" dir="ltr">(Business Accounts)</span></li><li>محتوى فيديو قصير <span class="en-term" lang="en" dir="ltr">(Reels)</span></li></ul></div>
     </div></section>
@@ -747,7 +896,7 @@
         <p class="svc-sub">نشر ومتابعة وترويج <span class="en-term" lang="en" dir="ltr">(Publishing, Follow-up &amp; Promotion)</span></p>
         <p class="svc-price">يبدأ من <b class="num">4,500</b> ج / شهر</p>
         <p class="lead">إحنا نمسك حسابات نشاطك على السوشيال ميديا.<br>نشر ومتابعة وترويج.</p>
-        <p class="note">الحسابات باسمك .. ولو الشغل وقف، فضلت ملكك.<br>ومش هنوعدك بعدد متابعين أو عملاء ثابت.</p>
+        <p class="note">هنا بننشر، ونرد، ونتابع.<br>وإنتاج المحتوى نفسه في «صناعة محتوى».<br>الحسابات باسمك .. ولو الشغل وقف، تفضل ملكك.</p>
       </div>
       <div class="panel"><h3>داخل الخدمة</h3><ul class="check"><li>النشر <span class="en-term" lang="en" dir="ltr">(Publishing)</span> على حسابات النشاط <span class="en-term" lang="en" dir="ltr">(Business Accounts)</span></li><li>متابعة الحسابات <span class="en-term" lang="en" dir="ltr">(Follow-up)</span></li><li>ترويج المحتوى والصفحات <span class="en-term" lang="en" dir="ltr">(Promotion)</span></li></ul></div>
     </div></section>
@@ -756,7 +905,7 @@
         <p class="svc-num"><span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5v-7L14 4v16L4 15.5Z"/><path d="M14 9.5c2.2 0 4 2 4 2.5s-1.8 2.5-4 2.5"/><path d="M16.5 7.5c2 .7 3.7 2.4 4.4 4.5-.7 2.1-2.4 3.8-4.4 4.5"/></svg></span><span class="num">04</span></p>
         <h2>إعلانات ممولة <span class="en-term" lang="en" dir="ltr">(Media Buying)</span></h2>
         <p class="svc-sub">حملات ميتا وجوجل <span class="en-term" lang="en" dir="ltr">(Meta &amp; Google Campaigns)</span></p>
-        <p class="svc-price">يبدأ من <b class="num">6,000</b> ج / شهر<small class="price-note">ميزانية الإعلان مش ضمن الأتعاب.</small></p>
+        <p class="svc-price">يبدأ من <b class="num">6,000</b> ج / شهر لمنصة واحدة<small class="price-note">و9,000 ج / شهر للمنصتين.<br>ميزانية الإعلان من كارتك، ومش ضمن الأتعاب.</small></p>
         <p class="lead">حملات على ميتا وجوجل.<br>أفكار، إبداعات وفيديو قصير، إدارة وتحسين.<br>وتقرير كل شهر.</p>
         <p class="note">ميزانية الإعلان من كارتك للمنصات على طول، للحسابات اللي باسمك.<br>ومش من أتعاب الإدارة.</p>
       </div>
@@ -767,9 +916,9 @@
         <p class="svc-num"><span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="13" rx="2"/><path d="M3.5 9h17M8 20h8"/></svg></span><span class="num">05</span></p>
         <h2>حضور أونلاين <span class="en-term" lang="en" dir="ltr">(Digital Presence)</span></h2>
         <p class="svc-sub">موقع وحسابات النشاط <span class="en-term" lang="en" dir="ltr">(Website &amp; Business Accounts)</span></p>
-        <p class="svc-price">ملف جوجل مابس <span class="en-term" lang="en" dir="ltr">(Google Business Profile)</span>: يبدأ من <b class="num">2,000</b> ج<small class="price-note">موقع أو سلة واتساب <span class="en-term" lang="en" dir="ltr">(Website / WhatsApp Cart)</span>: يبدأ من <b class="num">7,000</b> ج.<br>متجر شوبيفاي <span class="en-term" lang="en" dir="ltr">(Shopify)</span> بدفع إلكتروني: يبدأ من <b class="num">18,000</b> ج، غير اشتراك المنصة <span class="en-term" lang="en" dir="ltr">(Platform Subscription)</span>.</small></p>
+        <p class="svc-price">ملف جوجل مابس <span class="en-term" lang="en" dir="ltr">(Google Business Profile)</span>: يبدأ من <b class="num">2,000</b> ج<small class="price-note">موقع بسيط أو سلة واتساب <span class="en-term" lang="en" dir="ltr">(Website / WhatsApp Cart)</span>: يبدأ من 7,000 ج.<br>متجر شوبيفاي <span class="en-term" lang="en" dir="ltr">(Shopify)</span> بدفع إلكتروني: يبدأ من 18,000 ج، غير اشتراك المنصة.<br>متابعة الموقع والحسابات <span class="en-term" lang="en" dir="ltr">(Follow-up)</span>: يبدأ من 3,000 ج / شهر، من غير إعلانات.</small></p>
         <p class="lead">موقع بسيط لنشاطك (تعريف، خدمات، تواصل).<br>وحسابات النشاط، وإطلاق مع التتبع الأساسي.<br>الموقع بيبدأ على Google Sites .. ويتنقل لدومين خاص بيك لما يبقى عندك.</p>
-        <p class="note">الحسابات والبكسل والموقع .. باسمك.<br>ولو الشغل وقف، فضلوا ملكك.</p>
+        <p class="note">الحسابات والبكسل والموقع .. باسمك.<br>ولو الشغل وقف، يفضلوا ملكك.</p>
       </div>
       <div class="panel"><h3>داخل الخدمة</h3><ul class="check"><li>موقع إلكتروني بسيط <span class="en-term" lang="en" dir="ltr">(Website)</span> لنشاطك (صفحات أساسية: تعريف، خدمات، تواصل)، على Google Sites لحد ما يبقى عندك دومين <span class="en-term" lang="en" dir="ltr">(Domain)</span></li><li>إعداد حسابات النشاط <span class="en-term" lang="en" dir="ltr">(Business Accounts)</span> (ميتا بزنس <span class="en-term" lang="en" dir="ltr">(Meta Business)</span>، فيسبوك/إنستجرام <span class="en-term" lang="en" dir="ltr">(Facebook / Instagram)</span> حسب المتاح، وملف جوجل بزنس <span class="en-term" lang="en" dir="ltr">(Google Business Profile)</span>)</li><li>إطلاق <span class="en-term" lang="en" dir="ltr">(Launch)</span>: ربط التتبع الأساسي <span class="en-term" lang="en" dir="ltr">(Basic Tracking)</span> (بكسل ميتا <span class="en-term" lang="en" dir="ltr">(Meta Pixel)</span> وتحليلات جوجل <span class="en-term" lang="en" dir="ltr">(Google Analytics)</span>)، مراجعة قبل النشر <span class="en-term" lang="en" dir="ltr">(Pre-publish Review)</span>، وتسليم الحسابات والموقع باسمك <span class="en-term" lang="en" dir="ltr">(Handover)</span></li></ul></div>
     </div></section>
@@ -778,7 +927,7 @@
         <p class="svc-num"><span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16.5 20.5 21M9 11h4M11 9v4"/></svg></span><span class="num">06</span><span class="badge">اللي بيميّزنا</span></p>
         <h2>الظهور في البحث والذكاء الاصطناعي <span class="en-term" lang="en" dir="ltr">(Search &amp; AI Visibility)</span></h2>
         <p class="svc-sub">الظهور على جوجل والبحث بالذكاء الاصطناعي <span class="en-term" lang="en" dir="ltr">(Google &amp; AI Search Visibility)</span></p>
-        <p class="svc-price">يتسعر بعد المراجعة<small class="price-note">تحسين الظهور المتخصص <span class="en-term" lang="en" dir="ltr">(GEO / ASO)</span>.</small></p>
+        <p class="svc-price">مراجعة وتجهيز <span class="en-term" lang="en" dir="ltr">(Review &amp; Setup)</span>: يبدأ من <b class="num">6,000</b> ج<small class="price-note">مرة واحدة: Schema، وبيانات النشاط، وصفحة أسئلة.<br>تحسين GEO متخصص <span class="en-term" lang="en" dir="ltr">(Specialised GEO)</span>: يبدأ من 12,000 ج / شهر.</small></p>
         <p class="lead">إنك تظهر على جوجل وفي البحث بالذكاء الاصطناعي.<br>بنجهّز موقعك علشان جوجل وأدوات الذكاء الاصطناعي يفهموا نشاطك أوضح.</p>
         <p class="note">ده بيساعد جوجل وأدوات الذكاء الاصطناعي يفهموا نشاطك.<br>بس مش وعد بترتيب معيّن.</p>
       </div>
@@ -789,7 +938,7 @@
         <p class="svc-num"><span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16.5V8.5A3.5 3.5 0 0 1 8.5 5h7A3.5 3.5 0 0 1 19 8.5v5A3.5 3.5 0 0 1 15.5 17H9l-4 3v-3.5Z"/><path d="M9.5 10.5h5M9.5 13h3"/></svg></span><span class="num">07</span><span class="badge">اللي بيميّزنا</span></p>
         <h2>مساعد ذكي <span class="en-term" lang="en" dir="ltr">(AI Assistant)</span></h2>
         <p class="svc-sub">مساعد ذكي بيرد على العملاء <span class="en-term" lang="en" dir="ltr">(AI Assistant for Customers)</span></p>
-        <p class="svc-price">يبدأ من <b class="num">2,500</b> ج / شهر</p>
+        <p class="svc-price">إعداد <span class="en-term" lang="en" dir="ltr">(Setup)</span>: يبدأ من <b class="num">5,000</b> ج<small class="price-note">وبعدها تشغيل ومتابعة: يبدأ من 2,500 ج / شهر.<br>رسوم رسايل واتساب الرسمية على حسابك.</small></p>
         <p class="lead">مساعد على القناة اللي نتفق عليها (واتساب أو ماسنجر) .. بيرد على عملائك 24 ساعة.<br>ومعاه متابعة بعد التشغيل.</p>
         <p class="note">لو الشغل على الواجهة الرسمية لواتساب أو ميتا.<br>رسوم الرسايل الرسمية على حسابك .. حسب الاستخدام.</p>
       </div>
@@ -799,40 +948,40 @@
 
     <section class="section pkg-section" id="packages"><div class="container">
       <div class="section-head"><p class="kicker">الباقات والأسعار</p><h2>الباقات على حسب وضعك.</h2><p>الأسعار بالجنيه.<br>بنكتبها يبدأ من، أو كنطاق.<br>السعر النهائي بعد مكالمة ربع ساعة، ومراجعة مجانية.</p></div>
-      <h3 class="pkg-group-head">بداية المحل <span class="en-term" lang="en" dir="ltr">(Shop Start)</span></h3>
+      <h3 class="pkg-group-head">عندك محل وعايز الناس تلاقيك؟</h3>
       <div class="card-grid">
         <article class="card">
-          <h3>خطوة أولى <span class="en-term" lang="en" dir="ltr">(First Step)</span> <small>أسبوعان</small></h3>
-          <p class="price">من <b class="num">5,000</b> لـ <b class="num">8,000</b> ج</p>
-          <p>بيانات النشاط <span class="en-term" lang="en" dir="ltr">(Business Data)</span>، وملف جوجل مابس <span class="en-term" lang="en" dir="ltr">(Google Business Profile)</span>، ووصف أساسي <span class="en-term" lang="en" dir="ltr">(Basic Description)</span>.</p>
+          <h3>خطوة أولى <span class="en-term" lang="en" dir="ltr">(First Step)</span> <small>أسبوعين</small></h3>
+          <p class="price">من <b class="num">3,500</b> لـ <b class="num">5,000</b> ج<small class="price-note">مرة واحدة.</small></p>
+          <p>ملف جوجل مابس <span class="en-term" lang="en" dir="ltr">(Google Business Profile)</span>، وتوحيد البيانات <span class="en-term" lang="en" dir="ltr">(Data Consistency)</span>، ووصف أساسي <span class="en-term" lang="en" dir="ltr">(Basic Description)</span>.<br>وتسجيل على 2 لـ 3 أدلة محلية <span class="en-term" lang="en" dir="ltr">(Local Directories)</span>.</p>
         </article>
         <article class="card">
-          <h3>الأساس <span class="en-term" lang="en" dir="ltr">(Foundation)</span> <small>حوالي 10 أسابيع</small></h3>
-          <p class="price">يبدأ من <b class="num">6,000</b> ج / شهر<small class="price-note">لمدة شهرين ونص.<br>الإجمالي من 15,000 لـ 35,000 ج، حسب حجم النشاط</small></p>
-          <p>ظهور محلي مرتب <span class="en-term" lang="en" dir="ltr">(Local Visibility)</span>: بيانات، وجوجل، ومحتوى، وتقييمات حقيقية.<br>سلة واتساب <span class="en-term" lang="en" dir="ltr">(WhatsApp Cart)</span> أو تحسين موقع قائم <span class="en-term" lang="en" dir="ltr">(Website Improvement)</span> يبدأ من 7,000 ج، وداخل نطاق الإجمالي حسب حجم الشغل.</p>
+          <h3>الأساس <span class="en-term" lang="en" dir="ltr">(Foundation)</span> <small>10 أسابيع</small></h3>
+          <p class="price"><b class="num">16,000</b> لـ <b class="num">26,000</b> ج على 10 أسابيع<small class="price-note">على 3 دفعات.</small></p>
+          <p>تشغيل محلي لمحل شغال .. من غير بناء موقع.<br>كل الخطوة الأولى، ومحتوى قرار <span class="en-term" lang="en" dir="ltr">(Decision Content)</span>، ونظام طلب تقييمات حقيقية <span class="en-term" lang="en" dir="ltr">(Review Request System)</span>، ومتابعة 10 أسابيع.<br>السلة أو الموقع <span class="en-term" lang="en" dir="ltr">(WhatsApp Cart / Website)</span>: إضافة من 7,000 ج.</p>
         </article>
       </div>
-      <h3 class="pkg-group-head">باقات الوكالة <span class="en-term" lang="en" dir="ltr">(Agency Packages)</span></h3>
+      <h3 class="pkg-group-head">لسه مالكش وجود أونلاين؟</h3>
       <div class="card-grid cols-3">
         <article class="card">
           <h3>من الصفر <span class="en-term" lang="en" dir="ltr">(Scratch)</span> <small>مرة واحدة</small></h3>
-          <p class="price">يبدأ من <b class="num">15,000</b> ج</p>
-          <p>شكل بصري أساسي <span class="en-term" lang="en" dir="ltr">(Basic Visual Identity)</span>، وموقع بسيط <span class="en-term" lang="en" dir="ltr">(Website)</span>، وحسابات النشاط <span class="en-term" lang="en" dir="ltr">(Business Accounts)</span>.<br>وتجهيز الموقع لجوجل ومساعدات الذكاء الاصطناعي <span class="en-term" lang="en" dir="ltr">(Search &amp; AI Visibility Prep)</span>.</p>
+          <p class="price">يبدأ من <b class="num">17,000</b> ج</p>
+          <p>تأسيس لنشاط لسه مالوش وجود أونلاين.<br>شكل بصري أساسي <span class="en-term" lang="en" dir="ltr">(Basic Look)</span>، وموقع بسيط بكذا صفحة <span class="en-term" lang="en" dir="ltr">(Website)</span>، وحسابات النشاط <span class="en-term" lang="en" dir="ltr">(Business Accounts)</span>.<br>وتجهيز أساسي للبحث والذكاء الاصطناعي <span class="en-term" lang="en" dir="ltr">(Search &amp; AI Setup)</span>، وتتبع وإطلاق <span class="en-term" lang="en" dir="ltr">(Tracking &amp; Launch)</span>.<br>ولو محلك شغال ومحتاج الناس تلاقيك .. «الأساس» هو اللي ليك.</p>
         </article>
         <article class="card">
           <h3>نمو <span class="en-term" lang="en" dir="ltr">(Growth)</span> <small>شهري</small></h3>
-          <p class="price">يبدأ من <b class="num">10,000</b> ج / شهر<small class="price-note">إدارة إعلانات.<br>أقل قيمة، والسعر النهائي حسب حجم الحملات</small></p>
-          <p>أفكار، إبداعات <span class="en-term" lang="en" dir="ltr">(Creatives)</span>، وإدارة حملات ميتا <span class="en-term" lang="en" dir="ltr">(Meta)</span> و/أو جوجل <span class="en-term" lang="en" dir="ltr">(Google)</span>.<br>ميزانية الإعلان <span class="en-term" lang="en" dir="ltr">(Ad Spend)</span> مش ضمن الأتعاب.</p>
+          <p class="price">يبدأ من <b class="num">10,000</b> ج / شهر<small class="price-note">لمنصة واحدة.<br>و13,000 ج / شهر للمنصتين.</small></p>
+          <p>إدارة إعلانات <span class="en-term" lang="en" dir="ltr">(Ads Management)</span>، وإبداعات وفيديو قصير <span class="en-term" lang="en" dir="ltr">(Creatives &amp; Short Video)</span>، وتقرير شهري <span class="en-term" lang="en" dir="ltr">(Monthly Report)</span>.<br>الإعلانات لوحدها من 6,000، ونمو بيضيف الإبداعات والفيديو.<br>ميزانية الإعلان <span class="en-term" lang="en" dir="ltr">(Ad Spend)</span> مش ضمن الأتعاب.</p>
         </article>
         <article class="card pkg-top">
           <h3>بريميوم <span class="en-term" lang="en" dir="ltr">(Premium)</span> <small>الباقة الأشمل</small></h3>
-          <p class="price">تأسيس يبدأ من <b class="num">20,000</b> ج + يبدأ من <b class="num">18,000</b> ج / شهر</p>
-          <p>تأسيس، إعلانات ميتا <span class="en-term" lang="en" dir="ltr">(Meta)</span> وجوجل <span class="en-term" lang="en" dir="ltr">(Google)</span>، إبداعات <span class="en-term" lang="en" dir="ltr">(Creatives)</span>، ومساعد <span class="en-term" lang="en" dir="ltr">(AI Assistant)</span> بيرد على عملائك.<br>ميزانية الإعلان <span class="en-term" lang="en" dir="ltr">(Ad Spend)</span> مش ضمن الأتعاب.</p>
+          <p class="price"><span class="price-line">تأسيس من <b class="num">21,000</b> ج</span><span class="price-line">ثم <b class="num">18,000</b> ج / شهر</span></p>
+          <p>كل «من الصفر»، وإعداد المساعد الذكي <span class="en-term" lang="en" dir="ltr">(AI Assistant)</span>.<br>و«نمو» على المنصتين، وتشغيل المساعد، ومتابعة الموقع.<br>ميزانية الإعلان <span class="en-term" lang="en" dir="ltr">(Ad Spend)</span> ورسوم رسايل واتساب الرسمية على حسابك.</p>
         </article>
       </div>
       <div class="pkg-extras">
         <h3>يتسعر لوحده <span class="en-term" lang="en" dir="ltr">(Priced Separately)</span></h3>
-        <p>إدارة الإعلانات <span class="en-term" lang="en" dir="ltr">(Ads Management)</span>، والمساعد الذكي <span class="en-term" lang="en" dir="ltr">(AI Assistant)</span>، وتحسين الظهور المتخصص <span class="en-term" lang="en" dir="ltr">(GEO / ASO)</span>، والهوية الكاملة <span class="en-term" lang="en" dir="ltr">(Full Identity)</span>: كل بند منهم له سعره، إلا لو داخل في باقة زي «نمو» أو «بريميوم».<br>الهوية الكاملة <span class="en-term" lang="en" dir="ltr">(Full Identity)</span>: من 7,000 لـ 18,000 ج.<br>سلة واتساب <span class="en-term" lang="en" dir="ltr">(WhatsApp Cart)</span>، أو تحسين موقع قائم <span class="en-term" lang="en" dir="ltr">(Website Improvement)</span>: يبدأ من 7,000 ج.<br>متجر شوبيفاي <span class="en-term" lang="en" dir="ltr">(Shopify)</span> بدفع إلكتروني: يبدأ من 18,000 ج، غير اشتراك المنصة <span class="en-term" lang="en" dir="ltr">(Platform Subscription)</span>.<br>ميزانية الإعلان <span class="en-term" lang="en" dir="ltr">(Ad Spend)</span> من كارتك، ومش ضمن الأتعاب.</p>
+        <ul class="price-list"><li><span>هوية كاملة <span class="en-term" lang="en" dir="ltr">(Full Identity)</span></span><b>من 7,000 لـ 18,000 ج</b></li><li><span>الشكل البصري الأساسي <span class="en-term" lang="en" dir="ltr">(Basic Look)</span></span><b>من 3,500 ج</b></li><li><span>محتوى شهري <span class="en-term" lang="en" dir="ltr">(Monthly Content)</span></span><b>من 3,500 ج / شهر</b></li><li><span>إدارة السوشيال ميديا <span class="en-term" lang="en" dir="ltr">(Social Media Handling)</span></span><b>من 4,500 ج / شهر</b></li><li><span>إدارة إعلانات <span class="en-term" lang="en" dir="ltr">(Ads Management)</span></span><b>من 6,000 ج / شهر لمنصة، 9,000 للمنصتين</b></li><li><span>ملف جوجل مابس <span class="en-term" lang="en" dir="ltr">(Google Business Profile)</span></span><b>من 2,000 ج</b></li><li><span>موقع بسيط أو سلة واتساب <span class="en-term" lang="en" dir="ltr">(Website / WhatsApp Cart)</span></span><b>من 7,000 ج</b></li><li><span>متجر شوبيفاي بدفع إلكتروني <span class="en-term" lang="en" dir="ltr">(Shopify)</span></span><b>من 18,000 ج + اشتراك المنصة</b></li><li><span>متابعة الموقع والحسابات <span class="en-term" lang="en" dir="ltr">(Site &amp; Accounts Follow-up)</span></span><b>من 3,000 ج / شهر</b></li><li><span>مراجعة وتجهيز للبحث والذكاء الاصطناعي <span class="en-term" lang="en" dir="ltr">(Review &amp; Setup)</span></span><b>من 6,000 ج</b></li><li><span>تحسين GEO متخصص <span class="en-term" lang="en" dir="ltr">(Specialised GEO)</span></span><b>من 12,000 ج / شهر</b></li><li><span>إعداد المساعد الذكي <span class="en-term" lang="en" dir="ltr">(AI Assistant Setup)</span></span><b>من 5,000 ج</b></li><li><span>تشغيل ومتابعة المساعد <span class="en-term" lang="en" dir="ltr">(AI Assistant Operation)</span></span><b>من 2,500 ج / شهر</b></li><li><span>ميزانية الإعلان <span class="en-term" lang="en" dir="ltr">(Ad Spend)</span></span><b>من كارتك، مش ضمن الأتعاب</b></li></ul>
         <a class="more" href="../welcome/">التفاصيل الكاملة، أو جاوب على أسئلة سريعة<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
       </div>
     </div></section>
@@ -845,12 +994,12 @@
     <section class="section section-soft" id="pricing-faq"><div class="container">
       <div class="section-head"><p class="kicker">استفسار عن الأسعار</p><h2>أسئلة عن الأسعار</h2><p>الأسعار تبدأ من، أو كنطاق.<br>والسعر النهائي بعد مكالمة ربع ساعة، ومراجعة مجانية.</p></div>
       <div class="faq">
-        <details><summary><span>السعر بيتحدد بإيه؟</span></summary><p>حسب حجم نشاطك، وعدد الفروع، ونطاق الشغل اللي نتفق عليه.<br>السعر النهائي بعد مكالمة ربع ساعة، ومراجعة مجانية.</p></details>
-        <details><summary><span>ينفع أدفع بالشهر؟</span></summary><p>أيوه.<br>باقة الأساس <span class="en-term" lang="en" dir="ltr">(Foundation)</span> بتتعرض بالشهر، لمدة حوالي 10 أسابيع.<br>و«نمو» و«بريميوم» شهريين بعد التأسيس.<br>و«خطوة أولى» دفعها مرة واحدة على أسبوعين.</p></details>
-        <details><summary><span>ميزانية الإعلانات <span class="en-term" lang="en" dir="ltr">(Ad Spend)</span> داخلة في السعر؟</span></summary><p>لا.<br>ميزانية الإعلان من كارتك، للحسابات اللي باسمك.<br>وأتعاب الإدارة منفصلة عنها.</p></details>
-        <details><summary><span>خطوة أولى <span class="en-term" lang="en" dir="ltr">(First Step)</span> تشمل إيه؟</span></summary><p>بيانات النشاط <span class="en-term" lang="en" dir="ltr">(Business Data)</span>، وملف جوجل مابس <span class="en-term" lang="en" dir="ltr">(Google Business Profile)</span>، ووصف أساسي <span class="en-term" lang="en" dir="ltr">(Basic Description)</span>.<br>في أسبوعين.<br>من غير إعلانات، ومن غير موقع أو ستور.</p></details>
-        <details><summary><span>ينفع آخد خدمة واحدة لوحدها؟</span></summary><p>أيوه.<br>كل خدمة ليها سعر يبدأ من، وتقدر تطلبها لوحدها.<br>أو تختار باقة تجمع أكتر من بند.</p></details>
-        <details><summary><span>النتائج بتبان امتى؟</span></summary><p>التأسيس والبيانات يبانوا من أول أسبوعين لعدة أسابيع، حسب حجم الشغل.<br>الظهور والإعلانات شغل مستمر، ومش هنوعدك بترتيب على جوجل ولا بعدد عملاء ثابت.</p></details>
+        <details><summary><span>السعر بيتحدد بإيه؟</span></summary><p>بحجم النشاط، وعدد الفروع، وعدد المنصات، وحالة حساباتك دلوقتي.<br>بتعرفه بعد مكالمة 15 دقيقة ومراجعة مجانية، ومكتوب قبل أي تنفيذ.</p></details>
+        <details><summary><span>ميزانية الإعلان داخلة في السعر؟</span></summary><p>لأ.<br>بتدفعها من كارتك على حسابات باسمك.<br>أتعابنا منفصلة عنها.</p></details>
+        <details><summary><span>ينفع أدفع بالشهر؟</span></summary><p>الخدمات الشهرية شهر بشهر.<br>«الأساس» بيتقسم على 3 دفعات.<br>والتأسيس نص مع البداية ونص عند التسليم.</p></details>
+        <details><summary><span>فيه عقد بمدة إلزامية؟</span></summary><p>لأ.<br>الإدارة والمتابعة شهر بشهر، وتقدر توقف بإشعار قبلها بأسبوعين.</p></details>
+        <details><summary><span>لو وقفت الشغل، الحسابات بتاعة مين؟</span></summary><p>بتاعتك.<br>الحسابات والبكسل والموقع باسمك من أول يوم.</p></details>
+        <details><summary><span>آخد خدمة لوحدها ولا باقة؟</span></summary><p>لو محتاج حاجة واحدة، خدها لوحدها.<br>لو محتاج 3 حاجات أو أكتر، الباقة غالباً أوفر، والمكالمة الأولى بتوضح ده.</p></details>
       </div>
       <p class="faq-cta"><a class="btn btn-primary btn-lg" href="https://wa.me/201096600559?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%B3%D8%B9%D8%B1%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B9%D9%86%D8%AF%20B.Top" rel="nofollow noopener">اسأل عن سعر خدمتك</a></p>
     </div></section>
