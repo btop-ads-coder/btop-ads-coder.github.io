@@ -1,0 +1,104 @@
+/* TH Group draft. Palette from the client's Facebook logo: orange #F49C17, sky blue #1CA9E1, deep teal #154A5A. */
+@font-face { font-family: "Cairo"; src: url("../../fonts/Cairo-Variable.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("../../fonts/PlusJakartaSans-Variable.ttf") format("truetype"); font-weight: 200 800; font-display: swap; }
+:root { --font-head: "Cairo", "Plus Jakarta Sans", sans-serif; --font-body: "Cairo", "Plus Jakarta Sans", sans-serif; --sky: #1CA9E1; --sky-d: #0E7FB3; }
+html[lang="en"] { --font-head: "Plus Jakarta Sans", "Cairo", sans-serif; --font-body: "Plus Jakarta Sans", "Cairo", sans-serif; }
+body.thg { --tint: #EAF7FD; --soft: #FFF3E0; }
+body.thg { color: var(--rd); }
+
+.thg .dbtn-red, .thg .cart-btn-red, .thg .dcart-badge, .thg .dcart[aria-expanded="true"] { color: #fff; background: var(--rd); border-color: var(--rd); }
+.thg .dbtn-red { box-shadow: 0 8px 20px rgba(21,74,90,.28); font-weight: 800; }
+.thg .dbtn-red:hover, .thg .cart-btn-red:hover { background: #1c5d72; color: #fff; border-color: #1c5d72; }
+.thg .dbtn-fb { background: var(--sky); border-color: var(--sky); color: #fff; font-weight: 800; }
+.thg .dbtn-fb svg { color: #fff; }
+.thg .dbtn-fb:hover { background: var(--sky-d); border-color: var(--sky-d); color: #fff; }
+.thg .dbtn-call { background: #fff; border-color: var(--rd); color: var(--rd); font-weight: 800; }
+.thg .dbtn-call:hover { background: var(--rd); color: #fff; }
+.thg .dbtn-line { border-color: var(--rd); color: var(--rd); }
+.thg .dbtn-ghost { background: #fff; border-color: var(--r); color: var(--rd); font-weight: 800; }
+.thg .dbtn-ghost:hover { background: var(--r); color: var(--rd); }
+.thg .dbtn-wa { font-weight: 800; }
+.thg .dbanner { background: var(--rd); }
+.thg .dbanner strong { color: var(--r); }
+.thg .dhead { border-bottom-color: var(--r); }
+.thg .dbrand { color: var(--rd); font-size: 17px; }
+.thg .dbrand-t { font-family: "Plus Jakarta Sans", var(--font-head), sans-serif; font-weight: 800; letter-spacing: -.01em; }
+.thg .dnav a:hover { background: var(--tint); }
+
+.thg .dbrand-t, .thg .dnav a, .thg .dlink { white-space: nowrap; }
+.thg .dlang {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--r); border-color: var(--r); color: var(--rd);
+  font-weight: 800; font-size: 15px; padding: 6px 16px;
+  white-space: nowrap; flex-shrink: 0; line-height: 1.5;
+}
+html[lang="en"] .thg .dlang { font-family: "Cairo", "Plus Jakarta Sans", sans-serif; }
+html[lang="ar"] .thg .dlang { font-family: "Plus Jakarta Sans", "Cairo", sans-serif; }
+.thg .dlang:hover { background: #ffb14a; border-color: #ffb14a; color: var(--rd); }
+@media (max-width: 1099px) {
+  .thg .dnav { display: none; }
+  .thg .dlink { display: none; }
+}
+
+.thg .hero { background: linear-gradient(180deg, #FFF3E0, #EAF7FD 70%, #fff); }
+.thg .hero h1 { color: var(--rd); }
+.thg .hero h1::after { content: ""; display: block; width: 72px; height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--r), var(--sky)); margin-top: 10px; }
+.thg .hero-logo { border-color: var(--r); box-shadow: 0 14px 34px rgba(21,74,90,.12); background: #fff; }
+.lockup { display: flex; align-items: center; gap: 18px; padding: 18px 22px; }
+.lockup img { width: 104px; height: 104px; flex: none; }
+.lockup-t { display: grid; gap: 2px; line-height: 1.35; min-width: 0; }
+.lockup-t b { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 800; font-size: clamp(19px, 4.6vw, 26px); color: var(--rd); }
+.lockup-t span { font-weight: 600; font-size: clamp(14px, 3.4vw, 17px); color: #C48412; }
+.thg .k { color: var(--sky-d); }
+.thg .sec-tint { background: var(--tint); }
+.thg .sec-red .k { color: var(--r); }
+.thg .sec-red.end { background: var(--rd); }
+.thg .sec-red.end .dbtn-white { background: var(--r); color: var(--rd); }
+.thg .dfoot { background: #0C2E39; }
+.thg .ph { background: #FFF0DA; border-color: #C48412; color: var(--rd); }
+.thg :focus-visible { outline-color: var(--sky); }
+.note-small { margin-top: 18px; font-size: 14px; opacity: .85; max-width: 46rem; line-height: 1.7; }
+
+.prods-5 { display: grid; gap: 16px; margin-top: 26px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.svc-grid, .parts-grid { display: grid; gap: 16px; margin-top: 26px; }
+@media (min-width: 720px) {
+  .svc-grid, .parts-grid { grid-template-columns: repeat(2, 1fr); }
+}
+.svc, .part-card, .cover-card {
+  background: #fff; border: 2px solid var(--rl); border-radius: 22px; padding: 20px 18px;
+  display: grid; gap: 10px; box-shadow: 0 10px 26px rgba(21,74,90,.07);
+}
+.svc h3, .part-card h3, .cover-card h3 { font-size: 20px; font-weight: 800; }
+.addr-list { display: grid; gap: 12px; margin-top: 18px; }
+.addr { background: #fff; border: 2px solid var(--rl); border-radius: 18px; padding: 16px 18px; }
+.addr b { display: block; margin-bottom: 4px; }
+.addr .src { font-size: 13px; opacity: .75; margin-top: 6px; }
+.brands { display: flex; flex-wrap: wrap; gap: 8px 10px; list-style: none; padding: 0; margin: 8px 0 0; }
+.brands li { background: #fff; border: 2px solid var(--rl); border-radius: 999px; padding: 6px 14px; font-weight: 800; font-family: "Plus Jakarta Sans", sans-serif; font-size: 14px; }
+.contact-strip { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.offer-list { margin: 10px 0 0; padding-inline-start: 20px; }
+.offer-list li { margin: 0 0 4px; }
+
+/* request + call pickers */
+.req-ov, .call-pick-ov { position: fixed; inset: 0; background: rgba(12,46,57,.45); z-index: 95; }
+.req-modal, .call-pick {
+  position: fixed; inset-inline: 16px; bottom: 16px; z-index: 96; max-width: 440px; margin-inline: auto;
+  background: #fff; color: var(--rd); border-radius: 22px; padding: 20px 18px 18px;
+  box-shadow: 0 18px 40px rgba(12,46,57,.28);
+}
+html[dir="ltr"] .req-modal, html[dir="ltr"] .call-pick { left: 16px; right: 16px; }
+.req-modal h2, .call-pick-title { font-size: 20px; font-weight: 800; margin: 0 36px 12px 0; }
+html[dir="ltr"] .req-modal h2, html[dir="ltr"] .call-pick-title { margin: 0 0 12px 36px; }
+.req-x, .call-pick-x {
+  position: absolute; top: 12px; inset-inline-end: 12px; width: 36px; height: 36px;
+  border: 0; background: var(--tint); border-radius: 999px; cursor: pointer; color: var(--rd);
+}
+.req-x svg, .call-pick-x svg { width: 18px; height: 18px; display: block; margin: auto; }
+.req-fields { display: grid; gap: 10px; }
+.req-fields label { display: grid; gap: 4px; font-weight: 700; font-size: 14.5px; }
+.req-fields input, .req-fields select, .req-fields textarea {
+  font: inherit; padding: 10px 12px; border: 2px solid var(--rl); border-radius: 12px; color: var(--rd);
+}
+.req-fields textarea { min-height: 84px; resize: vertical; }
+.req-actions { margin-top: 14px; display: grid; gap: 8px; }
+.call-pick-btns { display: grid; gap: 8px; }
