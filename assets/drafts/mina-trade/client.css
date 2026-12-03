@@ -1,0 +1,10 @@
+/* Mina Trade draft. Real logo + storefront, illustrative appliance photos. */
+.slug-mina-trade .prod-img img, .slug-mina-trade .post-photo { object-fit: cover; }
+.slug-mina-trade .dbrand img, .slug-mina-trade .ig-avatar img { object-fit: contain; background: #fff; }
+.pros .hero-logo.hero-photo { padding: 0; overflow: hidden; }
+.pros .hero-logo.hero-photo img { width: 100%; height: 100%; object-fit: cover; max-width: none; aspect-ratio: 16 / 10; }
+.pros .photos-note { margin-top: 14px; font-size: 13.5px; font-weight: 700; opacity: .8; }
+.pros .visit-shots { display: grid; gap: 14px; margin-top: 22px; }
+.pros .visit-act { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.pros .dealer-k { margin-top: 18px; }
+@media (min-width: 700px) { .pros .visit-shots { grid-template-columns: 1fr 1fr; } }
