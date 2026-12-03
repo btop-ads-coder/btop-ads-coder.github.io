@@ -88,10 +88,11 @@ h1, h2, h3, .k, b, strong { font-family: var(--font-head); }
 .hls li { display: grid; justify-items: center; gap: 4px; font-size: 14px; font-weight: 700; }
 .hl-ring { width: 62px; height: 62px; border-radius: 50%; border: 2px solid var(--rl); display: grid; place-items: center; background: #fff; }
 .hl-ring img { width: 52px; height: 52px; }
+.hl-ring svg { width: 30px; height: 30px; color: var(--r); }
 .ig-cap { margin-top: 20px; font-size: 13.5px; font-weight: 700; opacity: .85; }
 .posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-top: 8px; }
 .post { aspect-ratio: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 6px; text-align: center; border-radius: 6px; }
-.post img { width: 36px; height: 36px; flex: none; }
+.post img:not(.post-photo) { width: 36px; height: 36px; flex: none; }
 .post b { font-size: 16.5px; font-weight: 800; line-height: 1.35; }
 .post-line { font-size: 16.5px; }
 .post-r { background: var(--r); color: #fff; }
@@ -227,3 +228,39 @@ body.cart-open { overflow: hidden; }
   .del-grid { grid-template-columns: 1fr 1fr; gap: 18px; }
   .visit-grid .shot-illu img, .del-grid img { width: 100%; height: auto; }
 }
+
+
+/* Suggested posts: photo tiles with caption overlay */
+.post { position: relative; overflow: hidden; padding: 0; align-items: stretch; justify-content: flex-end; }
+.post-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.post-cap { position: relative; z-index: 1; width: 100%; padding: 28px 8px 8px; background: linear-gradient(180deg, transparent, rgba(158,31,39,.88)); color: #fff; font-size: 13.5px; font-weight: 800; line-height: 1.35; text-align: center; }
+.post-ai { position: absolute; top: 6px; inset-inline-start: 6px; z-index: 2; font-size: 10px; font-weight: 800; background: rgba(255,255,255,.94); color: var(--rd); padding: 1px 7px; border-radius: 999px; line-height: 1.6; }
+
+/* Profile header action pills (WhatsApp / address) */
+.ig-btns .ig-btn { appearance: none; font: inherit; display: inline-flex; align-items: center; justify-content: center; background: rgba(247,163,157,.3); border: 0; border-radius: 10px; padding: 3px 16px; font-weight: 700; font-size: 14.5px; color: var(--rd); cursor: pointer; text-decoration: none; line-height: 1.7; }
+.ig-btns .ig-btn:hover { background: rgba(247,163,157,.55); }
+
+/* Contact strip: action buttons only, no visible numbers, no social icon dumps */
+.contact-strip { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.contact-strip .dbtn { padding: 10px 18px; font-size: 16px; }
+.dbtn-fb { background: var(--r); color: #fff; border-color: var(--r); }
+.dbtn-fb:hover { background: var(--rd); border-color: var(--rd); transform: translateY(-1px); }
+
+/* Branch picker (no numbers shown) */
+.wa-pick-ov { position: fixed; inset: 0; background: rgba(158,31,39,.45); z-index: 110; opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s; }
+.wa-pick-ov.is-open { opacity: 1; visibility: visible; }
+.wa-pick { position: fixed; z-index: 120; left: 50%; top: 50%; width: min(360px, calc(100% - 32px)); background: #fff; color: var(--rd); border-radius: 22px; padding: 28px 20px 20px; box-shadow: 0 18px 40px rgba(158,31,39,.25); transform: translate(-50%, -46%); opacity: 0; visibility: hidden; transition: opacity .2s, transform .2s, visibility .2s; }
+.wa-pick.is-open { opacity: 1; visibility: visible; transform: translate(-50%, -50%); }
+.wa-pick-title { font-family: var(--font-head); font-weight: 800; font-size: 20px; text-align: center; line-height: 1.4; margin-bottom: 14px; }
+.wa-pick-btns { display: grid; gap: 10px; }
+.wa-pick-btns .dbtn { width: 100%; }
+.wa-pick-x { position: absolute; top: 10px; inset-inline-end: 10px; display: grid; place-items: center; width: 36px; height: 36px; border: 0; background: none; color: var(--rd); cursor: pointer; padding: 0; border-radius: 50%; }
+.wa-pick-x:hover { background: rgba(247,163,157,.3); }
+.wa-pick-x svg { width: 20px; height: 20px; }
+body.wa-pick-open { overflow: hidden; }
+
+/* Cart: primary checkout (red) vs secondary info (WhatsApp) */
+.cart-btn-wa-info { background: #fff; color: #128C4A; border: 2px solid #25D366; font-size: 16px; padding: 11px 18px; }
+.cart-btn-wa-info:hover { background: #f3fff7; }
+
+.wa-box .dbtn { width: 100%; max-width: 320px; }

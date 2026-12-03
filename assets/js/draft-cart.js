@@ -1,6 +1,7 @@
 /* Demo cart for a client draft. Persists in localStorage.
-   WhatsApp number: digits only, with country code, no + or spaces.
-   Keep this in sync with WA_NUMBER in /workspace/btop/drafts_build/build.py — the catalog value wins after a rebuild. */
+   WhatsApp branches live in the draft catalog (from build.py).
+   Keep the fallback below in sync with WA_NUMBER in /workspace/btop/drafts_build/build.py —
+   the catalog value wins after a rebuild. */
 var WA_NUMBER = '201272252236';
 
 (function () {
@@ -11,7 +12,13 @@ var WA_NUMBER = '201272252236';
   var I = catalog.i18n;
   var byId = {};
   catalog.products.forEach(function (p) { byId[p.id] = p; });
-  var number = String(catalog.waNumber || WA_NUMBER || '').replace(/\D/g, '');
+
+  var branches = (catalog.waBranches && catalog.waBranches.length)
+    ? catalog.waBranches
+    : [{ id: 'default', number: String(catalog.waNumber || WA_NUMBER || '').replace(/\D/g, ''), name: '' }];
+  branches = branches.map(function (b) {
+    return { id: b.id, number: String(b.number || '').replace(/\D/g, ''), name: b.name || '' };
+  }).filter(function (b) { return b.number; });
 
   var drawer = document.getElementById('cart-drawer');
   var ov = document.getElementById('cart-ov');
@@ -21,7 +28,14 @@ var WA_NUMBER = '201272252236';
   var openBtn = document.querySelector('.dcart');
   var toastEl = document.getElementById('draft-toast');
   var lastFocus = null;
+  var lastPickFocus = null;
   var toastTimer = null;
+  var pending = null; /* { mode: 'order' | 'greet' } */
+
+  var pick = document.getElementById('wa-pick');
+  var pickOv = document.getElementById('wa-pick-ov');
+  var pickTitle = document.getElementById('wa-pick-title');
+  var pickBtns = document.getElementById('wa-pick-btns');
 
   function load() {
     try {
@@ -52,6 +66,7 @@ var WA_NUMBER = '201272252236';
     if (x) x.focus();
   }
   function closeCart() {
+    closePicker();
     drawer.classList.remove('is-open');
     ov.classList.remove('is-open');
     ov.hidden = true;
@@ -112,8 +127,10 @@ var WA_NUMBER = '201272252236';
     }).join('');
   }
 
-  function orderText(items) {
-    var lines = [I.orderHead, ''];
+  function orderText(items, branch) {
+    var lines = [I.orderHead];
+    if (branch && branch.name) lines.push(branch.name);
+    lines.push('');
     items.forEach(function (it) {
       var p = byId[it.id];
       lines.push('• ' + p.name);
@@ -124,16 +141,70 @@ var WA_NUMBER = '201272252236';
     return lines.join('\n').trim();
   }
 
-  function waUrl(text) {
+  function branchById(id) {
+    var found = branches.filter(function (b) { return b.id === id; })[0];
+    return found || branches[0];
+  }
+
+  function waUrl(number, text) {
     return 'https://wa.me/' + number + '?text=' + encodeURIComponent(text);
   }
-  function openWhatsApp(text) {
-    window.open(waUrl(text), '_blank', 'noopener');
-  }
-  function sendOrder(requireItems) {
+
+  function messageFor(mode, branch) {
     var items = load();
-    if (requireItems && !items.length) { toast(I.empty); return; }
-    openWhatsApp(items.length ? orderText(items) : I.greet);
+    if (mode === 'order') {
+      if (!items.length) return null;
+      return orderText(items, branch);
+    }
+    if (mode === 'auto') {
+      return items.length ? orderText(items, branch) : I.greet;
+    }
+    return I.greet;
+  }
+
+  function sendTo(branch, mode) {
+    var text = messageFor(mode, branch);
+    if (text == null) { toast(I.empty); return; }
+    window.open(waUrl(branch.number, text), '_blank', 'noopener');
+  }
+
+  function fillPicker() {
+    if (!pickBtns || pickBtns.childElementCount) return;
+    pickBtns.innerHTML = branches.map(function (b) {
+      return '<button type="button" class="dbtn dbtn-wa js-wa-branch" data-branch="' + b.id + '">' +
+        (b.name || '') + '</button>';
+    }).join('');
+  }
+
+  function openPicker(mode, title, fromEl) {
+    if (!pick || !branches.length) return;
+    pending = { mode: mode };
+    lastPickFocus = fromEl || document.activeElement;
+    fillPicker();
+    if (pickTitle) pickTitle.textContent = title || I.pickBranch;
+    pick.hidden = false;
+    if (pickOv) { pickOv.hidden = false; pickOv.classList.add('is-open'); }
+    pick.classList.add('is-open');
+    pick.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('wa-pick-open');
+    var first = pick.querySelector('.js-wa-branch');
+    if (first) first.focus();
+  }
+
+  function closePicker() {
+    if (!pick || pick.hidden) return;
+    pending = null;
+    pick.classList.remove('is-open');
+    pick.hidden = true;
+    pick.setAttribute('aria-hidden', 'true');
+    if (pickOv) { pickOv.classList.remove('is-open'); pickOv.hidden = true; }
+    document.body.classList.remove('wa-pick-open');
+    if (lastPickFocus && lastPickFocus.focus) lastPickFocus.focus();
+  }
+
+  function resolveMode(el, fallback) {
+    var m = el && el.getAttribute('data-mode');
+    return m || fallback;
   }
 
   document.addEventListener('click', function (e) {
@@ -154,19 +225,52 @@ var WA_NUMBER = '201272252236';
       else if (e.target.closest('.js-rm')) setQty(id, 0);
       return;
     }
-    if (e.target.closest('.js-checkout') || e.target.closest('.js-wa-cart')) {
+
+    if (e.target.closest('.wa-pick-x') || e.target === pickOv) {
       e.preventDefault();
-      sendOrder(true);
+      closePicker();
+      return;
+    }
+
+    var branchBtn = e.target.closest('[data-branch]');
+    if (branchBtn && (branchBtn.classList.contains('js-wa-branch') || branchBtn.classList.contains('js-wa') || branchBtn.classList.contains('js-wa-cart') || branchBtn.classList.contains('js-checkout') || branchBtn.classList.contains('js-wa-info'))) {
+      e.preventDefault();
+      var mode = pending ? pending.mode : resolveMode(branchBtn, 'greet');
+      var br = branchById(branchBtn.getAttribute('data-branch'));
+      if (mode === 'order' && !load().length) { toast(I.empty); return; }
+      sendTo(br, mode);
+      closePicker();
+      return;
+    }
+
+    if (e.target.closest('.js-checkout')) {
+      e.preventDefault();
+      if (!load().length) { toast(I.empty); return; }
+      openPicker('order', I.pickOrder, e.target.closest('.js-checkout'));
+      return;
+    }
+    if (e.target.closest('.js-wa-info')) {
+      e.preventDefault();
+      openPicker('greet', I.pickInfo, e.target.closest('.js-wa-info'));
+      return;
+    }
+    if (e.target.closest('.js-wa-cart')) {
+      e.preventDefault();
+      if (!load().length) { toast(I.empty); return; }
+      openPicker('order', I.pickOrder, e.target.closest('.js-wa-cart'));
       return;
     }
     if (e.target.closest('.js-wa')) {
       e.preventDefault();
-      sendOrder(false);
+      var wa = e.target.closest('.js-wa');
+      openPicker(resolveMode(wa, 'auto'), I.pickBranch, wa);
     }
   });
 
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && drawer.classList.contains('is-open')) closeCart();
+    if (e.key !== 'Escape') return;
+    if (pick && !pick.hidden) { closePicker(); return; }
+    if (drawer && drawer.classList.contains('is-open')) closeCart();
   });
 
   render();
