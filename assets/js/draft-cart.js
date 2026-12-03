@@ -92,6 +92,12 @@ var WA_NUMBER = '201272252236';
     save(items);
   }
 
+  /* Optional real price (EFH draft): p.price / p.was are plain text from build. Without p.price the dashed placeholder is shown (Galna Nono). */
+  function priceHtml(p) {
+    if (!p.price) return '<span class="ph">' + I.price + '</span>';
+    return (p.was ? '<s class="cart-was">' + p.was + '</s> ' : '') + '<b class="cart-price">' + p.price + '</b>';
+  }
+
   function variantText(p) {
     return (p.variants || []).map(function (v) { return v[0] + ': ' + v[1]; }).join('\n');
   }
@@ -122,7 +128,7 @@ var WA_NUMBER = '201272252236';
           '<span>' + it.qty + '</span>' +
           '<button type="button" class="js-inc" aria-label="' + I.plus + '">+</button>' +
         '</div></div>' +
-        '<div class="cart-it-side"><span class="ph">' + I.price + '</span><br>' +
+        '<div class="cart-it-side">' + priceHtml(p) + '<br>' +
         '<button type="button" class="cart-rm js-rm">' + I.remove + '</button></div></article>';
     }).join('');
   }
@@ -136,8 +142,10 @@ var WA_NUMBER = '201272252236';
       lines.push('• ' + p.name);
       (p.variants || []).forEach(function (v) { lines.push('  ' + v[0] + ': ' + v[1]); });
       lines.push('  ' + I.qty + ': ' + it.qty);
+      if (p.price && I.priceLbl) lines.push('  ' + I.priceLbl + ': ' + p.price);
       lines.push('');
     });
+    if (I.priceNote) lines.push(I.priceNote);
     return lines.join('\n').trim();
   }
 
@@ -150,20 +158,20 @@ var WA_NUMBER = '201272252236';
     return 'https://wa.me/' + number + '?text=' + encodeURIComponent(text);
   }
 
-  function messageFor(mode, branch) {
+  function messageFor(mode, branch, greet) {
     var items = load();
     if (mode === 'order') {
       if (!items.length) return null;
       return orderText(items, branch);
     }
     if (mode === 'auto') {
-      return items.length ? orderText(items, branch) : I.greet;
+      return items.length ? orderText(items, branch) : (greet || I.greet);
     }
-    return I.greet;
+    return greet || I.greet;
   }
 
-  function sendTo(branch, mode) {
-    var text = messageFor(mode, branch);
+  function sendTo(branch, mode, greet) {
+    var text = messageFor(mode, branch, greet);
     if (text == null) { toast(I.empty); return; }
     window.open(waUrl(branch.number, text), '_blank', 'noopener');
   }
@@ -176,9 +184,9 @@ var WA_NUMBER = '201272252236';
     }).join('');
   }
 
-  function openPicker(mode, title, fromEl) {
+  function openPicker(mode, title, fromEl, greet) {
     if (!pick || !branches.length) return;
-    pending = { mode: mode };
+    pending = { mode: mode, greet: greet || null };
     lastPickFocus = fromEl || document.activeElement;
     fillPicker();
     if (pickTitle) pickTitle.textContent = title || I.pickBranch;
@@ -238,7 +246,8 @@ var WA_NUMBER = '201272252236';
       var mode = pending ? pending.mode : resolveMode(branchBtn, 'greet');
       var br = branchById(branchBtn.getAttribute('data-branch'));
       if (mode === 'order' && !load().length) { toast(I.empty); return; }
-      sendTo(br, mode);
+      var g = (pending && pending.greet) || branchBtn.getAttribute('data-greet') || null;
+      sendTo(br, mode, g);
       closePicker();
       return;
     }
@@ -263,7 +272,7 @@ var WA_NUMBER = '201272252236';
     if (e.target.closest('.js-wa')) {
       e.preventDefault();
       var wa = e.target.closest('.js-wa');
-      openPicker(resolveMode(wa, 'auto'), I.pickBranch, wa);
+      openPicker(resolveMode(wa, 'auto'), I.pickBranch, wa, wa.getAttribute('data-greet'));
     }
   });
 
