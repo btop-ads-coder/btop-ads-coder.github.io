@@ -20,6 +20,33 @@ body.efh { --tint: #FFF3E2; --soft: #FFE9CC; }
 .efh .dbrand-t { font-family: "Plus Jakarta Sans", var(--font-head), sans-serif; font-weight: 800; letter-spacing: -.01em; }
 .efh .dnav a:hover { background: var(--rl); }
 
+/* Language switch: always visible in the header, including on small screens. Never inside a menu. */
+.efh .dbrand-t,
+.efh .dnav a,
+.efh .dlink { white-space: nowrap; }
+.efh .dlang {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--r);
+  border-color: var(--r);
+  color: var(--rd);
+  font-weight: 800;
+  font-size: 15px;
+  padding: 6px 16px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  line-height: 1.5;
+}
+html[lang="en"] .efh .dlang { font-family: "Cairo", "Plus Jakarta Sans", sans-serif; }
+html[lang="ar"] .efh .dlang { font-family: "Plus Jakarta Sans", "Cairo", sans-serif; }
+.efh .dlang:hover { background: #ffab47; border-color: #ffab47; color: var(--rd); }
+/* Long English brand + full nav need more than 700px. Keep the language button visible; hide nav and "All drafts" until they fit on one line. */
+@media (max-width: 1099px) {
+  .efh .dnav { display: none; }
+  .efh .dlink { display: none; }
+}
+
 .efh .hero { background: linear-gradient(180deg, #FFE7C6, #FFF8EE); }
 .efh .hero h1 { color: var(--rd); }
 .efh .hero h1::after { content: ""; display: block; width: 72px; height: 6px; border-radius: 3px; background: var(--r); margin-top: 10px; }
