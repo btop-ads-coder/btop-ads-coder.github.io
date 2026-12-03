@@ -111,6 +111,16 @@ var WA_NUMBER = '201272252236';
       if (n) badge.removeAttribute('hidden'); else badge.setAttribute('hidden', '');
     }
     if (openBtn) openBtn.setAttribute('aria-label', I.title.replace('{n}', String(n)));
+    var totalEl = document.getElementById('cart-total');
+    if (totalEl) {
+      var priced = items.length && items.every(function (it) { return byId[it.id].priceNum; });
+      if (priced) {
+        var sum = items.reduce(function (t, it) { return t + byId[it.id].priceNum * it.qty; }, 0);
+        totalEl.innerHTML = '<b class="cart-price">' + sum.toLocaleString('en-US') + ' ' + (I.cur || '') + '</b>';
+      } else {
+        totalEl.innerHTML = '<span class="ph">' + I.price + '</span>';
+      }
+    }
     if (!itemsEl) return;
     if (!items.length) {
       itemsEl.innerHTML = '<p class="cart-empty">' + I.empty + '</p>';
@@ -186,6 +196,12 @@ var WA_NUMBER = '201272252236';
 
   function openPicker(mode, title, fromEl, greet) {
     if (!pick || !branches.length) return;
+    /* One WhatsApp number only: no picker, send straight away. */
+    if (branches.length === 1) {
+      if (mode === 'order' && !load().length) { toast(I.empty); return; }
+      sendTo(branches[0], mode, greet || null);
+      return;
+    }
     pending = { mode: mode, greet: greet || null };
     lastPickFocus = fromEl || document.activeElement;
     fillPicker();

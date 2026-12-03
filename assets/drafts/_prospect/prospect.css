@@ -1,0 +1,104 @@
+/* Shared by the prospect drafts (Khattab, Al Fawzy, Abu Reda). Colours come from <body style="--r;--rd;--rl">. */
+@font-face { font-family: "Cairo"; src: url("../../fonts/Cairo-Variable.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("../../fonts/PlusJakartaSans-Variable.ttf") format("truetype"); font-weight: 200 800; font-display: swap; }
+:root { --font-head: "Cairo", "Plus Jakarta Sans", sans-serif; --font-body: "Cairo", "Plus Jakarta Sans", sans-serif; }
+html[lang="en"] { --font-head: "Plus Jakarta Sans", "Cairo", sans-serif; --font-body: "Plus Jakarta Sans", "Cairo", sans-serif; }
+body.pros { --tint: color-mix(in srgb, var(--rl) 38%, #fff); --soft: color-mix(in srgb, var(--rl) 70%, #fff); --sh: color-mix(in srgb, var(--rd) 18%, transparent); }
+.pros .hero { background: linear-gradient(180deg, var(--soft), var(--tint)); }
+.pros .hero-logo { border-color: var(--rl); box-shadow: 0 14px 34px var(--sh); }
+.pros .hero-logo img { max-width: 360px; }
+.pros .hero-name { font-family: var(--font-head); font-weight: 800; font-size: clamp(26px, 6vw, 40px); line-height: 1.5; color: var(--rd); text-align: center; padding: 18px 10px; display: grid; gap: 14px; justify-items: center; }
+.pros .hero-name .hero-ic { display: flex; gap: 10px; color: var(--r); }
+.pros .hero-name .hero-ic svg { width: 44px; height: 44px; }
+.pros .hero h1 { color: var(--r); }
+.pros .sec-tint { background: var(--tint); }
+.pros .sec-red { background: var(--rd); }
+.pros .sec-red.end { background: var(--r); }
+.pros .dbtn-red { box-shadow: 0 8px 20px var(--sh); }
+.pros .dbtn-red:hover { background: var(--rd); }
+.pros .dhead { border-bottom-color: var(--rl); }
+.pros .dlink, .pros .dlang { border-color: var(--rl); }
+.pros .dlang { background: var(--r); border-color: var(--r); color: #fff; font-weight: 800; }
+.pros .dbrand { color: var(--rd); font-size: 17px; }
+.pros .dbrand img { border-radius: 10px; object-fit: cover; }
+.pros .dnav a:hover { background: var(--tint); }
+.pros .dbtn-call { background: #fff; border-color: var(--rd); color: var(--rd); font-weight: 800; }
+.pros .dbtn-call:hover { background: var(--rd); color: #fff; }
+.pros .dbtn-fb { background: var(--rd); border-color: var(--rd); }
+.pros .dbtn-map { background: #fff; border: 2px solid var(--r); color: var(--rd); font-weight: 800; }
+.pros .dbtn-map:hover { background: var(--r); color: #fff; }
+.pros .dbtn-site { background: var(--r); border-color: var(--r); color: #fff; }
+.pros .dbtn-site:hover { background: var(--rd); border-color: var(--rd); }
+.pros .ph { border-color: var(--rd); background: var(--tint); }
+.pros .cart-ov, .pros .wa-pick-ov { background: rgba(0,0,0,.5); }
+.pros .cart-drawer, html[dir="rtl"] .pros .cart-drawer { box-shadow: 0 0 40px rgba(0,0,0,.25); }
+.pros .cart-ship { background: var(--tint); }
+.pros .cart-dh, .pros .cart-df, .pros .cart-it { border-color: var(--rl); }
+.pros .cart-it img { background: var(--rl); }
+.pros .cart-btn-red { background: var(--r); }
+.pros .cart-btn-red:hover { background: var(--rd); }
+.pros .cart-price { font-family: var(--font-head); font-weight: 800; color: var(--rd); white-space: nowrap; }
+.pros .cart-was { color: var(--rd); opacity: .55; font-size: 13px; white-space: nowrap; }
+.pros .qty button:hover, .pros .cart-x:hover { background: var(--tint); }
+
+/* profile card */
+.pros .ig { max-width: 640px; border-color: var(--rl); box-shadow: 0 14px 34px var(--sh); }
+.pros .ig-avatar { background: linear-gradient(135deg, var(--rl), var(--r) 55%, var(--rd)); display: grid; place-items: center; }
+.pros .ig-avatar img { object-fit: cover; }
+.pros .ig-avatar .ig-ic { width: 100%; height: 100%; border-radius: 50%; border: 3px solid #fff; background: #fff; display: grid; place-items: center; color: var(--r); }
+.pros .ig-avatar .ig-ic svg { width: 48px; height: 48px; }
+.pros .ig-txt { flex: 1; min-width: 0; }
+.pros .ig-name { font-family: var(--font-head); font-weight: 800; font-size: 20px; line-height: 1.45; color: var(--rd); }
+.pros .ig-stats { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 8px; }
+.pros .ig-stats li { display: grid; line-height: 1.35; font-size: 13.5px; font-weight: 700; }
+.pros .ig-stats b { font-size: 20px; font-weight: 800; color: var(--r); unicode-bidi: isolate; }
+.pros .ig-bio { margin-top: 12px; }
+.pros .ig-btns { margin-top: 12px; }
+.pros .ig-btns .ig-btn { background: var(--tint); display: inline-flex; align-items: center; gap: 6px; border-radius: 10px; padding: 5px 16px; }
+.pros .ig-btns .ig-btn svg { width: 16px; height: 16px; }
+.pros .ig-btns .ig-btn:hover { background: var(--rl); }
+.pros .hls { overflow-x: auto; padding-bottom: 6px; gap: 16px; justify-content: flex-start; scrollbar-width: none; }
+.pros .hls::-webkit-scrollbar { display: none; }
+.pros .hls li { flex: none; }
+.pros .hl-btn { appearance: none; background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; display: grid; justify-items: center; gap: 4px; font-size: 13.5px; font-weight: 700; max-width: 84px; text-align: center; line-height: 1.35; }
+.pros .hl-ring { width: 64px; height: 64px; border: 3px solid transparent; background: linear-gradient(#fff,#fff) padding-box, linear-gradient(135deg, var(--rl), var(--r) 55%, var(--rd)) border-box; transition: transform .15s; }
+.pros .hl-ring svg { width: 32px; height: 32px; color: var(--r); }
+.pros .hl-btn:hover .hl-ring { transform: translateY(-2px); }
+.pros .hl-btn.is-on .hl-ring { background: var(--r); }
+.pros .hl-btn.is-on .hl-ring svg { color: #fff; }
+.pros .ig-cap { color: var(--rd); }
+.pros .post { background: var(--rl); border-radius: 6px; }
+.pros .post-btn { appearance: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; background: none; cursor: pointer; position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; }
+.pros .post-cap { background: linear-gradient(180deg, transparent, rgba(0,0,0,.72)); font-size: 12.5px; padding: 26px 6px 7px; }
+.pros .post-photo { object-fit: cover; }
+.pros .post-cap { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pros .post-ic { position: absolute; inset: 0; display: grid; place-items: center; align-content: center; gap: 6px; color: var(--r); padding-bottom: 28px; }
+.pros .post-ic svg { width: 54%; height: auto; max-width: 70px; }
+.pros .post.is-hidden, .pros .prod.is-hidden { display: none; }
+
+/* products */
+.pros .prods { grid-template-columns: repeat(2, 1fr); }
+.pros .prod { border-color: var(--rl); }
+.pros .prod-img { background: #fff; }
+.pros .prod-img img { object-fit: contain; }
+.pros .prod-ic { display: grid; place-items: center; background: var(--rl); color: var(--rd); aspect-ratio: 1; }
+.pros .prod-ic svg { width: 46%; height: auto; }
+.pros .prod h3 { font-size: 15px; line-height: 1.5; }
+.pros .prod-var { font-size: 13px; line-height: 1.6; }
+.pros .prod-price { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
+.pros .prod-price b { font-size: 18px; font-weight: 800; color: var(--rd); white-space: nowrap; }
+.pros .prod-price s { font-size: 13px; opacity: .55; white-space: nowrap; }
+.pros .prods-note { margin-top: 10px; font-size: 14.5px; font-weight: 700; opacity: .85; }
+@media (min-width: 700px) { .pros .prods { grid-template-columns: repeat(4, 1fr); } }
+
+/* visit */
+.pros .branches { display: grid; gap: 12px; margin-top: 24px; }
+.pros .branch { display: flex; gap: 14px; align-items: flex-start; background: #fff; border: 2px solid var(--rl); border-radius: 20px; padding: 16px 18px; }
+.pros .branch-ic { flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--tint); color: var(--r); display: grid; place-items: center; }
+.pros .branch-ic svg { width: 26px; height: 26px; }
+.pros .branch h3 { font-size: 18px; font-weight: 800; line-height: 1.4; color: var(--rd); }
+.pros .branch p { font-size: 16px; line-height: 1.7; }
+@media (min-width: 700px) { .pros .branches { grid-template-columns: repeat(2, 1fr); } }
+.pros .sw { border-color: var(--rl); }
+.pros .dfoot { background: var(--rd); }
+.pros .toast { background: var(--rd); }
