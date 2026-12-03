@@ -197,6 +197,16 @@ html[dir="rtl"] .page-hero { background: radial-gradient(ellipse 55% 90% at 10% 
 .svc-num svg { width: 24px; height: 24px; }
 .svc h2 { font-size: clamp(26px, 3.2vw, 38px); font-weight: 800; margin-bottom: 14px; color: var(--navy); }
 .svc .lead { font-size: 18px; color: var(--muted); }
+.svc-price { margin: -2px 0 16px; color: var(--blue-deep); font-weight: 700; font-size: 16px; line-height: 1.55; }
+.svc-price b, .svc-price .num { font-size: 20px; }
+.svc-price .price-note { display: block; font-size: 14px; font-weight: 600; color: var(--muted); margin-top: 4px; line-height: 1.6; }
+.faq-cta { max-width: 52rem; margin: 28px auto 0; text-align: center; }
+.en-term { display: inline-block; white-space: nowrap; font-weight: 600; color: var(--muted); font-size: .9em; unicode-bidi: isolate; }
+h2 .en-term { font-size: .62em; font-weight: 700; letter-spacing: 0; }
+.svc-sub .en-term { font-size: .82em; }
+.chip .en-term { font-size: .78em; font-weight: 650; }
+.nav-links .en-term { font-size: 12px; font-weight: 600; }
+.panel .en-term, .check .en-term, .cross .en-term, .card .en-term, .pkg-extras .en-term, .pk .en-term, .pkg-list .en-term, .svc-list .en-term { font-size: .86em; }
 .note { margin-top: 22px; padding: 16px 18px; border-radius: 14px; background: var(--bg-tint); border-inline-start: 4px solid var(--blue); color: var(--navy); font-size: 15.5px; }
 .panel { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); }
 .panel h3 { font-size: 16px; font-weight: 800; color: var(--muted); margin-bottom: 14px; }
@@ -223,6 +233,7 @@ html[dir="rtl"] .page-hero { background: radial-gradient(ellipse 55% 90% at 10% 
 .faq { max-width: 52rem; margin-inline: auto; display: grid; gap: 12px; }
 .faq details { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 0 22px; }
 .faq summary { cursor: pointer; list-style: none; padding: 18px 0; font-weight: 800; font-size: 17px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.faq summary > span { min-width: 0; flex: 1; text-align: start; }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; flex-shrink: 0; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: var(--bg-tint); color: var(--blue); font-size: 20px; line-height: 1; }
 .faq details[open] summary::after { content: "–"; }
