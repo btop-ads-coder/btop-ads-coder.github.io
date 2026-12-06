@@ -1,4 +1,4 @@
 {
   "_how_to_publish": "One change: set a case to true, then run python3 tools/apply-work-visibility.py from the repo root. After Tamer approves the المنجز numbers, set almonjez to true and run the script. It removes noindex, drops the hidden banner, adds the page to the sitemap, removes the robots.txt Disallow rules, and adds the card on the welcome portfolio.",
-  "almonjez": false
+  "almonjez": true
 }

@@ -1,8 +1,4 @@
 User-agent: *
 Allow: /
 
-# Hidden case studies. Publish with assets/work-visibility.json + tools/apply-work-visibility.py
-Disallow: /work/almonjez/
-Disallow: /ar/work/almonjez/
-
 Sitemap: https://btop-ads-coder.github.io/sitemap.xml
