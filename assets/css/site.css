@@ -444,3 +444,11 @@ html[dir="rtl"] .svc-acc summary .svc-en { text-align: right; }
 .hero-card:has(.svc-acc) h2 { margin-bottom: 12px; }
 @media (max-width: 900px) { .bt-lines { opacity: .22; } .bt-wave { width: 100%; top: 6%; height: 200px; opacity: .7; } }
 @media (prefers-reduced-motion: reduce) { .bt-wave-a, .bt-wave-b { animation: none; } }
+
+/* YouTube services-video pointer */
+.yt-pointer { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: var(--blue); text-decoration: none; }
+.yt-pointer:hover span { text-decoration: underline; }
+.yt-pointer svg { width: 20px; height: 20px; flex-shrink: 0; }
+.hero-card .yt-pointer { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); width: 100%; }
+.page-hero p.yt-pointer-wrap { margin-top: 18px; font-size: 15px; }
+.page-hero .yt-pointer { font-size: 15px; }
