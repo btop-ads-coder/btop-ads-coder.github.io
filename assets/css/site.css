@@ -403,3 +403,44 @@ html[lang="ar"] .chip { border-radius: 20px; padding: 7px 18px; }
 
 .pkg-section .timeline-note + .pkg-extras { margin-top: 16px; }
 .timeline-note + .pk-shared { margin-top: 14px; }
+
+/* Hero motion lines (light): slow rotating rings with dashed segments, B.Top palette. Inline SVG in home hero only. */
+.bt-lines { position: absolute; z-index: 0; pointer-events: none; width: 620px; height: 620px; top: -170px; inset-inline-end: -170px; opacity: .55; }
+.bt-rot { transform-origin: 50% 50%; transform-box: view-box; animation: bt-spin 48s linear infinite; }
+.bt-rot.bt-rev { animation-duration: 64s; animation-direction: reverse; }
+.bt-dot { animation: bt-pulse 6s ease-in-out infinite; }
+@keyframes bt-spin { to { transform: rotate(360deg); } }
+@keyframes bt-pulse { 0%, 100% { opacity: .35; } 50% { opacity: .85; } }
+@media (max-width: 900px) { .bt-lines { width: 340px; height: 340px; top: -110px; inset-inline-end: -120px; opacity: .4; } }
+@media (prefers-reduced-motion: reduce) { .bt-rot, .bt-dot { animation: none; } }
+
+/* v2: lighter rings on the card side, soft wave behind the headline, compact services accordion */
+.bt-lines { opacity: .3; }
+.bt-lines circle[stroke] { stroke-width: .6; }
+.hero::after { opacity: .45; }
+.bt-wave { position: absolute; z-index: 0; pointer-events: none; inset-inline-start: 0; top: 18%; width: 58%; height: 260px; opacity: .9; }
+.bt-wave-a { stroke-dasharray: 520 120; animation: bt-flow 26s linear infinite; }
+.bt-wave-b { animation: bt-flow 40s linear infinite reverse; }
+@keyframes bt-flow { to { stroke-dashoffset: -640; } }
+.svc-acc li { display: block; padding: 0; }
+.svc-acc li:first-child { padding-top: 0; }
+.svc-acc summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 12px; padding: 8px 0; }
+.svc-acc li:first-child summary { padding-top: 0; }
+.svc-acc summary::-webkit-details-marker { display: none; }
+.svc-acc summary::marker { content: none; }
+.svc-acc summary > span:last-child { min-width: 0; }
+.svc-acc summary::after { content: "+"; flex-shrink: 0; margin-inline-start: auto; width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; background: var(--bg-tint); color: var(--blue); font-size: 16px; line-height: 1; font-weight: 700; transition: transform .2s; }
+.svc-acc details[open] summary::after { content: "–"; }
+.svc-acc summary:focus-visible { outline: 2px solid var(--blue-light); outline-offset: 2px; border-radius: 8px; }
+.svc-acc .ico { width: 34px; height: 34px; border-radius: 10px; }
+.svc-acc .ico svg { width: 18px; height: 18px; }
+.svc-acc summary { font-size: 15px; }
+.svc-acc summary .svc-en { font-size: 11.5px; }
+.svc-acc details p { margin: 0 0 10px; padding-inline-start: 46px; font-size: 14px; font-weight: 500; line-height: 1.6; color: var(--muted); }
+.svc-acc details p a { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; color: var(--blue); white-space: nowrap; }
+.svc-acc details p a svg { width: 14px; height: 14px; }
+html[dir="rtl"] .svc-acc details p a svg { transform: scaleX(-1); }
+html[dir="rtl"] .svc-acc summary .svc-en { text-align: right; }
+.hero-card:has(.svc-acc) h2 { margin-bottom: 12px; }
+@media (max-width: 900px) { .bt-lines { opacity: .22; } .bt-wave { width: 100%; top: 6%; height: 200px; opacity: .7; } }
+@media (prefers-reduced-motion: reduce) { .bt-wave-a, .bt-wave-b { animation: none; } }
