@@ -45,3 +45,17 @@
  var th=document.querySelectorAll('.thumb'),main=document.getElementById('mainimg');
  th.forEach(function(t){t.addEventListener('click',function(){main.src=t.dataset.src;th.forEach(function(x){x.setAttribute('aria-current',x===t?'true':'false')})})});
 })();
+
+(function(){
+ var ar=document.documentElement.lang==='ar',ql=ar?'الكمية':'Quantity';
+ document.addEventListener('click',function(e){
+  var b=e.target.closest('[data-act=qminus],[data-act=qplus]'); if(!b)return;
+  e.preventDefault();
+  var q=b.closest('.qty'),v=q.querySelector('.qv'),n=parseInt(q.dataset.qty,10)||1;
+  n=Math.max(1,Math.min(99,n+(b.dataset.act==='qplus'?1:-1)));
+  q.dataset.qty=n;v.textContent=n;
+  var a=q.parentNode.querySelector('a.btn-buy[href*="wa.me"]');
+  if(a){if(!a.dataset.base)a.dataset.base=a.getAttribute('href');
+   a.setAttribute('href',a.dataset.base+encodeURIComponent('\n'+ql+': '+n));}
+ });
+})();
