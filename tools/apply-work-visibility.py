@@ -32,15 +32,15 @@ CASES = {
         ],
         "card_ar": """                <article class="work-case" data-work-case="almonjez">
                   <p class="p-kicker">المنجز <span lang="en" dir="ltr">Shipping Express</span></p>
-                  <p>إعلانات بتجيب عملاء .. والهوية لسه بتتبني.</p>
-                  <p>36 محادثة واتساب بحوالي 10.01 ج للمحادثة.</p>
+                  <p>شركة شحن بدأت أونلاين من الصفر.<br>اشتغلنا على الأخطاء السبعة اللي بتوقف أي نشاط أونلاين، واحدة واحدة.</p>
+                  <ul><li>هوية وموقع جديد وصفحة ترحيب للعميل.</li><li>إعلانات على ميتا بأقل فئة تمويل إعلاني جابت 78 محادثة واتساب.</li></ul>
                   <a class="btn btn-ghost" href="../work/almonjez/">اقرأ القصة</a>
                 </article>
 """,
         "card_en": """                <article class="work-case" data-work-case="almonjez">
                   <p class="p-kicker">Al-Monjez <span lang="en" dir="ltr">Shipping Express</span></p>
-                  <p>Ads are bringing in customers, and the identity is still being built.</p>
-                  <p>36 WhatsApp conversations at about EGP 10.01 each.</p>
+                  <p>A shipping company that started online from zero.<br>We worked through the seven mistakes that stall any online business, one by one.</p>
+                  <ul><li>A new identity, website and customer welcome page.</li><li>Meta ads on the smallest ad budget tier brought 78 WhatsApp conversations.</li></ul>
                   <a class="btn btn-ghost" href="../work/almonjez/">Read the story</a>
                 </article>
 """,

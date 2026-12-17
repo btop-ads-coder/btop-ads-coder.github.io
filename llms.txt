@@ -44,7 +44,7 @@ Notes for agents:
 
 ## Work
 
-- [Al-Monjez Shipping Express](https://btop-ads-coder.github.io/work/almonjez/): Ongoing work for a new shipping company: ads running while the identity is still being built; results shown as reported by Meta Ads Manager, labeled as a small sample.
+- [Al-Monjez Shipping Express](https://btop-ads-coder.github.io/work/almonjez/): The seven mistakes and where we got: what was done for a new shipping company, with each item's honest status (done, partly, next phase).
 - [Al-Monjez Shipping Express (Arabic)](https://btop-ads-coder.github.io/ar/work/almonjez/): The case study in Arabic.
 
 ## Optional
