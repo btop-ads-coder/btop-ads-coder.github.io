@@ -173,3 +173,17 @@ footer .f-logo img{height:48px;margin-bottom:12px}
 /* Facebook page link (footer) */
 .fb-link{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:700;border:1.5px solid #FFDD00;border-radius:10px;padding:8px 14px}
 .fb-link:hover,.fb-link:focus-visible{background:#FFDD00;color:#000}
+
+/* product image zoom: hover scale on desktop, tap-to-enlarge lightbox on touch */
+.stage{overflow:hidden}
+@media (hover:hover) and (pointer:fine){
+ .card .media img,.stage img{transition:transform .3s ease;transform-origin:center}
+ .card .media:hover img,.stage:hover img{transform:scale(1.13)}
+}
+@media (hover:none){.card .media,.stage{cursor:zoom-in}}
+.zlb{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:56px 16px 24px}
+.zlb.on{display:flex}
+.zlb img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;background:#fff;border-radius:12px;padding:10px}
+.zlb .zx{position:absolute;top:12px;inset-inline-end:12px;width:42px;height:42px;border-radius:50%;border:2px solid #FFDD00;background:#000;color:#fff;font-size:26px;line-height:1;font-weight:700;cursor:pointer;padding:0}
+@media (prefers-reduced-motion:reduce){.card .media img,.stage img{transition:none!important}.card .media:hover img,.stage:hover img{transform:none!important}}
+.card .media .save,.stage .save{z-index:2}

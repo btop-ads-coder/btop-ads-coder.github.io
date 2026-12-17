@@ -59,3 +59,22 @@
    a.setAttribute('href',a.dataset.base+encodeURIComponent('\n'+ql+': '+n));}
  });
 })();
+
+(function(){
+ var touch=window.matchMedia('(hover: none)');
+ var ar=document.documentElement.lang==='ar';
+ var box=document.createElement('div');box.className='zlb';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
+ box.innerHTML='<button type="button" class="zx" aria-label="'+(ar?'إغلاق':'Close')+'">&times;</button><img alt="">';
+ document.body.appendChild(box);
+ var bi=box.querySelector('img');
+ function open(img){bi.src=img.currentSrc||img.src;bi.alt=img.alt||'';box.classList.add('on');document.body.style.overflow='hidden'}
+ function close(){box.classList.remove('on');document.body.style.overflow='';bi.removeAttribute('src')}
+ box.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();close()});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('on'))close()});
+ document.addEventListener('click',function(e){
+  if(!touch.matches)return;
+  var m=e.target.closest('.card .media,.stage'); if(!m)return;
+  var img=m.querySelector('img'); if(!img)return;
+  e.preventDefault();e.stopPropagation();open(img);
+ },true);
+})();
