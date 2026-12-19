@@ -452,3 +452,14 @@ html[dir="rtl"] .svc-acc summary .svc-en { text-align: right; }
 .hero-card .yt-pointer { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); width: 100%; }
 .page-hero p.yt-pointer-wrap { margin-top: 18px; font-size: 15px; }
 .page-hero .yt-pointer { font-size: 15px; }
+
+
+/* Seven mistakes video (Arabic home + services) */
+.seven-mistakes { scroll-margin-top: calc(var(--header-h) + 16px); }
+.sm-figure { max-width: 880px; margin: 0 auto; }
+.sm-frame { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: var(--navy); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.sm-frame::before { content: ""; position: absolute; inset-inline: 0; top: 0; height: 4px; z-index: 1; background: linear-gradient(to left, var(--gold), var(--blue-light), var(--blue-deep)); pointer-events: none; }
+.sm-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.sm-cap { margin-top: 14px; text-align: center; font-size: 14.5px; color: var(--muted); }
+.sm-cap a { color: var(--blue); font-weight: 700; }
+@media (max-width: 600px) { .seven-mistakes { padding: 60px 0; } .sm-frame { border-radius: 14px; } }
