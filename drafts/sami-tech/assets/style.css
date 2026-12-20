@@ -187,3 +187,13 @@ footer .f-logo img{height:48px;margin-bottom:12px}
 .zlb .zx{position:absolute;top:12px;inset-inline-end:12px;width:42px;height:42px;border-radius:50%;border:2px solid #FFDD00;background:#000;color:#fff;font-size:26px;line-height:1;font-weight:700;cursor:pointer;padding:0}
 @media (prefers-reduced-motion:reduce){.card .media img,.stage img{transition:none!important}.card .media:hover img,.stage:hover img{transform:none!important}}
 .card .media .save,.stage .save{z-index:2}
+
+/* illustrative-image watermark: the 10 items waiting on Mina's photos/colour confirmation (remove when resolved) */
+.ye-art figure,.cat-tile .wm-box{position:relative}
+.ye-art figure{overflow:hidden}
+.cat-tile .wm-box{display:block}
+.img-illus-wm{position:absolute;left:0;right:0;bottom:0;z-index:3;pointer-events:none;user-select:none;-webkit-user-select:none;background:rgba(31,33,36,.72);color:#FFDD00;font-weight:800;font-size:13px;line-height:1.5;text-align:center;padding:4px 6px;letter-spacing:0;white-space:nowrap;overflow:hidden}
+.stage .img-illus-wm{font-size:18px;padding:8px 10px}
+.ye-art figure .img-illus-wm{font-size:11px;padding:2px 3px}
+.cat-tile .img-illus-wm{bottom:8px;font-size:11px;padding:2px 3px;border-radius:6px;left:6px;right:6px}
+@media (max-width:640px){.img-illus-wm{font-size:11px;padding:3px 4px}.stage .img-illus-wm{font-size:15px;padding:6px 8px}.cat-tile .img-illus-wm{bottom:8px;font-size:9.5px}}
