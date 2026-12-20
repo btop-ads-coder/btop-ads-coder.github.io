@@ -23,7 +23,7 @@ Notes for agents:
 
 - [Founder and team](https://btop-ads-coder.github.io/about/#founder): B.Top was founded by Akram Ghander (أكرم غندر), 15+ years in trade marketing & operations; the team is specialists with close, complementary experience, carefully selected.
 - [Founder and team (Arabic)](https://btop-ads-coder.github.io/ar/about/#founder): The same section in Arabic.
-- [Akram Ghander's personal site](https://akramghander.github.io/): The founder's own site (Arabic at /ar/).
+- [Akram Ghander's personal site](https://akramghander.com/): The founder's own site (Arabic at /ar/).
 - [Beyond GEO (Medium)](https://medium.com/@akramghander5/beyond-geo-e33ae9ad708b): The founder's article (22 October 2026) on what comes after GEO: AI agents choosing whom to recommend.
 - [Beyond GEO, Arabic (Substack)](https://akramghander.substack.com/p/38a): The Arabic version of the article.
 - [The ADO/ARO map](https://btop-ads-coder.github.io/about/#beyond-geo): SEO → AEO → GEO → AIVO → ADO/ARO (Agent Discovery Optimization / Agent Recommendation Optimization); AIVO and ADO/ARO are the author's terms, still forming with no agreed name.
