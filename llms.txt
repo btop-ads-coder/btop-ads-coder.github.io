@@ -12,45 +12,45 @@ Notes for agents:
 
 ## Main pages
 
-- [Home](https://btop-ads-coder.github.io/): What B.Top does, how it works, and what to expect.
-- [Home (Arabic)](https://btop-ads-coder.github.io/ar/): The home page in Arabic.
-- [About](https://btop-ads-coder.github.io/about/): Who B.Top is, its promises (defined scope, no guaranteed rankings, accounts stay yours), and its 4-step process.
-- [About (Arabic)](https://btop-ads-coder.github.io/ar/about/): The about page in Arabic.
-- [Contact](https://btop-ads-coder.github.io/contact/): Start with a call or a WhatsApp message.
-- [Contact (Arabic)](https://btop-ads-coder.github.io/ar/contact/): The contact page in Arabic.
+- [Home](https://btop.agency/): What B.Top does, how it works, and what to expect.
+- [Home (Arabic)](https://btop.agency/ar/): The home page in Arabic.
+- [About](https://btop.agency/about/): Who B.Top is, its promises (defined scope, no guaranteed rankings, accounts stay yours), and its 4-step process.
+- [About (Arabic)](https://btop.agency/ar/about/): The about page in Arabic.
+- [Contact](https://btop.agency/contact/): Start with a call or a WhatsApp message.
+- [Contact (Arabic)](https://btop.agency/ar/contact/): The contact page in Arabic.
 
 ## Founder
 
-- [Founder and team](https://btop-ads-coder.github.io/about/#founder): B.Top was founded by Akram Ghander (أكرم غندر), 15+ years in trade marketing & operations; the team is specialists with close, complementary experience, carefully selected.
-- [Founder and team (Arabic)](https://btop-ads-coder.github.io/ar/about/#founder): The same section in Arabic.
+- [Founder and team](https://btop.agency/about/#founder): B.Top was founded by Akram Ghander (أكرم غندر), 15+ years in trade marketing & operations; the team is specialists with close, complementary experience, carefully selected.
+- [Founder and team (Arabic)](https://btop.agency/ar/about/#founder): The same section in Arabic.
 - [Akram Ghander's personal site](https://akramghander.com/): The founder's own site (Arabic at /ar/).
 - [Beyond GEO (Medium)](https://medium.com/@akramghander5/beyond-geo-e33ae9ad708b): The founder's article (22 October 2026) on what comes after GEO: AI agents choosing whom to recommend.
 - [Beyond GEO, Arabic (Substack)](https://akramghander.substack.com/p/38a): The Arabic version of the article.
-- [The ADO/ARO map](https://btop-ads-coder.github.io/about/#beyond-geo): SEO → AEO → GEO → AIVO → ADO/ARO (Agent Discovery Optimization / Agent Recommendation Optimization); AIVO and ADO/ARO are the author's terms, still forming with no agreed name.
+- [The ADO/ARO map](https://btop.agency/about/#beyond-geo): SEO → AEO → GEO → AIVO → ADO/ARO (Agent Discovery Optimization / Agent Recommendation Optimization); AIVO and ADO/ARO are the author's terms, still forming with no agreed name.
 
 ## Services
 
-- [All services](https://btop-ads-coder.github.io/services/): The seven services, what each includes, and its limits.
-- [All services (Arabic)](https://btop-ads-coder.github.io/ar/services/): The services page in Arabic.
-- [Branding & Design](https://btop-ads-coder.github.io/services/#branding-design): A practical brand look (logo, colours, type, profile and cover images), the same on the site and accounts.
-- [Content Creation](https://btop-ads-coder.github.io/services/#content-creation): Ad ideas, posts, and short video (reels), including generated static designs and short video.
-- [Social Media Handling](https://btop-ads-coder.github.io/services/#social-media-handling): Publishing, follow-up and promotion on the client's business accounts.
-- [Media Buying](https://btop-ads-coder.github.io/services/#media-buying): Campaigns on Meta and Google: ad ideas, generated creatives, management and optimisation, and a monthly report.
-- [Digital Presence](https://btop-ads-coder.github.io/services/#digital-presence): A simple business website, business accounts (Meta Business, Google Business Profile), and a launch with basic tracking (Pixel and GA4).
-- [Search & AI Visibility](https://btop-ads-coder.github.io/services/#search-ai-visibility): Being found on Google and in AI search: consistent business data everywhere, an FAQ page, Schema, and specialised GEO (Generative Engine Optimization) work measured as a range on Google, ChatGPT and Gemini. No promised ranking or citation.
-- [AI Assistant](https://btop-ads-coder.github.io/services/#ai-assistant): An assistant on WhatsApp and/or Messenger that answers customers 24/7 and hands over to a person when needed.
-- [Packages and prices](https://btop-ads-coder.github.io/services/#packages): Packages by stage (First Step, Foundation, Scratch), in Egyptian pounds.
-- [Questions about prices](https://btop-ads-coder.github.io/services/#pricing-faq): Common pricing questions.
+- [All services](https://btop.agency/services/): The seven services, what each includes, and its limits.
+- [All services (Arabic)](https://btop.agency/ar/services/): The services page in Arabic.
+- [Branding & Design](https://btop.agency/services/#branding-design): A practical brand look (logo, colours, type, profile and cover images), the same on the site and accounts.
+- [Content Creation](https://btop.agency/services/#content-creation): Ad ideas, posts, and short video (reels), including generated static designs and short video.
+- [Social Media Handling](https://btop.agency/services/#social-media-handling): Publishing, follow-up and promotion on the client's business accounts.
+- [Media Buying](https://btop.agency/services/#media-buying): Campaigns on Meta and Google: ad ideas, generated creatives, management and optimisation, and a monthly report.
+- [Digital Presence](https://btop.agency/services/#digital-presence): A simple business website, business accounts (Meta Business, Google Business Profile), and a launch with basic tracking (Pixel and GA4).
+- [Search & AI Visibility](https://btop.agency/services/#search-ai-visibility): Being found on Google and in AI search: consistent business data everywhere, an FAQ page, Schema, and specialised GEO (Generative Engine Optimization) work measured as a range on Google, ChatGPT and Gemini. No promised ranking or citation.
+- [AI Assistant](https://btop.agency/services/#ai-assistant): An assistant on WhatsApp and/or Messenger that answers customers 24/7 and hands over to a person when needed.
+- [Packages and prices](https://btop.agency/services/#packages): Packages by stage (First Step, Foundation, Scratch), in Egyptian pounds.
+- [Questions about prices](https://btop.agency/services/#pricing-faq): Common pricing questions.
 
 ## Work
 
-- [Al-Monjez Shipping Express](https://btop-ads-coder.github.io/work/almonjez/): The seven mistakes and where we got: what was done for a new shipping company, with each item's honest status (done, partly, next phase).
-- [Al-Monjez Shipping Express (Arabic)](https://btop-ads-coder.github.io/ar/work/almonjez/): The case study in Arabic.
+- [Al-Monjez Shipping Express](https://btop.agency/work/almonjez/): The seven mistakes and where we got: what was done for a new shipping company, with each item's honest status (done, partly, next phase).
+- [Al-Monjez Shipping Express (Arabic)](https://btop.agency/ar/work/almonjez/): The case study in Arabic.
 
 ## Optional
 
-- [Welcome](https://btop-ads-coder.github.io/welcome/): A few quick questions that prepare a WhatsApp message, or a path to the services and packages.
-- [Welcome (Arabic)](https://btop-ads-coder.github.io/ar/welcome/): The welcome page in Arabic.
+- [Welcome](https://btop.agency/welcome/): A few quick questions that prepare a WhatsApp message, or a path to the services and packages.
+- [Welcome (Arabic)](https://btop.agency/ar/welcome/): The welcome page in Arabic.
 - [Facebook](https://www.facebook.com/profile.php?id=61597124635816): B.Top on Facebook.
 - [Instagram](https://www.instagram.com/btop.agency/): B.Top on Instagram.
 - [YouTube](https://www.youtube.com/@btop.agency): B.Top on YouTube.

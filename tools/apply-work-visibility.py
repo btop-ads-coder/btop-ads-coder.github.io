@@ -23,8 +23,8 @@ CASES = {
     "almonjez": {
         "ar_page": ROOT / "ar/work/almonjez/index.html",
         "en_page": ROOT / "work/almonjez/index.html",
-        "ar_url": "https://btop-ads-coder.github.io/ar/work/almonjez/",
-        "en_url": "https://btop-ads-coder.github.io/work/almonjez/",
+        "ar_url": "https://btop.agency/ar/work/almonjez/",
+        "en_url": "https://btop.agency/work/almonjez/",
         "disallow": ["/work/almonjez/", "/ar/work/almonjez/"],
         "welcome": [
             (ROOT / "ar/welcome/index.html", "../work/almonjez/", "اقرأ القصة"),
