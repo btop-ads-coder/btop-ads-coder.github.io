@@ -1,6 +1,6 @@
 
 (function(){
- var L=document.documentElement.lang==='ar'?{req:'ميزة طلب الشراء تجريبية في المسودة — سيتم ربطها بواتساب لاحقًا.',cmp:'منتج في المقارنة',cmpbtn:'قارن الآن',cmpnote:'المقارنة تجريبية في المسودة.'}:{req:'Purchase request is a draft placeholder — it will be linked to WhatsApp later.',cmp:'in compare',cmpbtn:'Compare now',cmpnote:'Compare is a draft placeholder.'};
+ var L=document.documentElement.lang==='ar'?{req:'ميزة طلب الشراء تجريبية في المسودة  -  سيتم ربطها بواتساب لاحقًا.',cmp:'منتج في المقارنة',cmpbtn:'قارن الآن',cmpnote:'المقارنة تجريبية في المسودة.'}:{req:'Purchase request is a draft placeholder  -  it will be linked to WhatsApp later.',cmp:'in compare',cmpbtn:'Compare now',cmpnote:'Compare is a draft placeholder.'};
  var toast=document.getElementById('toast');
  function say(t){toast.textContent=t;toast.classList.add('on');clearTimeout(say.t);say.t=setTimeout(function(){toast.classList.remove('on')},3200)}
  document.addEventListener('click',function(e){
