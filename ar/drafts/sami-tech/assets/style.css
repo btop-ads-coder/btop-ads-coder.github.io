@@ -197,3 +197,8 @@ footer .f-logo img{height:48px;margin-bottom:12px}
 .ye-art figure .img-illus-wm{font-size:11px;padding:2px 3px}
 .cat-tile .img-illus-wm{bottom:8px;font-size:11px;padding:2px 3px;border-radius:6px;left:6px;right:6px}
 @media (max-width:640px){.img-illus-wm{font-size:11px;padding:3px 4px}.stage .img-illus-wm{font-size:15px;padding:6px 8px}.cat-tile .img-illus-wm{bottom:8px;font-size:9.5px}}
+
+.brand-tile.t{background:#F3EEE6}
+.img-illus-cap{display:block;margin:6px 8px 0;font-size:12.5px;font-weight:800;color:#5B5E65;text-align:center;line-height:1.4}
+.pdp .img-illus-cap{font-size:14px;margin:8px 0 0}
+.card .img-illus-cap{margin:6px 8px 0}
