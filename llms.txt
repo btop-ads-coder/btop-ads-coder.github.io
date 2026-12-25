@@ -1,6 +1,6 @@
 # B.Top
 
-> B.Top (بي توب) is a marketing agency in Egypt: "With you all the way to the top. We set up your page & ads, analyze, and bring you clients." It offers seven services, end to end: branding & design, content creation, social media handling, media buying (Meta and Google), digital presence, search & AI visibility, and an AI assistant on WhatsApp and/or Messenger.
+> B.Top (بي توب) is a marketing agency in Egypt: "With you all the way to the top. We set up your page and ads, analyze the results in a monthly report, and bring you clients." It offers seven services, end to end: branding & design, content creation, social media handling, media buying (Meta and Google), digital presence, search & AI visibility, and an AI assistant on WhatsApp and/or Messenger.
 
 Notes for agents:
 
@@ -32,10 +32,10 @@ Notes for agents:
 
 - [All services](https://btop.agency/services/): The seven services, what each includes, and its limits.
 - [All services (Arabic)](https://btop.agency/ar/services/): The services page in Arabic.
-- [Branding & Design](https://btop.agency/services/#branding-design): A practical brand look (logo, colours, type, profile and cover images), the same on the site and accounts.
+- [Branding & Design](https://btop.agency/services/#branding-design): A practical brand look (logo, colors, type, profile and cover images), the same on the site and accounts.
 - [Content Creation](https://btop.agency/services/#content-creation): Ad ideas, posts, and short video (reels), including generated static designs and short video.
 - [Social Media Handling](https://btop.agency/services/#social-media-handling): Publishing, follow-up and promotion on the client's business accounts.
-- [Media Buying](https://btop.agency/services/#media-buying): Campaigns on Meta and Google: ad ideas, generated creatives, management and optimisation, and a monthly report.
+- [Media Buying](https://btop.agency/services/#media-buying): Campaigns on Meta and Google: ad ideas, generated creatives, management and optimization, and a monthly report.
 - [Digital Presence](https://btop.agency/services/#digital-presence): A simple business website, business accounts (Meta Business, Google Business Profile), and a launch with basic tracking (Pixel and GA4).
 - [Search & AI Visibility](https://btop.agency/services/#search-ai-visibility): Being found on Google and in AI search: consistent business data everywhere, an FAQ page, Schema, and specialised GEO (Generative Engine Optimization) work measured as a range on Google, ChatGPT and Gemini. No promised ranking or citation.
 - [AI Assistant](https://btop.agency/services/#ai-assistant): An assistant on WhatsApp and/or Messenger that answers customers 24/7 and hands over to a person when needed.
@@ -44,7 +44,7 @@ Notes for agents:
 
 ## Work
 
-- [Al-Monjez Shipping Express](https://btop.agency/work/almonjez/): The seven mistakes and where we got: what was done for a new shipping company, with each item's honest status (done, partly, next phase).
+- [Al-Monjez Shipping Express](https://btop.agency/work/almonjez/): The seven mistakes and where we got to: what was done for a new shipping company, with each item's honest status (done, partly, next phase).
 - [Al-Monjez Shipping Express (Arabic)](https://btop.agency/ar/work/almonjez/): The case study in Arabic.
 
 ## Optional
