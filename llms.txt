@@ -51,7 +51,7 @@ Notes for agents:
 
 - [Welcome](https://btop.agency/welcome/): A few quick questions that prepare a WhatsApp message, or a path to the services and packages.
 - [Welcome (Arabic)](https://btop.agency/ar/welcome/): The welcome page in Arabic.
-- [Facebook](https://www.facebook.com/profile.php?id=61597124635816): B.Top on Facebook.
+- [Facebook](https://www.facebook.com/btop.agency.eg): B.Top on Facebook.
 - [Instagram](https://www.instagram.com/btop.agency/): B.Top on Instagram.
 - [YouTube](https://www.youtube.com/@btop.agency): B.Top on YouTube.
 - [X](https://x.com/btop_agency): B.Top on X.
