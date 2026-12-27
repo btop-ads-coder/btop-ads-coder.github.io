@@ -18,6 +18,8 @@
         btn.setAttribute('aria-expanded','true');
         panel.hidden = false;
       }
+      var anyOpen = doors.some(function(d){ return d.classList.contains('is-open'); });
+      document.body.classList.toggle('door-open', anyOpen);
     });
   });
   document.querySelectorAll('.door-type').forEach(function(el, idx){

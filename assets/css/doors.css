@@ -52,3 +52,10 @@
   .door-type .caret{display:none}
   .door-arrow{transition:none}
 }
+
+/* Mobile polish: keep the floating WhatsApp button off the door arrows, and hide it while a door is open (each open door has its own WhatsApp button). */
+@media (max-width: 820px){
+  .door-btn{padding-inline-end:64px}
+  .doors-section{padding-bottom:72px}
+}
+body.door-open .wa-float{visibility:hidden;opacity:0;pointer-events:none}
