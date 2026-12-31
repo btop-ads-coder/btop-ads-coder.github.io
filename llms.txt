@@ -12,8 +12,8 @@ Notes for agents:
 
 ## Main pages
 
-- [Home](https://btop.agency/): What B.Top does, how it works, and what to expect.
-- [Home (Arabic)](https://btop.agency/ar/): The home page in Arabic.
+- [Home](https://btop.agency/): Pick the door that fits you: an official website with your accounts, people who know and see you, or AI made simple.
+- [Home (Arabic)](https://btop.agency/ar/): اختار الباب اللي شبهك: موقع رسمي وحساباتك معاك، أو الناس تعرفك وتشوفك، أو الذكاء الاصطناعي ببساطة.
 - [About](https://btop.agency/about/): Who B.Top is, its promises (defined scope, no guaranteed rankings, accounts stay yours), and its 4-step process.
 - [About (Arabic)](https://btop.agency/ar/about/): The about page in Arabic.
 - [Contact](https://btop.agency/contact/): Start with a call or a WhatsApp message.
@@ -51,6 +51,8 @@ Notes for agents:
 
 - [Welcome](https://btop.agency/welcome/): A few quick questions that prepare a WhatsApp message, or a path to the services and packages.
 - [Welcome (Arabic)](https://btop.agency/ar/welcome/): The welcome page in Arabic.
+- [Official page](https://btop.agency/official/): The previous home page, with what B.Top does, how it works, and what to expect.
+- [Official page (Arabic)](https://btop.agency/ar/official/): The previous Arabic home page.
 - [Facebook](https://www.facebook.com/btop.agency.eg): B.Top on Facebook.
 - [Instagram](https://www.instagram.com/btop.agency/): B.Top on Instagram.
 - [YouTube](https://www.youtube.com/@btop.agency): B.Top on YouTube.
