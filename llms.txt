@@ -172,6 +172,8 @@ It starts with a 15-minute call or a WhatsApp message. Then a free review of the
 
 ## Work
 
+- [Our Clients](https://btop.agency/work/): Our work with B.Top clients.. what we finished and what we are working on now.
+- [عملاؤنا](https://btop.agency/ar/work/): شغلنا مع عملاء B.Top.. اللي خلصناه واللي شغالين عليه دلوقتي.
 - [Al-Monjez Shipping Express](https://btop.agency/work/almonjez/): The seven mistakes and where we got to: what was done for a new shipping company, with each item's honest status (done, partly, next phase).
 - [Al-Monjez Shipping Express (Arabic)](https://btop.agency/ar/work/almonjez/): The case study in Arabic.
 

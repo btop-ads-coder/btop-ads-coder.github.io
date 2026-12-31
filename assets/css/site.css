@@ -468,3 +468,6 @@ html[dir="rtl"] .svc-acc summary .svc-en { text-align: right; }
 .faq-jump { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding-top: 28px; }
 .faq-jump a { display: inline-block; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-weight: 700; font-size: 14px; color: var(--navy); text-decoration: none; }
 .faq-start-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+
+/* A single card in a card grid takes the full row. */
+.card-grid > .card:only-child { grid-column: 1 / -1; }

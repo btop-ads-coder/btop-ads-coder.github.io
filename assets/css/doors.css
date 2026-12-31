@@ -59,3 +59,23 @@
   .doors-section{padding-bottom:72px}
 }
 body.door-open .wa-float{visibility:hidden;opacity:0;pointer-events:none}
+
+/* Arabic landing: keep the second door title on one line on small screens. */
+@media (max-width: 520px) {
+  html[dir="rtl"] .door[data-door="2"] .door-btn {
+    gap: 8px;
+    padding-inline-start: 10px;
+    padding-inline-end: 44px;
+  }
+  html[dir="rtl"] .door[data-door="2"] .door-num { width: 32px; height: 32px; font-size: 1rem; }
+  html[dir="rtl"] .door[data-door="2"] .door-arrow { width: 28px; height: 28px; }
+  html[dir="rtl"] .door[data-door="2"] .door-title {
+    font-size: 1.05rem;
+    white-space: nowrap;
+    word-spacing: -1px;
+  }
+}
+@media (max-width: 370px) {
+  html[dir="rtl"] .door[data-door="2"] .door-btn { gap: 5px; padding-inline-start: 8px; padding-inline-end: 16px; }
+  html[dir="rtl"] .door[data-door="2"] .door-title { font-size: calc(3.7vw + 1.5px); }
+}
