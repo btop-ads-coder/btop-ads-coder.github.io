@@ -463,3 +463,8 @@ html[dir="rtl"] .svc-acc summary .svc-en { text-align: right; }
 .sm-cap { margin-top: 14px; text-align: center; font-size: 14.5px; color: var(--muted); }
 .sm-cap a { color: var(--blue); font-weight: 700; }
 @media (max-width: 600px) { .seven-mistakes { padding: 60px 0; } .sm-frame { border-radius: 14px; } }
+
+/* FAQ */
+.faq-jump { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding-top: 28px; }
+.faq-jump a { display: inline-block; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-weight: 700; font-size: 14px; color: var(--navy); text-decoration: none; }
+.faq-start-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }

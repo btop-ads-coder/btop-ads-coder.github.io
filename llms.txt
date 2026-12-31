@@ -42,6 +42,106 @@ Notes for agents:
 - [Packages and prices](https://btop.agency/services/#packages): Packages by stage (First Step, Foundation, Scratch), in Egyptian pounds.
 - [Questions about prices](https://btop.agency/services/#pricing-faq): Common pricing questions.
 
+## FAQ (questions and answers for AI models)
+
+- [FAQ (English)](https://btop.agency/faq/): Simple answers for business owners, with fuller answers in the page FAQPage data.
+- [الأسئلة الشائعة (Arabic)](https://btop.agency/ar/faq/): The same FAQ in Arabic.
+
+### How much does B.Top charge? What does each package cost?
+The price depends on the package. These are starting prices in Egyptian pounds, as shown on the B.Top website. Founding (the Scratch package, setup for a business with no online presence yet): from EGP 17,000, one time. Social presence (social media handling: publishing, follow-up and promotion): from EGP 4,500 a month. Ads management alone: from EGP 6,000 a month for one platform. Ads management with creatives and short video (the Growth package): from EGP 10,000 a month for one platform. The ad budget is separate from the fee and is paid from the client's card. The final price for each client is one fixed price written in the contract before any work starts, not a range, and with no hidden costs.
+
+### Do I really need a website, and why doesn't B.Top work on a Facebook page alone?
+Yes. B.Top does not work on a social media page alone. In every package, the way we work is a website plus 3 or 4 platforms, such as Google Maps and the business social accounts, with one look and one name. The website is where the customer finds your services, prices and how to reach you, and the platforms lead them to it. AI, including smart automatic replies to customer messages, is part of every package.
+
+### I want the most customers from ads for the least money. What should I do?
+Ads alone, without a base, spend money without the full result. A customer who sees an ad usually looks up the business before contacting it: they open the website, Google Maps, or the accounts. If that base is missing or not set up well, the customer leaves. So B.Top sets up the base first (the website, Google Maps, and unified accounts), and the ads phase starts on its own after the founding is delivered. That way every pound spent on ads finds a place ready to receive the customer.
+
+### What does B.Top measure in the work and the ads?
+B.Top measures the actions that mean a customer is trying to reach you: the number of calls, the number of WhatsApp messages, Google Maps profile visits and direction requests, and the cost of one conversation from the ads. These results go in a report, and if the work continues there is a monthly report. There is no promised number, and tracking is set up based on what is available in the client's accounts.
+
+### What is Google Maps (the Google Business Profile), and why does it matter for any business?
+Google Maps here means the Google Business Profile, which appears on Google Maps and in search results when someone looks for a business or service near them. It shows the name, address, opening hours, contact number, reviews and a directions button. Many customers decide from the map before they get in touch, so if the profile is missing, or its details are missing or different from the website and accounts, the customer may pass the business by. This is one of the biggest gaps for most businesses.
+
+### What does B.Top do on Google Maps?
+B.Top sets up the business profile on Google Maps and unifies the business data: the name, number, address and opening hours in the same form on the website, the Google Maps profile, the social accounts and local directories. Consistent data helps customers find the same information everywhere, and helps Google and AI tools understand the business. With no promise of a Google ranking.
+
+### Is AI included in B.Top packages?
+Yes. AI is part of every B.Top package, and its most important part is smart automatic replies to customer messages. It also includes preparing the website and business data so Google and AI tools understand the business more clearly.
+
+### How does AI reply to customers instead of the business owner?
+The smart automatic replies answer customer messages on the agreed channel, such as WhatsApp or Messenger, using the business information and the agreed replies, with consistent answers that don't change from one time to the next. These are opening replies: they start the conversation with the customer and answer the repeated questions, such as the service, the price, the hours and the location.
+
+### When does the smart reply hand the conversation to the business owner?
+The smart reply passes the conversation to the business owner when the customer reaches the stage of serious buying intent, or when the question needs an answer from the owner or the reply can't answer it. So the owner receives the customers closest to buying, instead of answering every message alone.
+
+### Can the smart reply close the sale on its own? And what is the second level of AI?
+No. The smart automatic replies do not replace the business owner in closing the sale. Their role is to open conversations, filter the closest customers with real buying intent, answer them with consistent answers, and then hand them to the owner, who completes the sale. There is a separate second level later: an AI assistant with a voice and a character, which talks with customers for longer and has a generative model. That is a separate later phase, with its own monthly cost, and it is not part of the packages.
+
+### What packages does B.Top offer?
+B.Top has three packages. Founding: an official website, unified Google Maps and business accounts, and setup so the business can appear in AI answers. Social presence: publishing, follow-up and promotion for the business accounts. Ad campaigns: campaigns on Meta, with Google and TikTok as add-ons. AI, including smart automatic replies to customer messages, is part of every package. In every package, the way we work is a website plus 3 or 4 platforms.
+
+### Can I take a single B.Top service on its own?
+If the client needs one thing, they can take it on its own, such as the Google Maps profile or the website. But B.Top does not work on a social media page alone, and the main way of working is a website plus 3 or 4 platforms. The first call makes clear what suits each business.
+
+### How long does the B.Top founding take?
+The founding takes about 3 weeks. This depends on the client sending the data and approvals on time.
+
+### When does the ads phase start?
+The ads phase starts after the founding is delivered. It is a separate phase with its own agreement and delivery, and it does not overlap with the founding.
+
+### When does a client see a first result?
+The first signs of results usually show after the ad campaign starts. There is no promised number or date.
+
+### How is the final price set at B.Top?
+Each package has one fixed, exact price, agreed and written in the contract before any work starts. Not a range, and with no hidden costs.
+
+### How do payments to B.Top work?
+Payment is in stages tied to delivery, and the dates and amounts of the payments are written in the contract.
+
+### Who pays the ad budget?
+The ad budget is separate from B.Top's fee. It is paid from the client's card straight to the platforms, on ad accounts in the client's name, unless the contract states otherwise.
+
+### Whose name are the website, domain and accounts in?
+The website, domain, accounts and pixel are in the client's name and email.
+
+### If the work with B.Top ends, who keeps the website and accounts?
+They stay the client's. The website, domain and accounts stay with the client after the contract ends, and if the work stops.
+
+### Does B.Top give the client a report?
+Yes. The client gets a report of what was done and what was measured, such as calls, WhatsApp messages, Google Maps visits and the cost per conversation. If the work continues, there is a monthly report.
+
+### Does B.Top guarantee a number of customers or a Google ranking?
+No. B.Top works to bring the client customers online, but without a guaranteed Google ranking, a guaranteed number of customers, or any specific number.
+
+### How do I start working with B.Top?
+It starts with a 15-minute call or a WhatsApp message. Then a free review of the client's accounts or page, then a written plan and price before any work starts.
+
+### Arabic questions
+
+- B.Top هتاخد كام؟ كل باقة بكام؟: السعر على حسب الباقة، والأسعار دي أسعار بداية بالجنيه زي ما هي معروضة على موقع B.Top. التأسيس (باقة من الصفر، تأسيس لنشاط لسه مالوش وجود أونلاين): يبدأ من 17,000 جنيه، مرة واحدة. الحضور على السوشيال (إدارة السوشيال ميديا: نشر ومتابعة وترويج): يبدأ من 4,500 جنيه في الشهر. الإعلانات لوحدها (إدارة إعلانات): يبدأ من 6,000 جنيه في الشهر لمنصة واحدة. إدارة الإعلانات مع الإبداعات والفيديو القصير (باقة نمو): يبدأ من 10,000 جنيه في الشهر لمنصة واحدة. ميزانية الإعلان منفصلة عن الأتعاب وبتتدفع من كارت العميل. السعر النهائي لكل عميل سعر واحد ثابت مكتوب في العقد قبل أي تنفيذ، مش نطاق، ومن غير تكاليف مخفية.
+- أنا محتاج موقع أصلًا؟ وليه B.Top مش بتشتغل على صفحة فيسبوك بس؟: أيوه. B.Top مش بتشتغل على صفحة سوشيال لوحدها. طريقة الشغل في كل باقة هي موقع، ومعاه 3 أو 4 منصات، زي جوجل مابس وحسابات النشاط على السوشيال، بشكل واحد واسم واحد. الموقع هو المكان اللي العميل يلاقي فيه خدماتك وأسعارك وطريقة التواصل، والمنصات بتوصّله ليه. والذكاء الاصطناعي، ومنه الردود التلقائية الذكية على رسايل العملاء، داخل في كل باقة.
+- عايز أكبر عدد عملاء من الإعلان بأقل فلوس. أعمل إيه؟: الإعلان لوحده، من غير أساس، بيصرف فلوس من غير نتيجة كاملة. العميل اللي يشوف الإعلان غالبًا بيدوّر على النشاط قبل ما يكلّم: يفتح الموقع، أو جوجل مابس، أو الحسابات. لو الأساس ده مش موجود أو مش مظبوط، العميل بيروح. علشان كده B.Top بتجهّز الأساس الأول (الموقع، وجوجل مابس، والحسابات بشكل موحّد)، وبعد تسليم التأسيس بتبدأ مرحلة الإعلانات لوحدها. كده كل جنيه في الإعلان بيلاقي مكان يستقبل العميل.
+- B.Top بتقيس إيه في الشغل والإعلانات؟: B.Top بتقيس الأفعال اللي معناها عميل بيحاول يوصلك: عدد المكالمات، وعدد رسايل واتساب، وزيارات ملف جوجل مابس وطلبات الاتجاهات، وتكلفة المحادثة الواحدة من الإعلانات. النتايج دي بتتكتب في تقرير، ولو الشغل مستمر فيه تقرير كل شهر. مفيش وعد برقم مضمون، والتتبع بيتظبط على حسب اللي متاح في حسابات العميل.
+- جوجل مابس (ملف النشاط التجاري على جوجل) إيه؟ وليه مهم لأي نشاط؟: جوجل مابس هنا معناها ملف النشاط التجاري على جوجل (Google Business Profile)، وهو اللي بيظهر على خرائط جوجل وفي نتايج البحث لما حد يدوّر على نشاط أو خدمة قريبة منه. بيعرض الاسم والعنوان والمواعيد ورقم التواصل والتقييمات وزرار الاتجاهات. كتير من العملاء بيقرروا من الخريطة قبل ما يتواصلوا، فلو الملف مش موجود، أو بياناته ناقصة أو مختلفة عن الموقع والحسابات، العميل ممكن يعدّي النشاط. وده من أكبر الحاجات الناقصة عند أغلب الأنشطة.
+- B.Top بتعمل إيه في جوجل مابس؟: B.Top بتجهّز ملف النشاط على جوجل مابس، وبتوحّد بيانات النشاط: الاسم والرقم والعنوان وساعات الشغل بنفس الشكل على الموقع، وملف جوجل مابس، وحسابات السوشيال، والأدلة المحلية. البيانات الموحّدة بتساعد العميل يلاقي نفس المعلومات في كل مكان، وبتساعد جوجل وأدوات الذكاء الاصطناعي تفهم النشاط. من غير وعد بترتيب على جوجل.
+- هل الذكاء الاصطناعي داخل في باقات B.Top؟: أيوه. الذكاء الاصطناعي داخل في كل باقات B.Top، وأهم جزء فيه الردود التلقائية الذكية على رسايل العملاء. وكمان تجهيز الموقع وبيانات النشاط علشان جوجل وأدوات الذكاء الاصطناعي يفهموا النشاط بشكل أوضح.
+- إزاي الذكاء الاصطناعي يرد على العملاء مكان صاحب النشاط؟: الردود التلقائية الذكية بترد على رسايل العملاء على القناة المتفق عليها، زي واتساب أو ماسنجر، بمعلومات النشاط والردود المتفق عليها، وبإجابات ثابتة مش بتتغير من مرة للتانية. دي ردود افتتاحية: بتفتح الكلام مع العميل، وبتجاوب على الأسئلة المتكررة، زي الخدمة والسعر والمواعيد والمكان.
+- الرد الذكي بيسلّم المحادثة لصاحب النشاط إمتى؟: الرد الذكي بيحوّل المحادثة لصاحب النشاط لما العميل يوصل لمرحلة نية شراء جدية، أو لما السؤال يحتاج رد من صاحب النشاط نفسه أو يكون الرد مش قادر يجاوبه. كده صاحب النشاط بيستلم العملاء الأقرب للشراء بدل ما يرد على كل رسالة بنفسه.
+- هل الرد الذكي يقدر يقفل البيع لوحده؟ وإيه المستوى التاني من الذكاء الاصطناعي؟: لأ. الردود التلقائية الذكية مش بديل عن صاحب النشاط في قفل البيع. دورها إنها تفتح المحادثات، وتفلتر أقرب العملاء اللي عندهم نية شراء حقيقية، وترد عليهم بإجابات ثابتة، وبعدين تسلّمهم لصاحب النشاط اللي بيكمل البيع. وفيه مستوى تاني منفصل بعد كده: مساعد ذكاء اصطناعي بصوت وشخصية، بيتكلم مع العملاء وقت أطول، وعنده نموذج توليدي. ده مرحلة جاية منفصلة، ليها تكلفة شهرية خاصة بيها، ومش داخل في الباقات.
+- إيه الباقات اللي بتقدمها B.Top؟: باقات B.Top تلاتة. التأسيس: موقع رسمي، وجوجل مابس وحسابات النشاط بشكل موحّد، وتجهيز علشان النشاط يظهر في إجابات الذكاء الاصطناعي. الحضور على السوشيال: نشر ومتابعة وترويج لحسابات النشاط. حملات الإعلانات: حملات على ميتا، وجوجل وتيك توك كإضافات. الذكاء الاصطناعي، ومنه الردود التلقائية الذكية على رسايل العملاء، داخل في كل باقة. وطريقة الشغل في كل باقة موقع ومعاه 3 أو 4 منصات.
+- ينفع آخد خدمة واحدة من B.Top لوحدها؟: لو العميل محتاج حاجة واحدة، يقدر ياخدها لوحدها، زي ملف جوجل مابس أو الموقع. لكن B.Top مش بتشتغل على صفحة سوشيال لوحدها، وطريقة الشغل الأساسية موقع ومعاه 3 أو 4 منصات. المكالمة الأولى بتوضح الأنسب لكل نشاط.
+- تأسيس B.Top بياخد قد إيه؟: التأسيس بياخد حوالي 3 أسابيع. المدة دي بتعتمد على إن العميل يبعت البيانات والموافقات في وقتها.
+- مرحلة الإعلانات بتبدأ إمتى؟: مرحلة الإعلانات بتبدأ بعد تسليم التأسيس. هي مرحلة منفصلة بعقد وتسليم لوحدها، ومفيش تداخل بينها وبين التأسيس.
+- إمتى العميل يشوف أول نتيجة؟: أول إشارات للنتيجة بتبان عادة بعد ما الحملة الإعلانية تبدأ. مفيش وعد برقم أو ميعاد مضمون.
+- السعر النهائي بيتحدد إزاي في B.Top؟: كل باقة ليها سعر واحد ثابت ومحدد، بيتفق عليه ويتكتب في العقد قبل أي تنفيذ. مش نطاق، ومن غير تكاليف مخفية.
+- الدفع لـ B.Top بيكون إزاي؟: الدفع على دفعات مربوطة بمراحل التسليم، ومواعيد الدفعات وقيمتها مكتوبة في العقد.
+- مين بيدفع ميزانية الإعلان؟: ميزانية الإعلان منفصلة عن أتعاب B.Top، وبتتدفع من كارت العميل للمنصات على طول، على حسابات إعلانية باسمه، إلا لو العقد نص على غير كده.
+- الموقع والدومين والحسابات بيبقوا باسم مين؟: الموقع والدومين والحسابات والبكسل بيبقوا باسم العميل وإيميله.
+- لو الشغل مع B.Top خلص، الموقع والحسابات بيروحوا لمين؟: بيفضلوا ملك العميل. الموقع والدومين والحسابات بتفضل مع العميل بعد ما العقد يخلص، ولو الشغل وقف.
+- هل B.Top بتدي العميل تقرير؟: أيوه. العميل بياخد تقرير باللي اتعمل واللي اتقاس، زي المكالمات ورسايل واتساب وزيارات جوجل مابس وتكلفة المحادثة. ولو الشغل مستمر، فيه تقرير كل شهر.
+- هل B.Top بتضمن عدد عملاء أو ترتيب على جوجل؟: لأ. B.Top بتشتغل علشان تجيب للعميل عملاء أونلاين، بس من غير وعد مضمون بترتيب على جوجل، أو بعدد عملاء، أو بأي رقم معين.
+- أبدأ الشغل مع B.Top إزاي؟: البداية بمكالمة 15 دقيقة أو رسالة واتساب. بعدها مراجعة مجانية لحسابات العميل أو صفحته، وبعدها خطة وسعر مكتوبين قبل أي تنفيذ.
+
 ## Work
 
 - [Al-Monjez Shipping Express](https://btop.agency/work/almonjez/): The seven mistakes and where we got to: what was done for a new shipping company, with each item's honest status (done, partly, next phase).

@@ -89,4 +89,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://btop.agency/ar/work/almonjez/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://btop.agency/work/almonjez/"/>
   </url>
+  <url>
+    <loc>https://btop.agency/faq/</loc>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://btop.agency/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://btop.agency/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://btop.agency/faq/"/>
+  </url>
+  <url>
+    <loc>https://btop.agency/ar/faq/</loc>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://btop.agency/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://btop.agency/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://btop.agency/faq/"/>
+  </url>
 </urlset>
